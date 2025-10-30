@@ -1,0 +1,404 @@
+{
+  "NAV_23": {
+    "class": "NAV_23",
+    "description": "ER+/PR+/HER2- breast cancer patients receiving adjuvant Docetaxel/Cyclophosphamide chemotherapy post-surgery",
+    "patient_count": 7,
+    "patient_ids": ["57758", "59325", "60972", "61092", "62305", "67171", "73968"],
+    "verification_steps": [
+      {
+        "step": 1,
+        "check": "Current Diagnosis",
+        "expected_value": "Breast Cancer (any type: Early/Locally Advanced/Bilateral)",
+        "confidence": "100%",
+        "note": "Must be a breast cancer diagnosis"
+      },
+      {
+        "step": 2,
+        "check": "Gender",
+        "expected_value": "Female",
+        "confidence": "100%",
+        "note": "All NAV_23 patients are female"
+      },
+      {
+        "step": 3,
+        "check": "Estrogen Receptors ER - Status",
+        "expected_value": "Positive",
+        "confidence": "100%",
+        "note": "ER positive is mandatory for NAV_23"
+      },
+      {
+        "step": 4,
+        "check": "Progesterone Receptors PR - Status",
+        "expected_value": "Positive",
+        "confidence": "100%",
+        "note": "PR positive is mandatory for NAV_23"
+      },
+      {
+        "step": 5,
+        "check": "HER 2 NEU Receptors - Status",
+        "expected_value": "Negative",
+        "confidence": "100%",
+        "note": "HER2 negative is mandatory for NAV_23 (ER+/PR+/HER2- triple combination)"
+      },
+      {
+        "step": 6,
+        "check": "Surgery Name",
+        "expected_value": "Surgery performed (Mastectomy or Lumpectomy)",
+        "confidence": "100%",
+        "note": "All patients have undergone surgical intervention"
+      },
+      {
+        "step": 7,
+        "check": "Intent-Timing",
+        "expected_value": "Adjuvant (contains 'Adjuvant' or 'Curative')",
+        "confidence": "100%",
+        "note": "Treatment must be in adjuvant (post-surgery) setting, not neoadjuvant"
+      },
+      {
+        "step": 8,
+        "check": "Therapy/Regimen",
+        "expected_value": "Docetaxel/Cyclophosphamide (TC regimen)",
+        "confidence": "100%",
+        "note": "STRONGEST identifier - all patients receive TC chemotherapy"
+      }
+    ],
+    "decision_nodes": [
+      {
+        "feature": "Current Diagnosis",
+        "full_path": "medical_data.Oncology History.Current Diagnosis",
+        "expected": "Early Breast Cancer OR Locally Advanced Breast Cancer OR Synchronous Bilateral Breast Cancer",
+        "match_rate": 100.0,
+        "importance": "critical",
+        "value_distribution": {
+          "Early Breast Cancer": 5,
+          "Locally Advanced Breast Cancer": 2,
+          "Synchronous Bilateral Breast Cancer": 1
+        }
+      },
+      {
+        "feature": "Gender",
+        "full_path": "medical_data.Oncology History.Gender",
+        "expected": "Female",
+        "match_rate": 100.0,
+        "importance": "critical"
+      },
+      {
+        "feature": "Estrogen Receptors ER - Status",
+        "full_path": "medical_data.Oncology History.Estrogen Receptors ER - Status",
+        "expected": "Positive",
+        "match_rate": 100.0,
+        "importance": "critical",
+        "alternative_paths": [
+          "medical_data.Oncology History.Estrogen Receptors ER - Status - Slide/Block Review"
+        ],
+        "typical_ihc_range": "40-100%"
+      },
+      {
+        "feature": "Progesterone Receptors PR - Status",
+        "full_path": "medical_data.Oncology History.Progesterone Receptors PR - Status",
+        "expected": "Positive",
+        "match_rate": 100.0,
+        "importance": "critical",
+        "alternative_paths": [
+          "medical_data.Oncology History.Progesterone Receptors PR - Status - Slide/Block Review"
+        ],
+        "typical_ihc_range": "21-100%"
+      },
+      {
+        "feature": "HER 2 NEU Receptors - Status",
+        "full_path": "medical_data.Oncology History.HER 2 NEU Receptors - Status",
+        "expected": "Negative",
+        "match_rate": 100.0,
+        "importance": "critical",
+        "alternative_paths": [
+          "medical_data.Oncology History.HER 2 NEU Receptors - Status - Slide/Block Review"
+        ],
+        "typical_ihc_values": ["0", "1+", "2+ (with FISH/CISH negative)"]
+      },
+      {
+        "feature": "Surgery Name",
+        "full_path": "medical_data.Oncology History.Surgery Name",
+        "expected": "Contains: Mastectomy OR Lumpectomy",
+        "match_rate": 100.0,
+        "importance": "critical",
+        "value_examples": [
+          "Right Modified Radical Mastectomy + Right Axillary Lymph Node Dissection + Left Mastectomy",
+          "Left Breast Medial And Posterior Margin Re-Excision",
+          "Bilateral Breast Mastectomy",
+          "Right Breast Total Mastectomy + Right Axillary Lymph Node Dissection",
+          "Bilateral Skin Sparing Mastectomy + Bilateral Sentinel Lymph Node(s) Biopsy",
+          "Right Breast Total Mastectomy + Right Sentinel Lymph Node Biopsy + Left Breast Prophylactic Mastectomy",
+          "Right Breast Radioactive Seed Localized Lumpectomy + Sentinel Lymph Node Biopsy"
+        ]
+      },
+      {
+        "feature": "Surgery Date",
+        "full_path": "medical_data.Oncology History.Surgery Date",
+        "expected": "Not null/empty",
+        "match_rate": 100.0,
+        "importance": "critical",
+        "note": "Surgery must be completed before adjuvant therapy"
+      },
+      {
+        "feature": "Intent-Timing",
+        "full_path": "medical_data.Oncology History.Intent-Timing",
+        "expected": "Contains 'Adjuvant' OR 'Curative'",
+        "match_rate": 100.0,
+        "importance": "critical",
+        "value_examples": [
+          "Curative-Definitive-Adjuvant",
+          "Curative - Definitive - Adjuvant",
+          "Curative- Definitive - Upfront",
+          "Curative - Definitive - Upfront"
+        ],
+        "note": "Neoadjuvant patients should be rejected"
+      },
+      {
+        "feature": "Therapy/Regimen",
+        "full_path": "medical_data.Oncology History.Therapy/Regimen",
+        "expected": "Contains 'Docetaxel/Cyclophosphamide' OR 'TC'",
+        "match_rate": 100.0,
+        "importance": "critical - PRIMARY IDENTIFIER",
+        "alternative_paths": [
+          "medical_data.Oncology History.Current Plan",
+          "medical_data.Oncology History.Current Plan - Medical Oncology",
+          "medical_data.Oncology History.Clinical Note"
+        ],
+        "value_examples": [
+          "Paclitaxel_q7#12->Cyclophosphamide/Doxorubicin_q14# 4",
+          "Docetaxel/Cyclophosphamide#",
+          "docetaxel and cyclophosphamide",
+          "proceed with docetaxel/cyclophosphamide",
+          "TC regimen"
+        ],
+        "note": "This is the STRONGEST and most specific identifier for NAV_23"
+      },
+      {
+        "feature": "Treatment Start Date",
+        "full_path": "medical_data.Oncology History.Treatment Start Date",
+        "expected": "Date present OR 'Ongoing' OR 'Planned'",
+        "match_rate": 85.7,
+        "importance": "supporting",
+        "note": "May be ongoing or planned"
+      }
+    ],
+    "supporting_features": [
+      {
+        "feature": "Malignant Breast Disease",
+        "full_path": "medical_data.Oncology History.Malignant Breast Disease",
+        "most_common_value": "Invasive Ductal Carcinoma",
+        "match_rate": 85.7,
+        "importance": "supporting",
+        "value_distribution": {
+          "Invasive Ductal Carcinoma": 6,
+          "Other": 1
+        }
+      },
+      {
+        "feature": "Cancer Grade",
+        "full_path": "medical_data.Oncology History.Cancer Grade",
+        "most_common_value": "II",
+        "match_rate": 85.7,
+        "importance": "supporting",
+        "value_distribution": {
+          "Grade II": 6,
+          "Grade III": 1
+        }
+      },
+      {
+        "feature": "Age",
+        "full_path": "medical_data.Oncology History.Age",
+        "expected": "55-73 years",
+        "match_rate": 100.0,
+        "importance": "supporting",
+        "age_range": {
+          "min": 55,
+          "max": 73,
+          "median": 64
+        }
+      },
+      {
+        "feature": "Pathological Anatomic TNM Stage",
+        "full_path": "medical_data.Oncology History.Pathological Anatomic TNM Stage",
+        "importance": "supporting",
+        "value_distribution": {
+          "Stage IA": 4,
+          "Stage IIA": 2,
+          "Stage IIIC": 2
+        },
+        "note": "Covers early to locally advanced stages"
+      },
+      {
+        "feature": "Oncotype Dx",
+        "full_path": "medical_data.Oncology History.Oncotype Dx",
+        "importance": "supporting",
+        "value_distribution": {
+          "0-10": 2,
+          "11-25": 0,
+          "26-30": 4,
+          "31+": 1
+        },
+        "range": "0-37",
+        "note": "Wide variation; even low scores may proceed with TC if clinically indicated"
+      },
+      {
+        "feature": "MRBS (Modified Bloom-Richardson Score)",
+        "full_path": "medical_data.Oncology History.MRBS",
+        "most_common_value": "6-7",
+        "importance": "supporting",
+        "value_distribution": {
+          "6": 3,
+          "7": 4
+        }
+      },
+      {
+        "feature": "Ductal Carcinoma In Situ",
+        "full_path": "medical_data.Oncology History.Ductal Carcinoma In Situ",
+        "most_common_value": "Yes",
+        "match_rate": 71.4,
+        "importance": "supporting",
+        "value_distribution": {
+          "Yes": 5,
+          "No": 2
+        }
+      },
+      {
+        "feature": "Lymphovascular Invasion",
+        "full_path": "medical_data.Oncology History.Lymphovascular Invasion",
+        "most_common_value": "Negative",
+        "match_rate": 85.7,
+        "importance": "supporting"
+      },
+      {
+        "feature": "Number Of Pathological Regional Lymph Nodes Positive/Resected",
+        "full_path": "medical_data.Oncology History.Number Of Pathological Regional Lymph Nodes Positive/Resected",
+        "importance": "supporting",
+        "value_distribution": {
+          "Node Negative (0/N)": 4,
+          "Node Positive (>0/N)": 3
+        },
+        "note": "Mix of node-negative and node-positive patients"
+      },
+      {
+        "feature": "Functional Status- ECOG Score",
+        "full_path": "medical_data.Oncology History.Functional Status- ECOG Score",
+        "most_common_value": "0",
+        "importance": "supporting",
+        "note": "Most patients are ECOG 0-1 (good performance status)"
+      }
+    ],
+    "exclusion_criteria": {
+      "different_receptor_status": [
+        "ER-/PR-/HER2- (Triple Negative)",
+        "ER-/PR-/HER2+ (HER2 Positive)",
+        "Any combination not ER+/PR+/HER2-"
+      ],
+      "different_regimens": [
+        "Paclitaxel->AC (doxorubicin/cyclophosphamide)",
+        "AC->T regimens",
+        "TAC (Docetaxel + Doxorubicin + Cyclophosphamide)",
+        "Anthracycline-based regimens",
+        "Endocrine therapy only (no chemotherapy)"
+      ],
+      "different_timing": [
+        "Neoadjuvant (pre-surgery chemotherapy)",
+        "Palliative (metastatic setting)"
+      ],
+      "no_surgery": [
+        "Patients who have not undergone surgical resection"
+      ]
+    },
+    "classification_confidence": {
+      "high": {
+        "criteria": "All 8 critical fields present and match expected values",
+        "threshold": "100%"
+      },
+      "medium": {
+        "criteria": "Critical receptor status and TC regimen match, but therapy mentioned in clinical notes rather than structured Therapy/Regimen field",
+        "threshold": "≥75%"
+      },
+      "low": {
+        "criteria": "Partial match or unclear documentation",
+        "threshold": "50-75%"
+      },
+      "reject": {
+        "criteria": "Any critical criteria (ER+/PR+/HER2-, TC regimen, adjuvant timing, surgery) not met",
+        "threshold": "<50%"
+      }
+    },
+    "field_extraction_priority": [
+      {
+        "priority": 1,
+        "field": "Therapy/Regimen",
+        "reason": "Primary identifier for NAV_23"
+      },
+      {
+        "priority": 2,
+        "field": "Estrogen Receptors ER - Status",
+        "reason": "Critical for ER+/PR+/HER2- classification"
+      },
+      {
+        "priority": 3,
+        "field": "Progesterone Receptors PR - Status",
+        "reason": "Critical for ER+/PR+/HER2- classification"
+      },
+      {
+        "priority": 4,
+        "field": "HER 2 NEU Receptors - Status",
+        "reason": "Critical for ER+/PR+/HER2- classification"
+      },
+      {
+        "priority": 5,
+        "field": "Intent-Timing",
+        "reason": "Distinguishes adjuvant from neoadjuvant"
+      },
+      {
+        "priority": 6,
+        "field": "Surgery Name",
+        "reason": "Confirms surgery completed for adjuvant setting"
+      },
+      {
+        "priority": 7,
+        "field": "Surgery Date",
+        "reason": "Temporal verification of adjuvant timeline"
+      },
+      {
+        "priority": 8,
+        "field": "Current Diagnosis",
+        "reason": "Confirms breast cancer diagnosis"
+      }
+    ],
+    "common_pitfalls": [
+      {
+        "pitfall": "Confusing TC with AC-based regimens",
+        "explanation": "TC (Docetaxel + Cyclophosphamide) is different from AC (Adriamycin/Doxorubicin + Cyclophosphamide)",
+        "risk": "high"
+      },
+      {
+        "pitfall": "Missing adjuvant vs neoadjuvant distinction",
+        "explanation": "NAV_23 is specifically for adjuvant (post-surgery) chemotherapy",
+        "risk": "high"
+      },
+      {
+        "pitfall": "Overlooking HER2 2+ with negative FISH",
+        "explanation": "HER2 IHC 2+ with negative FISH/CISH counts as HER2 Negative",
+        "risk": "medium"
+      },
+      {
+        "pitfall": "Assuming all ER+/PR+/HER2- patients are NAV_23",
+        "explanation": "Many ER+/PR+/HER2- patients receive endocrine therapy only or different chemo regimens",
+        "risk": "high"
+      }
+    ],
+    "validation_query": {
+      "must_match_all": [
+        "medical_data.Oncology History.Estrogen Receptors ER - Status == 'Positive'",
+        "medical_data.Oncology History.Progesterone Receptors PR - Status == 'Positive'",
+        "medical_data.Oncology History.HER 2 NEU Receptors - Status == 'Negative'",
+        "medical_data.Oncology History.Therapy/Regimen CONTAINS 'Docetaxel' AND 'Cyclophosphamide'",
+        "medical_data.Oncology History.Intent-Timing CONTAINS 'Adjuvant' OR 'Curative'",
+        "medical_data.Oncology History.Surgery Name IS_NOT_NULL"
+      ]
+    }
+  }
+}

@@ -1,0 +1,205 @@
+[
+  {
+    "patient_id": "60912",
+    "class": [
+      "NAV_25"
+    ],
+    "source": "parquet",
+    "patient_data": {
+      "case_id": "60912",
+      "survey_creation_date": "2023-08-21 21:13:22.493494",
+      "medical_data": {
+        "HPI": {
+          "Clinical Context": "41 year old woman with stage IIA (T2 N0(sn) M0) breast cancer, invasive lobular carcinoma, Estrogen Receptor (ER) status positive, Progesterone Receptor (PR) status positive, HER2 Neu status negative; underwent bilateral skin sparing mastectomy/left axillary sentinel lymph node(s) dissection [November 2022]; on leuprolide/tamoxifen [December 2022 - ]."
+        },
+        "Treating Institution": {},
+        "Provider Name 1": {},
+        "Provider Name 2": {},
+        "Oncology History": {
+          "Current Diagnosis": "Early Breast Cancer",
+          "Age": "41 Years Old",
+          "Gender": "Female",
+          "Complaint(S)": "Screen detected",
+          "Breast Cancer Laterality": "Left",
+          "Mammogram - Lt/Rt Breast": "2.0 cm Lt breast upper central aspect posterior depth architectural distortion. No e/o malignancy in Rt breast.",
+          "BIRADS": "IV",
+          "Ipsilateral - Mass Character On US": "No e/o malignancy.",
+          "MSKCC Pathology Review": null,
+          "Diagnosis Made By": "MRI Guided - Core Biopsy - Lt Breast Upper Outer Quadrant",
+          "Tumor Site": "12 o' clock position",
+          "Malignant Breast Disease": "Invasive Lobular Carcinoma",
+          "Cancer Grade": "II",
+          "MRBS": "6",
+          "Lobular Carcinoma In Situ": "Yes",
+          "Estrogen Receptors ER - Status": "Positive",
+          "Estrogen Receptors ER - IHC": "94%",
+          "Progesterone Receptors PR - Status": "Positive",
+          "Progesterone Receptors PR - IHC": "93%",
+          "HER 2 NEU Receptors - Status": "Negative",
+          "HER 2 NEU Receptors - IHC": "0",
+          "IHC- Negative": "E-cadherin",
+          "Note": "Please [see](s3:Current_plan_-_June_1st_2023-1519eecb-7e85-4f30-8b3b-2c577b7779e2.pdf) current plan.",
+          "MRI - Lt/Rt Breast": "0.5*0.4*0.4 cm Lt breast upper outer quadrant anterior depth lesion, adjacent to blood vessel. Small Rt breast outer intramammary LN. No e/o malignancy elsewhere.||Radiology Note: Left breast upper outer quadrant mass mildly suspicious. Invasive lobular cancer in left breast is obscured by post-biopsy hematoma.",
+          "Prior Surgery #1": null,
+          "Surgery Date": "November 9th, 2022",
+          "Intent-Timing": "Curative - Definitive - Adjuvant",
+          "Surgery Name": "Bilateral Skin Sparing Mastectomy + Left Axillary Sentinel Lymph Node(s) Dissection + Immediate Bilateral Breast Reconstruction",
+          "Pathological Tumor Site": "Rt Breast",
+          "Pathological Tumor Size (Cm)": "4.0",
+          "Final Margins- Surgery": "Negative (>10mm)",
+          "Number Of Pathological Left Axillary Sentinel Lymph Nodes Positive/Resected": "0/3",
+          "Ductal Carcinoma In Situ": "No",
+          "Pathology Note": "Distant recurrence risk at 9 years with aromatase inhibitor or tamoxifen alone - 4%. Estrogen and Progesterone receptor status reported as positive. HER2 Neu status reported as negative. <1% absolute chemotherapy benefit.",
+          "Lymphovascular Invasion": "Negative",
+          "Pathological Anatomic TNM Stage": "Stage IIA - T2 N0(sn) M0",
+          "Pathological Prognostic TNM Stage": "Stage IB - T2 N0(sn) M0, ER+, PR+, HER2 Neu-, Grade II",
+          "Clinical Note": "\"She underwent bilateral breast tissue expander removal and breast implant insertion.\"",
+          "Oncotype Dx": "13",
+          "Prior Hormone Therapy #1": null,
+          "Treatment Start Date": "December 7th, 2022",
+          "Therapy/Regimen": "Leuprolide(3.75)q28#/Tamoxifen(20)d1-d30_q30#",
+          "Treatment End Date": "Ongoing",
+          "Hormone Therapy - Side Effect(S)": "Hot flashes",
+          "Radiology Note": "4.6 cm heterogeneous fluid collection at left upper outer quadrant, immediately overlying the tissue expander/implant. In light of the clinical history, this is worrisome for abscess formation.",
+          "Bone Scan": "Normal bone density.||Note: From clinical note; source report not available.\n",
+          "Functional Status- ECOG Score": "0",
+          "General Condition": "Able to do activities of daily living without assistance; symptoms include hot flashes, headache.",
+          "Current Plan": "\"She is clinically without evidence of recurrence. She is currently on leuprolide/tamoxifen with reasonable tolerance. She does continue to have a number of symptoms/side effects. She understands we are planning for a minimum of 5 years . . . Will continue to monitor bone density every 2 years . . . If we ultimately continue on leuprolide then we will plan to consider addition of zoledronic acid moving forward.\"",
+          "ICD10": "C50.812 (Malignant neoplasm of overlapping sites of left female breast)"
+        },
+        "Past Medical History": {
+          "Alopecia Areata": null,
+          "Eczema": null,
+          "Seasonal Allergy": null
+        },
+        "Past Surgical History": {
+          "Cesarean Section": null
+        },
+        "GYN History": {
+          "Gravida": "1",
+          "Para": "1",
+          "Menopausal Status": "Premenopausal",
+          "History Of Oral Contraceptive Use": "Yes",
+          "History Of Hormone Replacement": "Not Available"
+        },
+        "Family History": {
+          "Family History Of Cancer": "None",
+          "Family History - Other": "Yes (Paternal Grandmother - Osteoporosis)"
+        },
+        "Social History": {
+          "Smoking History": "Yes - 0.5 Pack Years [Quit in 2000]",
+          "Note": "Alternate report(s) indicate 0.3 pack years.",
+          "Alcohol History": "Yes (Not currently)",
+          "Drug Use": "No",
+          "Married": null
+        },
+        "Allergies": {},
+        "Medications": {}
+      }
+    }
+  },
+  {
+    "patient_id": "63295",
+    "class": [
+      "NAV_25"
+    ],
+    "source": "parquet",
+    "patient_data": {
+      "case_id": "63295",
+      "survey_creation_date": "2023-11-14 14:10:26.560829",
+      "medical_data": {
+        "HPI": {
+          "Clinical Context": "42 year old woman with stage IA (T1c N0 M0) breast cancer, invasive ductal carcinoma,  Estrogen Receptor (ER) status positive, Progesterone Receptor (PR) status positive, HER2 Neu status negative, germline BRCA negative; underwent left lumpectomy/left deep axillary node biopsy [September 2023]; on docetaxel/cyclophosphamide [October 2023 - ]."
+        },
+        "Treating Institution": {},
+        "Provider Name 1": {},
+        "Provider Name 2": {},
+        "Provider Name 3": {},
+        "Oncology History": {
+          "Current Diagnosis": "Early Breast Cancer",
+          "Age": "42 Years Old",
+          "Gender": "Female",
+          "Complaint(S)": "Lt breast/chest wall cyst, pain",
+          "Breast Cancer Laterality": "Left",
+          "Abnormal Ipsilateral Mammogram": "1.0 cm inferior Lt breast posterior depth lesion; microcalcifications. Lt axillary LN.",
+          "Note": "Please [see](s3:Currentplan_Redacted-92cbd759-2b19-4e1b-aca7-b8ebe026b18b.pdf) current plan.",
+          "Diagnosis Made By": "Germline Testing (Ambry) - Saliva",
+          "Malignant Breast Disease": "Invasive Ductal Carcinoma",
+          "Cancer Grade": "II",
+          "MRBS": "6",
+          "Ductal Carcinoma In Situ": "Yes",
+          "Pathology Note": "Ductal Carcinoma In Situ with the features of cribriform pattern, necrosis, high nuclear grade.",
+          "Lymphovascular Invasion": "Negative",
+          "Estrogen Receptors ER - Status": "Positive",
+          "Estrogen Receptors ER - IHC": "77%",
+          "Progesterone Receptors PR - Status": "Positive",
+          "Progesterone Receptors PR - IHC": "98%",
+          "HER 2 NEU Receptors - Status": "Negative",
+          "HER 2 NEU Receptors - IHC": "1+",
+          "Germline Testing": "8 Gene Panel",
+          "Germline Testing Note": "No pathogenic mutations, variants of unknown significance or gross deletions or duplications were detected.",
+          "Germline Testing Negative": "ATM, BRCA1, BRCA2, CDH1, CHEK2, PALB2, PTEN, TP53 negative in an 8 gene panel.",
+          "Clinical Note": "\"Due to the fact that she is premenopausal with a high Oncotype recurrence scores, I do recommend adjuvant chemotherapy. Choice of therapy would be 4 cycles of TC . . . After chemotherapy she will require adjuvant radiation therapy as she had a lumpectomy followed by adjuvant endocrine therapy. She is not interested in fertility preservation therefore no need for leuprolide.\"",
+          "Prior Surgery #1": null,
+          "Surgery Date": "September 27th, 2023",
+          "Intent-Timing": "Curative - Definitive - Adjuvant",
+          "Surgery Name": "Left Breast Lumpectomy + Left Deep Axillary Node Biopsy",
+          "Pathological Tumor Site": "Left Breast",
+          "Pathological Tumor Size (Cm)": "1.4*1.3*0.8",
+          "Final Margins- Surgery": "Negative (1-10mm)",
+          "Number Of Pathological Sentinel Lymph Nodes Positive/Resected": "0/2",
+          "Pathological Anatomic TNM Stage": "Stage IA - T1c N0 Mx",
+          "Pathological Prognostic TNM Stage": "Stage IA - T1c N0 Mx, ER+, PR+, HER2 -, Grade II",
+          "Oncotype Dx": "26||Pathology Note: Distant recurrence risk at 9 years with aromatase inhibitor or tamoxifen alone - 16%. Estrogen and Progesterone receptor status\nreported as positive. HER2 Neu status reported as negative. > 15% absolute chemotherapy benefit.",
+          "Prior Chemotherapy #1": null,
+          "Treatment Start Date": "October 31st, 2023",
+          "Therapy/Regimen": "Docetaxel(75)/Cyclophosphamide(600)_q21#",
+          "Treatment End Date": "Ongoing",
+          "Chemotherapy - Side Effect(S)": "Nausea, mouth sores",
+          "CBC": null,
+          "WBC": "1.8 (Low)",
+          "Chem 7": "WNL",
+          "LFT": "WNL",
+          "Functional Status- ECOG Score": "1",
+          "General Condition": "Able to do activities of daily living without assistance; symptoms include heavy menstrual cycles, nausea, oral soreness with mild oral sores, pica symptoms, fatigue, pale conjunctiva.",
+          "Current Plan": "\"Heavy menstrual cycle. She continues to follow with her gynecologist closely . . . Continue with TC, cycle 2-day 1 on 11/21/2023 . . . After completing adjuvant chemotherapy she will require adjuvant radiation therapy followed by adjuvant endocrine therapy.\"",
+          "ICD10": "C50.912 (Malignant neoplasm of unspecified site of left female breast)"
+        },
+        "Past Medical History": {
+          "Hidradenitis Suppurativa Of Underarm": null,
+          "Iron Deficiency Anemia": null,
+          "Menometrorrhagia": null,
+          "Methicillin-Resistant Staphylococcus Aureus Infection Of Throat": null,
+          "Vitamin D Deficiency": null
+        },
+        "Past Surgical History": {
+          "Cervix Dilation": null,
+          "CryoSurgery": null,
+          "Loop Electrosurgical Excision Procedure": null,
+          "Sweat Gland Removal / Hidradenitis Surgery": null
+        },
+        "GYN History": {
+          "Gravida": "5",
+          "Para": "4",
+          "Menopausal Status": "Premenopausal",
+          "History Of Oral Contraceptive Use": "Yes (Etonogestrel)",
+          "History Of Hormone Replacement": "No",
+          "Desires Fertility Preservation": "No"
+        },
+        "Family History": {
+          "Family History Of Cancer": "Yes (Maternal Grandmother, Maternal Aunt 1, Maternal Aunt 2 - Breast Ca; Paternal Grandfather - Stomach Ca)",
+          "Family History - Other": "None"
+        },
+        "Social History": {
+          "Smoking History": "No",
+          "Alcohol History": "Yes",
+          "Note": "Alternate report(s) indicate no history of alcohol consumption.",
+          "Drug Use": "No",
+          "Single": null
+        },
+        "Allergies": {},
+        "Medications": {}
+      }
+    }
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "patient_id": "63071",
+    "class": [
+      "NAV_33",
+      "NAV_5"
+    ],
+    "source": "parquet",
+    "patient_data": {
+      "case_id": "63071",
+      "survey_creation_date": "2023-12-14 05:16:02.275316",
+      "medical_data": {
+        "HPI": {
+          "Clinical Context": "42 year old woman with stage IIIC (T4d N1 M0) inflammatory breast cancer, invasive ductal carcinoma, Estrogen Receptor (ER) status positive, Progesterone Receptor (PR) status negative, HER2 Neu status negative; on doxorubicin/cyclophosphamide [October 2023 - ]."
+        },
+        "Treating Institution": {},
+        "Provider Name 1": {},
+        "Oncology History": {
+          "Current Diagnosis": "Locally Advanced Breast Cancer",
+          "Age": "42 Years Old",
+          "Gender": "Female",
+          "Complaint(S)": "Lt breast lump, pain, redness",
+          "Breast Cancer Laterality": "Left",
+          "Mammogram - Lt/Rt Breast": "3.2 cm Lt breast subareolar lesion.",
+          "Ipsilateral - Mass Character On US": "2.4*2.4*1.5 cm Lt breast upper inner quadrant retroareolar lesion; abutment of 1.4*0.9*0.8 cm complicated cyst. Lt central breast skin thickening. 2.2*2.0*1.7 cm Lt axillary LN.",
+          "BIRADS": "V",
+          "Diagnosis Made By": "Fine Needle Aspiration Cytology (FNAC) - Lt Axillary LN",
+          "Malignant Breast Disease": "Invasive Ductal Carcinoma",
+          "Cancer Grade": "III",
+          "Estrogen Receptors ER - Status": "Positive",
+          "Estrogen Receptors ER - IHC": "90%",
+          "Progesterone Receptors PR - Status": "Negative",
+          "Progesterone Receptors PR - IHC": "1%",
+          "HER 2 NEU Receptors - Status": "Negative",
+          "HER 2 NEU Receptors - IHC": "0",
+          "Ki67": "60-70%",
+          "Note": "Please [see](s3:current_plan_Redacted-8c165955-a9c3-4e4f-8991-4a3dbc20cd8d.pdf) current plan.",
+          "Clinical Note": "\"She has an aggressive breast cancer, consistent with inflammatory breast cancer on exam. She has an enlarged axillary lymph node . . . She has had genetics, results pending . . . I agree with staging either PET/CT or CT scans + bone scan to exclude distant metastatic disease . . . I  would recommend neoadjuvant chemotherapy with three drug regimen - we discussed doxorubicin /cyclophosphamide/paclitaxel today.\"",
+          "FDG- PET CT": "2.4 cm Lt breast upper inner quadrant retroareolar lesion; skin thickening surrounding areola (high FDG avid). 2.0*1.6*1.6 cm Lt axillary LN (SUV 11.6). 0.4 cm Rt femoral, 1.4 cm Rt iliac bone sclerotic lesions. No e/o malignancy elsewhere.||Radiology Note: Elevated metabolism within left breast carcinoma and within a solitary left axillary lymph node metastasis. Normal metabolism within two sclerotic lesions in right femur and right iliac bone, most likely incidental bone islands.",
+          "Clinical Anatomic TNM Stage": "Stage IIIB - T4d N1 M0",
+          "Clinical Prognostic TNM Stage": "Stage IIIC - T4 N1 M0 ER+, PR-, HER2 Neu-, Grade III",
+          "Prior Chemotherapy #1": null,
+          "Treatment Start Date": "October 10th, 2023",
+          "Intent-Timing": "Curative - Definitive - Neoadjuvant",
+          "Therapy/Regimen": "Doxorubicin(60)/Cyclophosphamide(600)_q14#",
+          "Treatment End Date": "Ongoing",
+          "CBC": "WNL",
+          "Chem 7": "WNL",
+          "LFT": "WNL",
+          "EF": "60%",
+          "Functional Status- ECOG Score": "1",
+          "General Condition": "Able to do activities of daily living without assistance; no significant disease related symptoms.",
+          "Current Plan": "Doxorubicin and cyclophosphamide (dose dense) q14d followed by paclitaxel(80) weekly.",
+          "ICD10": "C50.012 (Malignant neoplasm of nipple and areola, left female breast)"
+        },
+        "Past Medical History": {
+          "Hypertension (High BP)": null,
+          "Gastroesophageal Reflux Disease": null
+        },
+        "Past Surgical History": {},
+        "GYN History": {
+          "Gravida": "4",
+          "Para": "4",
+          "Menopausal Status": "Premenopausal",
+          "History Of Oral Contraceptive Use": "No",
+          "History Of Hormone Replacement": "No"
+        },
+        "Family History": {
+          "Family History Of Cancer": "Yes (Mother, Maternal Aunt - Breast Ca, Father - Prostate Ca, Skin Ca)"
+        },
+        "Social History": {
+          "Smoking History": "No",
+          "Alcohol History": "Yes (socially)",
+          "Note": "Average 1 drinks per week.",
+          "Durg Use": "No",
+          "Married": null
+        },
+        "Allergies": {},
+        "Medications": {}
+      }
+    }
+  }
+]

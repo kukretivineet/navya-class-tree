@@ -1,0 +1,127 @@
+[
+  {
+    "patient_id": "72826",
+    "class": [
+      "NAV_7"
+    ],
+    "source": "parquet",
+    "patient_data": {
+      "case_id": "72826",
+      "survey_creation_date": "2024-10-22 22:57:29.693724",
+      "medical_data": {
+        "HPI": {
+          "Clinical Context": "64 year old woman with stage IIB (T2 N1 M0) breast cancer,  invasive ductal carcinoma, Estrogen Receptor (ER) status low positive, Progesterone Receptor (PR) status low positive, HER2 Neu status negative; underwent dose dense doxorubicin/cyclophosphamide --> paclitaxel [February 2024 - June 2024] --> bilateral skin sparing mastectomy/right axillary sentinel lymph node(s) dissection [August 2024]."
+        },
+        "Treating Institution": {},
+        "Provider Name 1": {},
+        "Provider Name 2": {},
+        "Provider Name 3": {},
+        "Oncology History": {
+          "Current Diagnosis": "Locally Advanced Breast Cancer",
+          "Age": "64 Years Old",
+          "Gender": "Female",
+          "Complaint(S)": "Rt breast lump; Rt axillary lymphadenopathy",
+          "Breast Cancer Laterality": "Right",
+          "Mammogram - Lt/Rt Breast": "2.2 cm Rt breast lesion. Rt axillary LN. No e/o malignancy in Lt breast.",
+          "Ipsilateral - Mass Character On US": "2.2*1.7*1.6 cm Rt breast  upper central aspect lesion, 5 cm from nipple. 4.3*3.8*2.3 cm Rt axillary LN; complete effacement of fatty hilum.",
+          "Radiology Note": "Palpable right breast mass - concerning for primary breast malignancy. Suspicious right axillary lymph node, concerning for metastatic nodal disease.",
+          "BIRADS": "V",
+          "MSKCC Pathology Review": null,
+          "Diagnosis Made By": "Genetic Testing - ?",
+          "Malignant Breast Disease": "Invasive Ductal Carcinoma",
+          "Cancer Grade": "III",
+          "MRBS": "8-9",
+          "Ductal Carcinoma In Situ": "Yes (Nuclear grade III)",
+          "Lymphovascular Invasion": "Positive (Extensive)",
+          "Microcalcifications": "No",
+          "Estrogen Receptors ER - Status": "Low Positive",
+          "Estrogen Receptors ER - IHC": "13%",
+          "Progesterone Receptors PR - Status": "Low Positive",
+          "Progesterone Receptors PR - IHC": "0%",
+          "HER 2 NEU Receptors - Status": "Negative",
+          "HER 2 NEU Receptors - IHC": "1+",
+          "HER 2 NEU Receptors - FISH": "Not Overexpressed",
+          "IHC- Positive": "E-Cadherin",
+          "Ki67": "67%",
+          "Malignant Disease": "Carcinoma",
+          "Pathology Note": "Left breast is benign.",
+          "Note": "Please [see](s3:Currentplan_Redacted-41b88875-3c82-41bc-9d0c-889d1437f028.pdf) current plan.",
+          "MRI Lt/Rt Breast": "2.4 cm Rt breast upper central aspect lesion. Bulky Rt axillary LN. No e/o malignancy in Lt breast.",
+          "FDG- PET CT": "Rt breast lesion. Rt axillary/subpectoral LN.\nNo e/o malignancy elsewhere.",
+          "Clinical Anatomic TNM Stage": "Stage IIB - T2 N1 M0",
+          "Clinical Prognostic TNM Stage": "Stage IIB - T2 N1 M0 ER+, PR-, Her2 Neu-, Grade III",
+          "Prior Chemotherapy #1": null,
+          "Treatment Start Date": "February 12th, 2024",
+          "Intent-Timing": "Curative - Definitive - Delayed",
+          "Therapy/Regimen": "Dose Dense Doxorubicin/Cyclophosphamide#4--> Paclitaxel#12",
+          "Treatment End Date": "circa June 2024",
+          "Chemotherapy - Side Effect(S)": "Grade IV neutropenia, neuropathy",
+          "MRI - Lt/Rt Breast": "Rt breast upper central aspect lesion. 1.3*1.0 cm Rt axillary LN. No e/o malignancy in Lt breast.||Radiology Note: Known malignancy in right breast at 12:00 and biopsy- proven metastatic lymph node in the right axilla have significantly decreased since the prior exam consistent with positive treatment response.\n",
+          "Prior Surgery #1": null,
+          "Surgery Date": "August 16th, 2024",
+          "Surgery Name": "Bilateral Skin Sparing Mastectomy + Right Axillary Sentinel Lymph Node(s) Dissection",
+          "Pathological Tumor Site": "Rt Breast",
+          "Pathological Tumor Size (Cm)": "0.2 - 0.9 (microscopically)",
+          "Tumor Focality": "Multifocal",
+          "Final Margins - Surgery": "Close Margin (<1mm)",
+          "Number Of Pathological Right Axillary Lymph Nodes Positive/Resected": "1/1",
+          "Pathological Axillary Lymph Node Size (Cm)": "0.25",
+          "Pathological Right Axillary Lymph Node Size (Cm)": "0.25",
+          "Extracapsular Extension": "Yes (< 2 mm)",
+          "Number Of Pathological Right Sentinel Lymph Nodes Positive/Resected": "1/1",
+          "Pathological Right Sentinel Lymph Node Size (Cm)": "0.6",
+          "Mitotic Rate": "18 mitoses/10 hpf",
+          "Necrosis": "Yes",
+          "Calcification": "Yes",
+          "Extensive Intraductal Component": "No",
+          "Estrogen Receptors ER - Allred": "3/8",
+          "Progesterone Receptors PR - Allred": "4/8",
+          "Pathological Anatomic TNM Stage": "Stage IIB - ?T2 N1 M0",
+          "Pathological Prognostic TNM Stage": "Stage IIIA - ?T2 N1 M0 ER-, PR-, Her2 Neu-, Grade III",
+          "Clinical Note  - Medical Oncology": "\"Reviewed options since at surgery she still had both residual tumor at the primary site and in lymph node . . . Conversion to TNBC in this setting can certainly be seen, not very common . . . Appropriate way to treat this would be to add one year of adjuvant pembrolizumab and to strongly consider six months of capecitabine therapy . . . Would generally advocate starting the pembrolizumab in the relatively near future, maybe a week or 2, capecitabine after completion of radiation.\"",
+          "Genetic Testing": "No pathogenic mutations, variants of unknown significance or gross deletions or duplications were detected.",
+          "Clinical Note": "\"She may be eligible for BRE 409, adjuvant trial . . . May be difficult for her to meet eligibility criteria due to initially ER positive. She is a candidate for iCaRe2/BCCR integrated cancer repository for cancer research.\"",
+          "Functional Status- ECOG Score": "0",
+          "General Condition": "Able to do activities of daily living without assistance; no significant disease related symptoms.",
+          "Current Plan": "\"Findings on surgical pathology could be interpreted in light of previous trials (AMAROS in the breast conservation and post-mastectomy setting, Z11 for breast conservation) . . . Regardless of the results of completion axillary dissection, she would be recommended additional treatment with right chest wall and comprehensive nodal radiation therapy . . . There may also be a role for integrated boost to the area of extranodal extension and preoperative palpable right axillary lymph node with adjuvant radiation therapy including comprehensive nodal coverage to offer additional local/regional control . . . will plan to proceed with adjuvant radiation therapy to the right chest wall/reconstructed breast and comprehensive regional lymph nodes . . . Per clinical trial design and guidelines, pembrolizumab can be started prior to and concurrent with radiation therapy at the discretion of medical oncology and capecitabine this typically started after completion of adjuvant radiation therapy.\"",
+          "Patient Note": "Patient is looking for information on two supplements: 1) Coenzyme Q10, which she took to mitigate side effects from atorvastatin and during chemotherapy with doxorubicin and paclitaxel, took it along with levocarnitine. 2) Iron (18 mg) for low blood counts, but still in the normal-range. She is aware that probiotics and echinacea should not be administered along with immunotherapy and seeks further guidance on any other medications with significant contraindications with this therapy.",
+          "ICD10": "C50.111 (Malignant neoplasm of central portion of right female breast)"
+        },
+        "Past Medical History": {
+          "Colon Polyps": null,
+          "Degenerative Joint Disease": null,
+          "Diverticulosis/Diverticulitis": null,
+          "Gastroesophageal Reflux Disease": null,
+          "Hyperlipidemia": null,
+          "Hypertension (High BP)": null,
+          "Prediabetes": null,
+          "Thyroid Disorder": null,
+          "Vertigo": null
+        },
+        "Past Surgical History": {
+          "Bilateral Breast Saline Implants": null,
+          "Cesarean Section": null,
+          "Eye Surgery": null,
+          "Sinus Surgery": null
+        },
+        "GYN History": {
+          "Gravida": "Not Available",
+          "Para": "Not Available",
+          "Menopausal Status": "Postmenopausal"
+        },
+        "Family History": {
+          "Family History Of Cancer": "Yes (Father - Lung Ca)",
+          "Family History - Other": "Yes (Mother - Emphysema, Hyperlipidemia, Myocardial Infraction; Father - Heart Disease; Brother - Heart Failure)"
+        },
+        "Social History": {
+          "Smoking History": "No",
+          "Alcohol History": "Yes (occasionally)||Note: 1-2 drinks per week. ",
+          "Drug Use": "Yes [Quit]",
+          "Married": null
+        },
+        "Allergies": {},
+        "Medications": {}
+      }
+    }
+  }
+]

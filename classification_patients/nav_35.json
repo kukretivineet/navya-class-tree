@@ -1,0 +1,95 @@
+[
+  {
+    "patient_id": "76221",
+    "class": [
+      "NAV_35"
+    ],
+    "source": "parquet",
+    "patient_data": {
+      "case_id": "76221",
+      "survey_creation_date": "2025-03-04 19:56:20.954626",
+      "medical_data": {
+        "Appointment Provider": "Dr. Geethapriya Rajasekaran Rathnakumar (Medical Oncologist/Hematologist)",
+        "Appointment Date": "March 6th, 2025",
+        "Note": "Created per available reports in the Health Information Exchange prior to patient intake and first appointment.",
+        "HPI": {},
+        "Past Medical History": {},
+        "Past Surgical History": {},
+        "GYN History": {},
+        "Family History": {
+          "Family History Of Cancer": "Yes (Mother - Lung Ca; Sister - Cervical Ca)",
+          "Family History - Other": "Yes (Father - Liver Cirrhosis)"
+        },
+        "Social History": {
+          "Smoking History": "Yes - 37.5 Pack Years [Quit in 2021]",
+          "Alcohol History": "Yes (rarely)",
+          "Drug Use": "No",
+          "Married": null
+        },
+        "Allergies": {},
+        "Medications": {},
+        "Review Of Available Records / Oncology History": {
+          "Treating Institution": "Florida Cancer Specialists, Hudson North, Florida",
+          "Provider Name 1": "Dr. Gajanan Kulkarni (Medical Oncologist/Hematologist)",
+          "Provider Name 2": "Dr. Kristina N. Soltes, DO (Surgeon)"
+        },
+        "Oncology History": {
+          "Reason For Referral": "Malignant Phyllodes Tumor",
+          "Age": "52 Years Old",
+          "Gender": "Female",
+          "Complaint(S)": "Rt breast lump, pain",
+          "Breast Cancer Laterality": "Right",
+          "Abnormal Ipsilateral Mammogram": "8.1*6.7*4.2 cm Rt breast 7 to 10 o'clock position lesion; peripheral vascularity. 7.5*5.9*5.4 cm Rt breast lesion, medial to the complex collection; internal vascularity.||Note: From clinical note; source report not available.",
+          "Clinical Note": "\"Assuming she is an appropriate surgical candidate, I think conservation excision would offer best chance at arriving at a definitive diagnosis, unfortunately due to the size I feel she would require a mastectomy . . . Due to the location and size of the mass I do not feel we would be able to save the nipple and areola . . . She wishes to proceed with a right breast mastectomy.\"||Note: Metastatic workup prior to surgery not done.",
+          "Mammogram - Lt/Rt Breast": "13 cm Rt breast lesion, occupying almost the entire breast. No e/o malignancy in Lt breast.",
+          "BIRADS": "V",
+          "Diagnosis Made By": "Core Biopsy - Rt Breast",
+          "Pathology Note": "Mammary parenchyma with adenosis and ductal hyperplasia. Low grade spindle cell proliferation with myxoid stroma.",
+          "Note": "Please [see](s3:CurrentPlan-ca48091f-19a3-4fe1-8d18-56aa350a63a3.pdf) current plan.",
+          "Pathological Tumor Size (Cm)": "15.0",
+          "Final Margins- Surgery": "Close Margin (<1 mm)||Pathology Note: Tumor is <1 mm from the nearest inked anterior-superior margin of excision.",
+          "Malignant Breast Disease": "Malignant Phyllodes Tumor||Pathology Note: Tumor shows stromal overgrowth with stromal nuclear pleomorphism and atypia.",
+          "Cancer Grade": "I",
+          "Mitotic Rate": "14/10 hpf",
+          "IHC- Positive": "CD34, E-Cadherin, p63",
+          "IHC- Negative": "CK5/6",
+          "Pathologic TNM Stage": "T3 Nx Mx",
+          "CT Chest": "0.4 cm RUL lung nodule. RUL subpleural focal ground glass opacity.||Radiology Note: Emphysematous changes in bilateral lung fields.",
+          "Lung RADS": "2",
+          "Current Plan": "\"Malignant phyllodes tumor right breast s/p right mastectomy . . . Mastectomy wound healing slowly . . . Dr. Soltes keeping close watch on mastectomy wound . . . Presented at tumor board and recommendation was made to get second opinion from MCC. Results of CT Chest reviewed with her. To see Dr. Soliman at MCC for further recommendation and advice regarding management of phyllodes tumor after mastectomy. Follow CBC closely. Will need XRT to left chest wall. Monitor LFTs.\"",
+          "Physical Exam": "Pending in-person evaluation.",
+          "Assessment": "52 year old woman with T3 Nx Mx malignant phyllodes tumor, Estrogen Receptor (ER), Progesterone Receptor (PR), HER2 Neu status not reported; underwent right breast simple mastectomy [January 2025]; close margin; referred to Moffitt for further recommendation [February 2025].",
+          "Functional Status- ECOG Score": "0",
+          "General Condition": "Able to do activities of daily living without assistance; no significant disease related symptoms.",
+          "ICD10": "C50.811 (Malignant neoplasm of overlapping sites of right female breast)",
+          "Plan": "Pending in-person evaluation."
+        },
+        "Thematic Presentation Of Reports": {},
+        "Outside Radiology": {
+          "Abnormal Ipsilateral Mammogram": "8.1*6.7*4.2 cm Rt breast 7 to 10 o'clock position lesion; peripheral vascularity. 7.5*5.9*5.4 cm Rt breast lesion, medial to the complex collection; internal vascularity.||Note: From clinical note; source report not available.",
+          "Mammogram - Lt/Rt Breast": "13 cm Rt breast lesion, occupying almost the entire breast. No e/o malignancy in Lt breast.",
+          "CT Chest": "0.4 cm RUL lung nodule. RUL subpleural focal ground glass opacity.||Radiology Note: Emphysematous changes in bilateral lung fields.",
+          "Lung RADS": "2"
+        },
+        "Outside Pathology": {
+          "Diagnosis Made By": "Core Biopsy - Rt Breast",
+          "Pathology Note": "Mammary parenchyma with adenosis and ductal hyperplasia. Low grade spindle cell proliferation with myxoid stroma.",
+          "Note": "Please [see](s3:SurgicalPathologyReview_January13th_2025_-df11a5fa-9ca0-4173-8945-03e56b76beab.pdf) pathology review report.",
+          "Pathological Tumor Size (Cm)": "15.0",
+          "Final Margins- Surgery": "Close Margin (<1 mm)||Pathology Note: Tumor is <1 mm from the nearest inked anterior-superior margin of excision.",
+          "Malignant Breast Disease": "Malignant Phyllodes Tumor||Pathology Note: Tumor shows stromal overgrowth with stromal nuclear pleomorphism and atypia.",
+          "Cancer Grade": "I",
+          "Mitotic Rate": "14/10 hpf",
+          "IHC- Positive": "CD34, E-Cadherin, p63",
+          "IHC- Negative": "CK5/6",
+          "Pathologic TNM Stage": "T3 Nx Mx"
+        },
+        "Outside Labs": {
+          "CBC": "WNL",
+          "Chem 7": "WNL",
+          "LFT": "WNL"
+        }
+      }
+    }
+  }
+]

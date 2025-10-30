@@ -1,0 +1,539 @@
+[
+  {
+    "patient_id": "52212",
+    "class": [
+      "NAV_1"
+    ],
+    "source": "parquet",
+    "patient_data": {
+      "case_id": "52212",
+      "survey_creation_date": "2022-11-18 05:41:20.351834",
+      "medical_data": {
+        "HPI": {
+          "Clinical Context": "28F with stage IIIB breast cancer, invasive ductal carcinoma, ER-/PR-/HER2-, germline BRCA-; treatment naive."
+        },
+        "Treating Institution": {},
+        "Provider Name 1": {},
+        "Provider Name 2": {},
+        "Past Medical History": {
+          "PMH": "GERD"
+        },
+        "Past Surgical History": {
+          "PSH": "None||Cholecystectomy"
+        },
+        "Oncology History": {
+          "Current Diagnosis": "Locally Advanced Breast Cancer",
+          "Age": "28 Years Old",
+          "Gender": "Female",
+          "Menopausal Status": "Premenopausal",
+          "Complaint(S)": "Lt breast lump; Lt breast pain",
+          "Breast Cancer Laterality": "Left",
+          "Note": "Initial mammogram, ultrasound not available.",
+          "FDG- PET CT": "7.1*6.4*5.2 cm Lt inner quadrant lesion (SUV 20.5); with extension to skin, muscle. 0.7 cm Lt axillary LN (SUV 5.2). 5.9*5.7*5.2 cm Rt adnexal cyst (non FDG avid). No e/o malignancy elsewhere.",
+          "Diagnosis Made By": "Germline Testing",
+          "Malignant Breast Disease": "Invasive Ductal Carcinoma",
+          "Cancer Grade": "II",
+          "MRBS": "7",
+          "Ductal Carcinoma In Situ": "No",
+          "Estrogen Receptors ER - Status": "Negative",
+          "Estrogen Receptors ER - IHC": "0",
+          "Progesterone Receptors PR - Status": "Negative",
+          "Progesterone Receptors PR - IHC": "0",
+          "HER 2 NEU Receptors - Status": "Negative",
+          "HER 2 NEU Receptors - IHC": "1+",
+          "Ki67": "40%||\n\n",
+          "BRCA1": "Negative",
+          "BRCA2": "Negative",
+          "Clinical TNM Stage": "Stage IIIB - T4 N1 M0",
+          "CBC": "WNL",
+          "Chem 7": "WNL",
+          "LFT": "WNL",
+          "EF": "65%",
+          "Functional Status- ECOG Score": "0",
+          "General Condition": "Able to do activities of daily living without assistance; no significant disease related symptoms.",
+          "ICD10": "C50.212 (Malignant neoplasm of upper-inner quadrant of left female breast)"
+        },
+        "new-key": {
+          "Gravida": "0",
+          "Para": "0",
+          "Menopausal Status": "Premenopausal"
+        },
+        "Family History": {
+          "Family History Of Cancer": "No"
+        },
+        "Social History": {
+          "Smoking History": "No",
+          "Alcohol History": "No",
+          "Drug Use": "No"
+        },
+        "Allergies": {},
+        "Medications": {}
+      }
+    }
+  },
+  {
+    "patient_id": "65282",
+    "class": [
+      "NAV_1"
+    ],
+    "source": "parquet",
+    "patient_data": {
+      "case_id": "65282",
+      "survey_creation_date": "2024-01-26 10:54:31.577794",
+      "medical_data": {
+        "HPI": {
+          "Clinical Context": "56 year old woman with stage IA (T1c N0 Mx) breast cancer, invasive ductal carcinoma, Estrogen Receptor (ER) status positive, Progesterone Receptor (PR) status positive, HER2 Neu status negative; planned for lumpectomy [December 2023]."
+        },
+        "Treating Institution": {},
+        "Provider Name 1": {},
+        "Oncology History": {
+          "Current Diagnosis": "Early Breast Cancer",
+          "Age": "56 Years Old",
+          "Gender": "Female",
+          "Complaint(S)": "Screen detected",
+          "Breast Cancer Laterality": "Left",
+          "Abnormal Ipsilateral Mammogram": "Lt breast lower outer quadrant middle third lesion.",
+          "Ipsilateral - Mass Character On US": "1.4*0.8*0.7 cm Lt breast lower outer quadrant lesion, 7 cm from nipple.||Radiology Note: Suspicious . . . Lt breast leison.",
+          "BIRADS": "V",
+          "MSKCC Pathology Review": null,
+          "Diagnosis Made By": "US Guided - Core Biopsy - Lt Breast Lower Outer Quadrant",
+          "Malignant Breast Disease": "Invasive Ductal Carcinoma",
+          "Cancer Grade": "II",
+          "Pathology Note": "DCIS solid type, nuclear grade - intermediate to high.",
+          "MRBS": "8",
+          "Ductal Carcinoma In Situ": "Yes",
+          "Estrogen Receptors ER - Status": "Positive",
+          "Estrogen Receptors ER - IHC": ">95%",
+          "Progesterone Receptors PR - Status": "Positive",
+          "Progesterone Receptors PR - IHC": ">95%",
+          "HER 2 NEU Receptors - Status": "Negative",
+          "HER 2 NEU Receptors - IHC": "1+",
+          "Ki67": "25%",
+          "Note": "Please [see](s3:65282CurrentPlan-ba71af7c-acdc-456c-9c3d-bad4a0906f31.pdf) current plan.",
+          "MSKCC Radiology Review": null,
+          "US - Lt/Rt Breast": "1.5 cm Lt breast lower outer quadrant lesion, 7 cm from nipple. 0.4 cm Rt breast lumpectomy site lateral aspect lesion.||Radiology Note: Mass along the lateral aspect of the right lumpectomy site for which targeted ultrasound is recommended.",
+          "Clinical Anatomic TNM Stage": "Stage  IA - T1c N0 Mx",
+          "Clinical Prognostic TNM Stage": "Stage IA - T1c N0 Mx, ER+, PR+, HER2 Neu-, Grade II",
+          "Functional Status- ECOG Score": "Not Available",
+          "General Condition": "Able to do activities of daily living without assistance; no significant disease related symptoms.",
+          "Current Plan": "\"Favorable prognostic features and no strong indication for neoadjuvant therapy, and she would have no survival advantage to mastectomy. She accepts the recommendation for lumpectomy with sentinel node mapping, whole breast RT afterward with hormone\nblockade but final decisions regarding systemic chemotherapy are depending upon her final pathology staging . . . In about 3 weeks we will arrange a left SAVI directed lumpectomy with node mapping but the results of her genetic testing, if positive, may change recommendations.\"",
+          "ICD10": "C50.512 (Malignant neoplasm of lower-outer quadrant of left female breast)"
+        },
+        "Past Medical History": {
+          "Actinic Keratosis": null,
+          "Diverticulosis": null,
+          "Elevated Blood Pressure Without Diagnosis Of Hypertension": null,
+          "Female Pattern Hair Loss": null,
+          "Goiter": null,
+          "Hyperlipidemia": null,
+          "Inflamed Seborrheic Keratosis": null,
+          "Vitiligo": null
+        },
+        "Past Surgical History": {
+          "Cesarean Section": null,
+          "Lithotripsy": null,
+          "Right Breast Lumpectomy": null,
+          "Pathology Note": "Fibrocystic changes with florid ductal hyperplasia (no atypia), columnar alterations and apocrine metaplasia. No e/o atypia or malignancy. BRCA testing negative."
+        },
+        "GYN History": {
+          "Gravida": "3",
+          "Para": "2",
+          "Menopausal Status": "Postmenopausal",
+          "History Of Hormone Replacement": "No"
+        },
+        "Family History": {
+          "Family History Of Cancer": "Yes (Mother - Uterine Ca, Maternal Uncle 1 - Abdominal Ca, Maternal Uncle 2 - Colon Ca, Aunt - Breast  Ca)",
+          "Family History - Other": "Yes (Unknown Relative - Colonic Polyps)"
+        },
+        "Social History": {
+          "Smoking History": "No",
+          "Married": null
+        },
+        "Allergies": {},
+        "Medications": {}
+      }
+    }
+  },
+  {
+    "patient_id": "65698",
+    "class": [
+      "NAV_1"
+    ],
+    "source": "parquet",
+    "patient_data": {
+      "case_id": "65698",
+      "survey_creation_date": "2024-02-12 06:43:21.710286",
+      "medical_data": {
+        "HPI": {
+          "Clinical Context": "52 year old woman with ?stage I-IIA (?T1-T2 N0 Mx) breast cancer, invasive ductal carcinoma, Estrogen Receptor (ER) status positive, Progesterone Receptor (PR) status positive, HER2 Neu status negative; treatment naive; planned for mastectomy [November 2023]."
+        },
+        "Treating Institution": {},
+        "Provider Name 1": {},
+        "Oncology History": {
+          "Current Diagnosis": "Early Breast Cancer",
+          "Age": "52 Years Old",
+          "Gender": "Female",
+          "Complaint(S)": "Screen detected",
+          "Breast Cancer Laterality": "Left",
+          "MSKCC Radiology Review": null,
+          "Ipsilateral - Mass Character On US": "0.9*0.7*0.7 cm Lt breast lower inner quadrant lesion, 4 cm from nipple. 0.9*0.7*0.6 cm Lt breast lower central aspect lesion, 5 cm from nipple. 1.0*0.6*0.6 cm Lt breast lower central aspect lesion, 4 cm from nipple. No e/o Lt axillary LN.||Radiology Note: Slight interval increase in the additional abnormal mass at 6:00.",
+          "MSKCC Pathology Review": null,
+          "Diagnosis Made By": "Stereotactic Guided - Core Biopsy - Lt Breast",
+          "Tumor Site": "Lower Inner Quadrant (2)",
+          "Malignant Breast Disease": "Invasive Ductal Carcinoma",
+          "Cancer Grade": "II",
+          "Estrogen Receptors ER - Status": "Positive",
+          "Estrogen Receptors ER - IHC": "91-100%",
+          "Progesterone Receptors PR - Status": "Positive",
+          "Progesterone Receptors PR - IHC": "91-100%",
+          "HER 2 NEU Receptors - Status": "Negative",
+          "HER 2 NEU Receptors - IHC": "2+",
+          "HER 2 NEU Receptors - FISH": "Not Overexpressed",
+          "HER 2 NEU Receptors Average Copy Number/Nuclei": "2.1",
+          "HER 2 NEU / CEP 17 Ratio": "1.2",
+          "IHC- Positive": "E-cadherin, p120",
+          "IHC- Negative": "p63, SMMH",
+          "Ductal Carcinoma In Situ": "Yes (Grade II-III)",
+          "Pathology Note": "Architectural pattern is solid, cribriform.",
+          "Necrosis": "Yes",
+          "Note": "Metastatic workup and molecular profile testing report is not available.",
+          "MRI - Lt/Rt Breast": "Multiple subcm Lt breast lower central aspect middle depth lesions; extending over an area of 4.2*1.9 cm. No e/o malignancy in Rt breast.",
+          "Clinical Note": "\"She states she would like to avoid radiation. She is interested in bilateral mastectomies with reconstruction.\nShe understands that a prophylactic mastectomy does not change her overall prognosis or survival from this current breast cancer, but does wish to proceed. She desires symmetry and risk reduction. She is interested in possible autologous reconstruction . . . \nGiven her family history of breast and gastric cancer, consult placed to genetics.\"",
+          "Clinical Note - Plastic Surgeon": "\"As of right now will not need radiation or chemotherapy. Is unsure of the plan, at first the plan was bilateral mastectomy with Deep Inferior Epigastric Perforator (DIEP), then they discussed unilateral mastectomy with implants. Her inflammatory markers were high when they were tested, so she was leaning towards using her own tissue for reconstruction . . .  She is a good candidate for bilateral breast reconstruction with all types of reconstruction.\"",
+          "BIRADS": "VI",
+          "*;*": null,
+          "Ipsilateral - Mass Character On US - Radiology Note": "Redemonstrated these masses, with differences in measurements probably due\nto biopsy-site changes and differences in technique.",
+          "Clinical Anatomic TNM Stage": "?Stage I-IIA  - ?T1-T2 N0 Mx",
+          "Clinical Prognostic TNM Stage": "?Stage IA-IB - ?T1-T2 N0 Mx ER+, PR+, HER2 Neu-, Grade II",
+          "Functional Status- ECOG Score": "Not Available",
+          "General Condition": "Not Available",
+          "Current Plan": "Not Available",
+          "ICD10": "C50.312 (Malignant neoplasm of lower-inner quadrant of left female breast)"
+        },
+        "Past Medical History": {
+          "Attention Deficit Disorder": null,
+          "Bradycardia": null,
+          "Migraine": null,
+          "Obesity": null,
+          "Polyneuropathy": null,
+          "Shift Work Sleep Disorder": null
+        },
+        "Past Surgical History": {
+          "Two Cesarean Section": null,
+          "Wisdom Teeth": null
+        },
+        "GYN History": {
+          "Gravida": "5",
+          "Para": "4",
+          "Note": "For a couple years in her 20s, was administered with progesterone and estrogen after miscarriage.",
+          "Menopausal Status": "Postmenopausal",
+          "History Of Oral Contraceptive Use": "Yes"
+        },
+        "Family History": {
+          "Family History Of Cancer": "Yes (Maternal Grandmother - Breast Ca, Mother - Gastric Ca, Father - Kidney, Lung Ca)",
+          "Family History - Other": "Yes (Sister - Colon Polyps)"
+        },
+        "Social History": {
+          "Smoking History": "No",
+          "Alcohol History": "Yes (Occasionally)",
+          "Note": "2.0 standard drinks of alcohol. 1 glass of wine, 1 cans of beer per week.",
+          "Drug Use": "No",
+          "Married": null
+        },
+        "Allergies": {},
+        "Medications": {}
+      }
+    }
+  },
+  {
+    "patient_id": "67398",
+    "class": [
+      "NAV_1"
+    ],
+    "source": "parquet",
+    "patient_data": {
+      "case_id": "67398",
+      "survey_creation_date": "2024-04-02 03:08:10.662905",
+      "medical_data": {
+        "HPI": {
+          "Clinical Context": "61 year old woman with stage IA (T1a N0 Mx) breast cancer, invasive lobular carcinoma, Estrogen Receptor (ER) status positive, Progesterone Receptor (PR) status positive, HER2 Neu status negative; treatment naive."
+        },
+        "Treating Institution": {},
+        "Provider Name 1": {},
+        "Oncology History": {
+          "Current Diagnosis": "Early Breast Cancer",
+          "Age": "61 Years Old",
+          "Gender": "Female",
+          "Complaint(S)": "Screen detected",
+          "Breast Cancer Laterality": "Left",
+          "Clinical Note": "\"She reports no symptoms or palpable abnormalities to either breast prior to diagnosis, and continues to deny these symptoms today. She does have a reported history of breast cysts and had\npreviously been diagnosed with fibrocystic breast disease. She is regular about getting screening mammograms.\"",
+          "Mammogram - Lt/Rt Breast": "0.5 cm Lt breast upper inner quadrant middle depth lesion; 6.0 cm from nipple; spiculated. No e/o malignancy in Rt breast.",
+          "BIRADS": "II",
+          "Ipsilateral - Mass Character On US": "0.5 cm Lt breast upper inner quadrant lesion; 6.0 cm from nipple; spiculated. Lt breast cysts, largest 2.2*2.0*1.6 cm.",
+          "MSKCC Pathology Review": null,
+          "Diagnosis Made By": "Stereotactic Core Biopsy - Lt Breast Upper Inner Quadrant",
+          "Malignant Breast Disease": "Invasive Lobular Carcinoma",
+          "Cancer Grade": "II",
+          "MRBS": "6",
+          "Lobular Carcinoma In Situ": "Yes (Classic Type)",
+          "Lymphovascular Invasion": "Negative",
+          "Microcalcification": "No",
+          "Estrogen Receptors ER - Status": "Positive",
+          "Estrogen Receptors ER - IHC": "90%",
+          "Progesterone Receptors PR - Status": "Positive",
+          "Progesterone Receptors PR - IHC": "90%",
+          "HER 2 NEU Receptors - Status": "Negative",
+          "HER 2 NEU Receptors - IHC": "0",
+          "IHC- Positive": "p63",
+          "IHC- Negative": "E-Cadherin",
+          "Ki67": "10%",
+          "Note": "Please [see](s3:Current_plan_Redacted-cb9a2b6e-95c3-480e-8421-fc28a6db65a3.pdf) current plan.",
+          "Clinical TNM Stage": "Stage IA - T1a N0 Mx",
+          "Clinical Prognostic TNM Stage": "Stage IA - T1a N0 Mx  ER+, PR+, HER2 Neu-, Grade II",
+          "Functional Status- ECOG Score": "0",
+          "General Condition": "Able to do activities of daily living without assistance; no significant disease related symptoms.",
+          "Current Plan": "\"She will be meeting with surgical oncology today to discuss options for surgical management . . . Adjuvant chemotherapy may be indicated depending on her post-surgical outcome . . . Radiation therapy is to be determined . . . Will be a candidate for anti-estrogen therapy. Her most recent DEXA scan from April 2023 shows normal bone density. Will finalize plan after surgery and pathological stage known . . . Clinical suspicion for metastases very low, tumor is early stage and she reports no concerning symptoms. Per NCCN guidelines no staging scans indicated . . . Will be discussed in the multidisciplinary tumor board today . . . RTC after surgery+/- OncotypeDx.\"",
+          "ICD10": "C50.212 (Malignant neoplasm of upper-inner quadrant of left female breast)"
+        },
+        "Past Medical History": {
+          "Allergic Rhinitis": null,
+          "Fibrocystic Breast Disease": null,
+          "Hypothyroidism": null,
+          "Pre-Diabetes": null
+        },
+        "Past Surgical History": {
+          "Cesarean Section": null,
+          "Hernia Repair": null,
+          "Ovarian Cyst Removal": null
+        },
+        "GYN History": {
+          "Gravida": "1",
+          "Para": "1",
+          "Menopausal Status": "Postmenopausal",
+          "History Of Oral Contraceptive Use": "Yes",
+          "Note": "She was on hormone replacement therapy for about 6 months.",
+          "History Of Hormone Replacement": "Yes"
+        },
+        "Family History": {
+          "Family History Of Cancer": "Yes (Maternal Grandmother - Colon Cancer)",
+          "Family History - Other": "Yes (Mother - Congestive Heart Failure, Diabetes; Father - Alzheimer's/Dementia)"
+        },
+        "Social History": {
+          "Alcohol History": "Yes (Occasionally)",
+          "Note": "Alternate report(s) indicate no alcohol history.",
+          "Smoking History": "No",
+          "Drug Use": "No",
+          "Single": null
+        },
+        "Allergies": {},
+        "Medications": {}
+      }
+    }
+  },
+  {
+    "patient_id": "75282",
+    "class": [
+      "NAV_1"
+    ],
+    "source": "parquet",
+    "patient_data": {
+      "case_id": "75282",
+      "survey_creation_date": "2025-01-27 03:19:04.381048",
+      "medical_data": {
+        "HPI": {
+          "Clinical_context": "39 year old woman with stage IA (T1c N0 Mx) breast cancer, invasive ductal carcinoma, Estrogen Receptor (ER) status negative, Progesterone Receptor (PR) status negative, HER2 Neu status negative, germline BRCA negative; treatment naive."
+        },
+        "Treating Institution": {},
+        "Provider Name 1": {},
+        "Provider Name 2": {},
+        "Provider Name 3": {},
+        "Oncology History": {
+          "Current Diagnosis": "Early Breast Cancer",
+          "Age": "39 Years Old",
+          "Gender": "Female",
+          "Complaint(S)": "Lt breast lump",
+          "Breast Cancer Laterality": "Left",
+          "US - Lt/Rt Breast": "1.4*1.1*1.0 cm Lt breast upper inner quadrant lesion, 6 cm from nipple. No e/o malignancy in Rt breast.",
+          "Abnormal Ipsilateral Mammogram": "1.5 cm Lt breast upper inner quadrant lesion, 6 cm from nipple.",
+          "Contralateral - Mass Character On US": "No e/o malignancy.",
+          "BIRADS": "VI",
+          "Diagnosis Made By": "Germline Testing - Blood",
+          "Malignant Breast Disease": "Invasive Ductal Carcinoma",
+          "Cancer Grade": "III",
+          "MRBS": "9",
+          "Necrosis": "Yes (focal)",
+          "Lymphovascular Invasion": "Negative",
+          "Estrogen Receptors ER - Status": "Negative",
+          "Estrogen Receptors ER - IHC": "<1%",
+          "Progesterone Receptors PR - Status": "Negative",
+          "Progesterone Receptors PR - IHC": "0",
+          "HER 2 NEU Receptors - Status": "Negative",
+          "HER 2 NEU Receptors - IHC": "1+",
+          "Ki67": "80%",
+          "Note": "Please [see](s3:CurrentPlanMedOnc_January22nd_2025_-cb76b322-dc79-448d-a8cd-3d116b245334.pdf) current plan.",
+          "Clinical Note": "\"The surgical rational and technical details of undergoing breast conservation therapy versus a mastectomy were reviewed . . . She understands that patients may experience an asymmetric change in breast symmetry with breast conservation therapy that can be exacerbated with radiation therapy. She is unsure of whether she would like to proceed with lumpectomy vs mastectomy . . . Systemic therapy including chemotherapy (neo-adjuvant or adjuvant as indicated) I\nhave recommend that she undergo a medical oncology\nconsultation. We discussed that given her receptor status,\nsystemic therapy is indicated.\"",
+          "Clinical Note - Surgical Oncology": "\"We are her 2nd opinion after she saw Baptist team and she has upcoming med onc appt. The mass is palpable . . . Genetics drawn today . . . Discussed surgical options including BCS v. Mast, but we did not refer to plastic surgery at this time . . . With regards to the axilla, at this time her axilla clinical stage is cN0 but pending mri. We discussed my recommendation for sentinel node biopsy . . .  If she receives neoadjuvant chemotherapy she will receive SNB with both tracers . . . She may seek other opinions, and I encouraged her to seek as many opinions as needed to be comfortable with whatever treatment option she ultimately\nchooses.\"",
+          "MRI - Lt/Rt Breast": "1.7*1.4*1.2 cm Lt breast posterior upper inner quadrant lesion; abutment of the posterior chest wall; fat plane between lesion, pectoralis. No e/o malignancy in Rt breast.||Radiology Note: Solitary known invasive malignancy 11-00 left breast.",
+          "Germline Testing": "70 Gene Panel",
+          "Germline Testing Note": "No pathogenic mutations, variants of unknown significance or gross deletions or duplications were detected.",
+          "Germline Testing Negative": "ATM, BRCA1, BRCA2, CDH1, CHEK2, PALB2, PIK3CA, PTEN, TP53 negative in a 70 gene panel.",
+          "Clinical Anatomic TNM Stage": "Stage IA - T1c N0 Mx",
+          "Clinical Prognostic TNM Stage": "Stage IB - T1c N0 Mx ER-, PR-, HER2 Neu-, Grade III",
+          "CBC": "Not Available",
+          "Chem7": "Not Available",
+          "LFT": "Not Available",
+          "EF": "Not Available",
+          "Functional Status- ECOG Score": "Not Available",
+          "General Condition": "Able to do activities of daily living without assistance; no significant disease related symptoms.",
+          "Current Plan": "\"As estimated on ESTIMATE calculator based on SEERS epidemologic data breast cancer specific mortality at 7 years is 8.3% with all cause mortality risk 10.3%.\"",
+          "ICD10": "C50.212 (Malignant neoplasm of upper-inner quadrant of left female breast)"
+        },
+        "Past Medical History": {
+          "Anxiety": null,
+          "Depression": null,
+          "Hashimoto'S Disease": null
+        },
+        "Past Surgical History": {
+          "Adenoidectomy": null,
+          "Dilation And Curettage": null
+        },
+        "GYN History": {
+          "Gravida": "2",
+          "Para": "1",
+          "Menopausal Status": "Premenopausal",
+          "History Of Oral Contraceptive Use": "Yes",
+          "History Of Hormone Replacement": "No"
+        },
+        "Family History": {
+          "Family History Of Cancer": "Yes (Father, Paternal Grandfather - Prostate Ca; Mother - Cervical Ca)",
+          "Family History - Other": "Yes (Mother - Diabetes, Hypertension)"
+        },
+        "Social History": {
+          "Smoking History": "No",
+          "Alcohol History": "Yes",
+          "Married": null
+        },
+        "Allergies": {},
+        "Medications": {}
+      }
+    }
+  },
+  {
+    "patient_id": "76656",
+    "class": [
+      "NAV_1"
+    ],
+    "source": "parquet",
+    "patient_data": {
+      "case_id": "76656",
+      "survey_creation_date": "2025-03-25 17:14:26.950804",
+      "medical_data": {
+        "Appointment Physician": {},
+        "Appointment Date": {
+          "Note": "Created per available reports in the Health\nInformation Exchange prior to patient intake\nand first appointment."
+        },
+        "HPI": {},
+        "Past Medical History": {},
+        "Past Surgical History": {},
+        "GYN History": {
+          "Gravida": "0",
+          "Para": "0",
+          "Menopausal Status": "Postmenopausal"
+        },
+        "Family History": {
+          "Family History": "Yes (?Unknown Relative- Prostate Ca, Sister - Melanoma)",
+          "Note": "Alternate report(s) indicate father and brother have Prostate Ca.",
+          "Family History- Other": "Yes (Mother- Osteoporosis)"
+        },
+        "Social History": {
+          "Smoking History": "No",
+          "Alcohol History": "Yes",
+          "Drug Use": "No"
+        },
+        "Allergies": {},
+        "Medications": {},
+        "Review Of Available Records / Oncology History": {
+          "Treating Institution": "HCMG Cancer Center Hematology\n Oncology, Florida",
+          "Provider Name 1": "Dr. Michel Velez (Medical Oncologist/Hematologist)"
+        },
+        "Outside Clinical History": {
+          "Reason For Referral": "Early Breast Cancer",
+          "Age": "77 Years Old",
+          "Gender": "Female",
+          "First Presentation": "December 2012",
+          "Complaint(S)": "Surveillance detected",
+          "Clinical Note": "Genetic testing was not clearly indicated due to lack of information about prostate cancer in her family.",
+          "Breast Cancer Laterality": "Right",
+          "US  - Lt/Rt Breast": "Lt upper quadrant asymmetry, 4.9 cm from nipple. Stable right breast upper outer quadrant asymmetry.  B/l breast calcifications.",
+          "Note": "MRI breast with or without contrast, scheduled on March 26th, 2025,  along with additional, laboratory tests.",
+          "Diagnosis Made By": "US Guided - Core Biopsy - Rt Breast",
+          "Malignant Breast Disease": "Invasive Ductal Carcinoma",
+          "Cancer Grade": "I",
+          "Ductal Carcinoma In Situ": "Yes",
+          "Estrogen Receptors ER - Status": "Positive",
+          "Progesterone Receptors PR - Status": "Positive",
+          "HER 2 NEU Receptors - Status": "Negative",
+          "Pathological Tumor Site": "Lt Breast",
+          "Pathological Tumor Size (Cm)": "0.6",
+          "Final Margins- Surgery": "Negative",
+          "Number Of Pathological Sentinel Lymph Nodes Positive/Resected": "0/1",
+          "Nuclear Grade": "II",
+          "Lymphovascular Invasion": "Negative",
+          "Pathological Anatomic TNM Stage": "Stage IA - T1 N0 Mx",
+          "Pathological Prognostic TNM Stage": "Stage IA - T1 N0 Mx,  ER+, PR+, HER2 Neu-, Grade II",
+          "Second Presentation": "February 2025",
+          "US - Lt/Rt Breast": "0.6 cm Rt breast outer central aspect lesion. No e/o malignancy in Rt axillary LN. No e/o malignancy in Lt breast.",
+          "BIRADS": "IV",
+          "MRBS": "5",
+          "Estrogen Receptors ER - IHC": "91-100%",
+          "Progesterone Receptors PR - IHC": "21-30%",
+          "HER 2 NEU Receptors - IHC": "0",
+          "Clinical Anatomic TNM Stage": "Stage IA - T1 N0 Mx",
+          "Clinical Prognostic TNM Stage": "Stage IA - T1 N0 Mx,  ER+, PR+, HER2 Neu-, Grade I",
+          "Current Plan - Surgical Oncology": "\"Guidelines for omission of sentinel lymph node biopsy for\nindividuals with low-grade tumors over the age of 70. I plan to omit sentinel lymph node biopsy based on her negative imaging . . . She prefers breast conservation . . . Given she had a contralateral breast cancer and again the finding being best seen on ultrasound I think an MRI would be helpful in excluding any other occult areas of disease . . . Discussed the consideration of genetic testing with 2 breast primaries. This was not going to change her ultimate surgical decision, she opted not to test . . . Has a follow-up appointment scheduled with Dr. M. Velez tomorrow.\"",
+          "Current Plan - Medical Oncology": ". . . I think patient should proceed with the primary resection as planned. Tumor tissue might be submitted for additional molecular profiling via Oncotype Dx testing to evaluate the role of adjuvant chemotherapy . . . will benefit from adjuvant antiestrogen therapy with an aromatase inhibitor for at least 5 years, she will decide at a later time. Patient may benefit from the adjuvant radiation therapy in the setting of breast conserving surgery . . . bone density testing should be monitored every two years, continue age appropriate cancer screening. Return to clinic in 2 weeks after primary resection for additional recommendation on adjuvant therapy."
+        },
+        "Physical Exam": {
+          "Assessment": "77 year old woman with stage IA (T1 N0 Mx) left breast cancer, invasive ductal carcinoma, Estrogen Receptor (ER) status positive, Progesterone Receptor (PR) status positive, HER2 Neu status negative; underwent left lumpectomy/sentinel lymph node biopsy [February 2013]; underwent radiation therapy to left breast [circa 2013 - May 2013]; deferred hormone therapy [May 2013]; observation [June 2013 - January 2025]; second primary, Rt breast cancer, stage IA (T1 N0 Mx), invasive ductal carcinoma [February 2025], Estrogen Receptor (ER) status positive, Progesterone Receptor (PR) status positive, HER2 Neu status negative; referred to Moffitt for further evaluation and treatment.",
+          "Functional Status- ECOG Score": "Not Available",
+          "General Condition": "Not Available",
+          "ICD10": "C50.111 (Malignant neoplasm of central portion of right female breast)",
+          "Plan": "Pending in-person evaluation."
+        },
+        "Thematic Presentation Of Reports": {},
+        "Outside Radiology": {
+          "US - Lt/Rt Breast": "0.6 cm Rt breast outer central aspect lesion. No e/o malignancy in Rt axillary LN. No e/o malignancy in Lt breast.",
+          "BIRADS": "IV"
+        },
+        "Outside Pathology": {
+          "Diagnosis Made By": "US Guided - Core Biopsy - Rt Breast",
+          "Malignant Breast Disease": "Invasive Ductal Carcinoma",
+          "Cancer Grade": "I",
+          "Ductal Carcinoma In Situ": "Yes",
+          "Estrogen Receptors ER - Status": "Positive",
+          "Progesterone Receptors PR - Status": "Positive",
+          "HER 2 NEU Receptors - Status": "Negative",
+          "Note": "Please [see](s3:_CORNILLE_OutsidePathology-61579403-159f-4929-a49d-910d05185bc9.pdf) pathology report.",
+          "Pathological Tumor Site": "Lt Breast",
+          "Pathological Tumor Size (Cm)": "0.6",
+          "Final Margins- Surgery": "Negative",
+          "Number Of Pathological Sentinel Lymph Nodes Positive/Resected": "0/1",
+          "Nuclear Grade": "II",
+          "Lymphovascular Invasion": "Negative",
+          "Pathological Anatomic TNM Stage": "Stage IA - T1 N0 Mx",
+          "Pathological Prognostic TNM Stage": "Stage IA - T1 N0 Mx, ER+, PR+, HER2 Neu-, Grade II",
+          "MRBS": "5",
+          "Estrogen Receptors ER - IHC": "91-100%",
+          "Progesterone Receptors PR - IHC": "21-30%",
+          "HER 2 NEU Receptors - IHC": "0"
+        },
+        "Outside Labs": {
+          "CBC": "Not Available",
+          "Chem 7": "Not Available",
+          "LFT": "Not Available",
+          "EF": "Not Available"
+        }
+      }
+    }
+  }
+]

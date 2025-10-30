@@ -10,4 +10,5 @@ wheels/
 .venv
 
 # json files
-*.json
+class_content/
+classification_content/

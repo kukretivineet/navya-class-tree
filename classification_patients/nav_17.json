@@ -1,0 +1,123 @@
+[
+  {
+    "patient_id": "57971",
+    "class": [
+      "NAV_17",
+      "NAV_13",
+      "NAV_11"
+    ],
+    "source": "parquet",
+    "patient_data": {
+      "case_id": "57971",
+      "survey_creation_date": "2023-03-31 11:40:52.005412",
+      "medical_data": {
+        "HPI": {
+          "Clinical Context": "68 year old woman initially with stage IA (T1b N0 M0) Rt breast cancer, invasive ductal carcinoma, Estrogen Receptor status positive, Progesterone Receptor status negative, HER2 Neu status positive; underwent right lumpectomy + sentinel lymph node biopsy [October  2014]; underwent radiation therapy [circa 2014]; underwent adjuvant chemotherapy with  paclitaxel/trastuzumab -> trastuzumab [November  2014 - circa October 2015]; underwent adjuvant hormone therapy with anastrazole [circa March 2015 - ?circa January 2023]; ipsilateral breast recurrence, contralateral axillary LN metastases [December 2022], Estrogen Receptor status negative, Progesterone Receptor status negative, HER2 Neu status positive; on docetaxel/carboplatin/trastuzumab/pertuzumab [March 2023]."
+        },
+        "Treating Institution": {},
+        "Provider Name 1": {},
+        "Provider Name 2": {},
+        "Past Medical History": {
+          "Calcium Pyrophosphate Deposition Disease (CPPD)": null,
+          "Osteoarthritis Of Right Patellofemoral Joint": null,
+          "Hyperlipidemia": null,
+          "Hypertension": null
+        },
+        "Past Surgical History": {
+          "Hysterectomy": null
+        },
+        "Oncology History": {
+          "Current Diagnosis": "?Metastatic Breast Cancer",
+          "Age": "68 Years Old",
+          "Gender": "Female",
+          "First Presentation": "circa 2014",
+          "Complaint(S)": "Surveillance detected",
+          "Note": "Unclear from imaging if contralateral axillary LN from oligo-metastatic disease vs. synchronous contralateral second primary.",
+          "Breast Cancer Laterality": "Right",
+          "Prior Surgery #1": null,
+          "Surgery Date": "October 28th, 2014",
+          "Intent-Timing": "Curative- Salvage- Neoadjuvant",
+          "Surgery Name": "Right Lumpectomy +  Sentinel Lymph Node Biopsy",
+          "Pathological Tumor Size (Cm)": "0.8",
+          "Final Margins- Surgery": "Close Margin (<1mm)",
+          "Number Of Pathological Right Axillary Lymph Nodes Positive/Resected": "0/8",
+          "Malignant Breast Disease": "Invasive Ductal Carcinoma",
+          "Cancer Grade": "II",
+          "Ductal Carcinoma In Situ": "No",
+          "Necrosis": "Yes (Central / Comedo-Type)",
+          "Lymphovascular Invasion": "Negative",
+          "Diagnosis Made By - Slide/Block Review": "Rt Breast",
+          "Estrogen Receptors ER - Status - Slide/Block Review": "Positive",
+          "Estrogen Receptors ER - IHC - Slide/Block Review": "70%",
+          "Progesterone Receptors PR - Status - Slide/Block Review": "Negative",
+          "HER 2 NEU Receptors - Status - Slide/Block Review": "Positive",
+          "HER 2 NEU Receptors - IHC - Slide/Block Review": "3+",
+          "HER 2 NEU Receptors - FISH - Slide/Block Review": "Overexpressed",
+          "HER 2 NEU / CEP 17 Ratio - Slide/Block Review": "5.0",
+          "Pathology Note": "Lymph node positive for metastatic breast ductal carcinoma.",
+          "Pathological TNM Stage": "Stage IA - T1b N0 M0",
+          "Prior Radiation Therapy #1": null,
+          "Treatment Start Date": "March 14th, 2023",
+          "Intent- Timing": "Curative- Definitive- Adjuvant",
+          "Therapy/Regimen": "Docetaxel/Carboplatin/Trastuzumab/Pertuzumab_q21#6",
+          "Treatment End Date": "Ongoing",
+          "Prior Chemotherapy #1 And Targeted Therapy #1": null,
+          "Prior Hormone Therapy #1": null,
+          "Second Presentation": "December 2022",
+          "Ipsilateral - Mass Character On US": "3.6 cm Rt retroareolar lesion; internal vascularity. 1.2*0.9*0.7 cm Rt breast upper outer quadrant lesion, 15 cm from nipple, anterior to previous lumpectomy site. Skin thickening.",
+          "BIRADS": "IV",
+          "Diagnosis Made By": "US Guided - Core Biopsy - Lt Axillary LN",
+          "MRBS": "6",
+          "Nuclear Grade": "2",
+          "Tubule Score": "3",
+          "Mitosis Score": "1",
+          "Peri Neural Invasion": "Negative",
+          "Microcalcification": "No",
+          "Estrogen Receptors ER - Status": "Negative",
+          "Progesterone Receptors PR - Status": "Negative",
+          "HER 2 NEU Receptors - Status": "Positive",
+          "HER 2 NEU Receptors - IHC": "3+",
+          "Clinical Note": "\"We had previously discussed neoadjuvant treatment regimen of TCHP every 3 weeks x 6 cycles for node positive disease. However, given findings of metastatic left axillary lymph node, would treat with an oligo-metastatic disease, potentially with THP. In addition, after reviewing imaging studies from 2/10/2023, which shows assessment of left breast, however left breast is not included in the imaging study. Given these findings, we discussed the need for potential further visualization of the left breast, such as a dedicated MRI, however she is quite claustrophobic. Lastly, given her prior history of radiation therapy to the right breast, she will likely require a right mastectomy, as she has previously discussed with Dr. Bassin.  Plan neoadjuvant TCHP every 3 weeks x 6 cycles. Initiate cycle 1 today, 3/14/2023.\"",
+          "CT Chest/Abdomen/Pelvis": "4-5 cm Rt breast retroareolar  lesion. 2 cm Rt breast/axillary upper outer quadrant lesion; Rt breast skin thickening. Lt axillary, subpectoral LN, largest 1.4 cm LN. No e/o malignancy elsewhere.",
+          "Radiology Note": "Two areas of focal uptake near the central and inferior aspects of the right breast. Diffuse radiotracer uptake throughout the right breast, likely secondary to prior radiation therapy and right axillary lymph node dissection. Of note, bilateral sentinel and second-echelon nodes with correlated lymphadenopathy on recent contrast CT, corresponding with ipsilateral right internal mammary lymph nodes and contralateral left axillary lymph nodes.",
+          "B/L Breast Lymphoscintigraphy": "Rt breast central, inferior aspects focal uptake. Rt internal mammary LN.  Lt breast medial aspect sentinel LN uptake. Multiple Lt axillary LN.",
+          "Bone Scan": "No e/o malignancy.",
+          "US - Lt Breast": "Lt axillary LN, largest 1.8 cm LN.",
+          "Clinical TNM Stage": "Stage  IV - Any T Any N ?M1",
+          "Prior Chemotherapy #2 And Targeted Therapy #2": null,
+          "CBC": "",
+          "WBC": "29.7 (High)",
+          "Hb": "10.8 (Low)",
+          "Chem 7": "WNL",
+          "LFT": "",
+          "ALT": "55 (High)",
+          "Alkaline Phosphatase": "126 (High)",
+          "Cardiac Function/EF": "WNL",
+          "Functional Status- ECOG Score": "0",
+          "General Condition": "Pt is able to do activities of daily living without assistance; no significant disease related symptoms.",
+          "Current Plan": "\"She is scheduled for a mastectomy in 08/2023 after 7 chemotherapy treatments every three weeks.\"",
+          "ICD10": "C50.111 (Malignant neoplasm of central portion of right female breast)"
+        },
+        "GYN History": {
+          "Gravida": "0",
+          "Para": "0",
+          "Menopausal Status": "Postmenopausal",
+          "Age At Menarche": "11",
+          "History Of Hormone Replacement": "No",
+          "History Of Oral Contraceptives": "Yes [0.5 years]"
+        },
+        "Family History": {
+          "Family History Of Cancer": "Yes (Mother- ?Neck Ca, Sister- Breast Ca, Brother- Prostate Ca)"
+        },
+        "Social History": {
+          "Smoking History": "No",
+          "Alcohol History": "No",
+          "Drug Use": "No",
+          "Single": null
+        },
+        "Allergies": {},
+        "Medications": {}
+      }
+    }
+  }
+]

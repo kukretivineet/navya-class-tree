@@ -1,0 +1,93 @@
+[
+  {
+    "patient_id": "59432",
+    "class": [
+      "NAV_29"
+    ],
+    "source": "parquet",
+    "patient_data": {
+      "case_id": "59432",
+      "survey_creation_date": "2023-06-05 15:51:48.260163",
+      "medical_data": {
+        "HPI": {
+          "Clinical Context": "72 year old woman with stage I (T1b N0 M0) breast cancer, invasive ductal carcinoma; Estrogen Receptor (ER) status negative, Progesterone Receptor (PR) status negative, HER2 Neu status positive; underwent right breast partial mastectomy/right  axillary sentinel lymph node biopsy [April 2023]."
+        },
+        "Treating Institution": {},
+        "Provider Name 1": {},
+        "Provider Name 2": {},
+        "Past Medical History": {
+          "Diverticular Disease": null,
+          "Essential Hypertension": null,
+          "Restless Legs": null
+        },
+        "Past Surgical History": {
+          "Hysterectomy": null,
+          "Hip Replacement": null
+        },
+        "Oncology History": {
+          "Current Diagnosis": "Early Breast Cancer",
+          "Age": "72 Years Old",
+          "Gender": "Female",
+          "Breast Cancer Laterality": "Right",
+          "Complaint(S)": "Screen detected",
+          "Abnormal Ipsilateral Mammogram": "0.6 cm Rt breast upper outer quadrant lesion; hyperdense, focal asymmetry.",
+          "BIRADS": "IV",
+          "Ipsilateral - Mass Character On US": "0.6 cm Rt breast upper outer quadrant lesion; spiculated margins, architectural distortion.",
+          "Bone Scan": "No e/o malignancy.",
+          "Diagnosis Made By": "US Guided - Core Biopsy - Rt Breast Upper Outer Quadrant",
+          "Malignant Breast Disease": "Invasive Ductal Carcinoma",
+          "Cancer Grade": "II",
+          "Mitotic Rate": "2",
+          "Estrogen Receptors ER - Status": "Negative",
+          "Estrogen Receptors ER - IHC": "0%",
+          "Progesterone Receptors PR - Status": "Negative",
+          "Progesterone Receptors PR - IHC": "0%",
+          "HER 2 NEU Receptors - Status": "Positive",
+          "HER 2 NEU Receptors - IHC": "3+",
+          "Ki67": "10%",
+          "Note": "Please [see](s3:current_plan_-_59432-6026095d-36e8-4270-b18e-fe7674b7b23f.pdf) current plan.",
+          "Prior Surgery #1": null,
+          "Surgery Date": "April 24th, 2023",
+          "Intent-Timing": "Curative- Definitive- Upfront",
+          "Surgery Name": "Right Partial Mastectomy + Right\nAxillary Sentinel Lymph Node Biopsy",
+          "Pathological Tumor Site": "10 o'clock position",
+          "Pathological Tumor Size (Cm)": "0.9",
+          "Final Margins - Surgery": "Negative (1-10 mm)",
+          "Number Of Pathological Right  Axillary Sentinel Lymph Nodes Positive/Resected": "0/2",
+          "Nottingham Score": "6-7",
+          "MRBS": "6",
+          "Tubule Formation Score": "2",
+          "Nuclear Pleomorphism": "2",
+          "Ductal Carcinoma In Situ": "No",
+          "Lymphovascular Invasion": "Negative",
+          "Pathologic Anatomic TNM Stage": "Stage IA - T1b N0 M0",
+          "Pathologic Prognostic TNM Stage": "Stage IA - T1b N0 M0, ER-, PR-, HER2 Neu+, Grade II",
+          "CBC": "WNL",
+          "Chem 7": "Not Available",
+          "LFT": "Not Available",
+          "Functional Status- ECOG Score": "Not Available",
+          "General Condition": "Not Available.",
+          "Current Plan": "\"We are going to see her back in 2 weeks to start weekly taxane/Herceptin to complete 12 weeks. We will then follow up with a year of Herceptin maintenance. I reviewed the pathology, discussed her case with breast surgery.\"",
+          "ICD10": "C50.411 (Malignant neoplasm of upper-outer quadrant of right female breast)"
+        },
+        "GYN History": {
+          "Gravida": "3",
+          "Para": "3",
+          "Age At Menarche": "12",
+          "Age At First Live Birth": "24",
+          "Menopausal Status": "Post-Menopausal (Age at menopause - 52)",
+          "History Of Oral Contraceptive Use": "No",
+          "History Of Non- Oral Contraceptive": "No",
+          "Hormone Replacement Therapy": "No"
+        },
+        "Family History": {},
+        "Social History": {
+          "Smoking History": "Never Smoker",
+          "Married": null
+        },
+        "Allergies": {},
+        "Medications": {}
+      }
+    }
+  }
+]

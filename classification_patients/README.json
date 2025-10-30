@@ -1,0 +1,97 @@
+{
+  "total_classes": 18,
+  "total_unique_patients": 130,
+  "total_classifications": 136,
+  "classes": [
+    {
+      "class_name": "NAV_1",
+      "patient_count": 6,
+      "filename": "nav_1.json"
+    },
+    {
+      "class_name": "NAV_11",
+      "patient_count": 25,
+      "filename": "nav_11.json"
+    },
+    {
+      "class_name": "NAV_13",
+      "patient_count": 4,
+      "filename": "nav_13.json"
+    },
+    {
+      "class_name": "NAV_15",
+      "patient_count": 9,
+      "filename": "nav_15.json"
+    },
+    {
+      "class_name": "NAV_17",
+      "patient_count": 1,
+      "filename": "nav_17.json"
+    },
+    {
+      "class_name": "NAV_19",
+      "patient_count": 4,
+      "filename": "nav_19.json"
+    },
+    {
+      "class_name": "NAV_21",
+      "patient_count": 7,
+      "filename": "nav_21.json"
+    },
+    {
+      "class_name": "NAV_23",
+      "patient_count": 7,
+      "filename": "nav_23.json"
+    },
+    {
+      "class_name": "NAV_25",
+      "patient_count": 2,
+      "filename": "nav_25.json"
+    },
+    {
+      "class_name": "NAV_27",
+      "patient_count": 2,
+      "filename": "nav_27.json"
+    },
+    {
+      "class_name": "NAV_29",
+      "patient_count": 1,
+      "filename": "nav_29.json"
+    },
+    {
+      "class_name": "NAV_3",
+      "patient_count": 5,
+      "filename": "nav_3.json"
+    },
+    {
+      "class_name": "NAV_31",
+      "patient_count": 7,
+      "filename": "nav_31.json"
+    },
+    {
+      "class_name": "NAV_33",
+      "patient_count": 1,
+      "filename": "nav_33.json"
+    },
+    {
+      "class_name": "NAV_35",
+      "patient_count": 1,
+      "filename": "nav_35.json"
+    },
+    {
+      "class_name": "NAV_5",
+      "patient_count": 41,
+      "filename": "nav_5.json"
+    },
+    {
+      "class_name": "NAV_7",
+      "patient_count": 1,
+      "filename": "nav_7.json"
+    },
+    {
+      "class_name": "NAV_9",
+      "patient_count": 8,
+      "filename": "nav_9.json"
+    }
+  ]
+}

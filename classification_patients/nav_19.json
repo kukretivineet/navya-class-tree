@@ -1,0 +1,442 @@
+[
+  {
+    "patient_id": "67328",
+    "class": [
+      "NAV_19"
+    ],
+    "source": "parquet",
+    "patient_data": {
+      "case_id": "67328",
+      "survey_creation_date": "2024-06-03 03:42:27.240100",
+      "medical_data": {
+        "HPI": {
+          "Clinical Context": "46 year old woman with stage IA (T1c N0 Mx) breast cancer, invasive lobular carcinoma, Estrogen Receptor (ER) status positive, Progesterone Receptor (PR) status positive, HER2 Neu status negative, germline BRCA negative, MSI stable; underwent right segmental mastectomy/sentinel lymph node(s) biopsy [April 2024]; Oncotype Dx - 8, posterior, superior margin(s) positive [April 2024]; planned for right nipple-areola sparing mastectomy [June 2024]."
+        },
+        "Treating Institution": {},
+        "Provider Name 1": {},
+        "Provider Name 2": {},
+        "Provider Name 3": {},
+        "Oncology History": {
+          "Current Diagnosis": "Early Breast Cancer",
+          "Age": "46 Years Old",
+          "Gender": "Female",
+          "Complaint(S)": "Screen detected",
+          "Breast Cancer Laterality": "Right",
+          "Abnormal Ipsilateral Mammogram": "1.2*0.7*0.6 cm Rt breast upper outer quadrant lesion; grouped linear calcifications; architectural distortion.",
+          "Ipsilateral - Mass Character On US": "0.6*0.3*0.3 cm Rt breast upper outer quadrant lesion, 7 cm from nipple. No e/o axillary LN.",
+          "BIRADS": "VI",
+          "Diagnosis Made By": "Germline Testing - Blood",
+          "Malignant Breast Disease": "Invasive Lobular Carcinoma",
+          "Pathology Note": "Distant recurrence risk at 9 years is 3%. Group average absolute chemotherapy benefit is <1%.",
+          "Note": "Please [see](s3:67328-_Surg_Onc-d9fd4520-ee33-483a-916c-275138b0d095.pdf) current plan.",
+          "Cancer Grade": "I",
+          "MRBS": "5",
+          "Ductal Carcinoma In Situ": "Yes (II-III)",
+          "Lobular Carcinoma In Situ": "Yes",
+          "Calcification": "Yes",
+          "Necrosis": "No",
+          "Lymphovascular Invasion": "Negative",
+          "Estrogen Receptors ER - Status": "Positive",
+          "Estrogen Receptors ER - IHC": "100%",
+          "Progesterone Receptors PR - Status": "Positive",
+          "Progesterone Receptors PR - IHC": "60%",
+          "HER 2 NEU Receptors - Status": "Negative",
+          "HER 2 NEU Receptors - IHC": "0",
+          "IHC- Positive": "CAM5.2",
+          "IHC- Negative": "Cytokeratin",
+          "Germline Testing": "71 Gene Panel",
+          "Germline Testing Note": "No clinically significant variants were detected.",
+          "MSI": "Stable",
+          "Germline Testing Negative": "BRCA1, BRCA2, PTEN, RET negative in a 71 gene panel.",
+          "MRI - Lt/Rt Breast": "6 cm Rt breast upper outer quadrant non-mass enhancement; skin thickening; edema; extension to pectoralis muscle. No e/o axillary, internal mammary LN. No e/o malignancy in Lt breast.||Radiology Note: Changes of segmental mastectomy in the right breast and postsurgical non-mass enhancement without definite evidence of residual malignancy.",
+          "Clinical Note - Surgical Oncology": "\"We discussed the oncologic equivalency of breast conservation surgery and mastectomy. She does appear to be a good candidate for breast conservation therapy. She is interested in breast conservation therapy but is considering mastectomy . . . Since this is invasive breast cancer, evaluation of axillary nodal basin using the sentinel lymph node dissection technique is recommended at the time of surgical procedure . . . . She was adopted but had genetic testing, which was negative for pathogenic mutation . . . Surgical plan is R SLSM vs right skin sparing mastectomy, intraoperative lymphatic mapping/sentinel lymphadenectomy.\"",
+          "Clinical Note - Radiation Oncology": "\"She is in favor of a breast conservation approach . . . While outside pathology report mention lobular features, most cells stain for e-cadherin.  We will await surgical pathology to assess candidacy fully, but if the tumors remains primarily ductal and unifocal, and pathological stage is consistent with imaging findings. and if she remains node negative, and oncotype is low, she would be an excellent candidate for APBI.\"",
+          "Clinical Note - Medical Oncology": "\"Given her post menopausal status, the recommended treatment is an aromatase inhibitor, anastrozole . . . She has never had a bone density before. We discussed recommendations to obtain baseline DEXA scan to monitor bone mineral density as well as supplemental calcium and vitamin D . . .  She is planned for completion  mastectomy next month due to positive margin.  She will proceed with this and is planning for bilateral mastectomy.  She would still like to continue follow up with her oncologist locally in Washington and will have them prescribe the aromatase inhibitor postoperatively. She would still like to follow-up with us for surveillance and therefore will plan to see her 6 months postop for routine surveillance . . . I would recommend to see cardiologist for evaluation of her bradycardia.\"",
+          "MSKCC Second Opinion - Medical Oncology": "Referral to a surgical oncologist for treatment with definitive surgery along\nwith diagnostic test(s) with sentinel lymph node biopsy is recommended at this time. Hormone therapy is likely to be the treatment of choice in the\nadjuvant setting. The choice of hormone therapy would depend on the assessment of menopausal status. Depending on the surgical pathology and oncotype results, adjuvant \nchemotherapy may be considered.",
+          "US - Lt/Rt Breast": "0.9*0.6*0.4 cm Rt breast upper outer quadrant lesion; 6 cm from nipple. No e/o malignancy in axillary, mammary LN. No e/o malignancy in Lt breast.",
+          "Estradiol": "<11",
+          "FSH": "76.9",
+          "Luteinizing Hormone": "51.3",
+          "MSKCC Second Opinion - Surgical Oncology": "Surgical options include mastectomy (with or without reconstruction) and\nbreast-conserving treatment (consisting of lumpectomy and radiation) . . . If she  undergoes\nlumpectomy, she may require re-excision and may ultimately require mastectomy, particularly if the pursuit of clear margins persists or\ncompromises cosmesis . . .\nFurther axillary surgery indication depends on pathology results.\nRadiation and systemic therapy may be recommended after surgery depending on the extent of disease in her breast and lymph nodes.",
+          "MSKCC Second Opinion - Radiation Oncology": "I agree to proceed with breast conservation surgery. Depending on the\nsurgical pathology and oncotype results, adjuvant radiation therapy may be considered. She also may be a candidate for partial breast radiation protocols.",
+          "X- Ray Chest": "No e/o malignancy.",
+          "Prior Surgery #1": null,
+          "Surgery Date": "April 16th, 2024",
+          "Intent-Timing": "Curative - Definitive - Upfront",
+          "Surgery Name": "Right Segmental Mastectomy + Intraoperative  Lymphatic Mapping + Sentinel Lymph Node(s) Biopsy",
+          "Pathological Tumor Size (Cm)": "1.5 cm",
+          "Final Margins- Surgery": "Positive",
+          "Number Of Pathological Sentinel And Non-Sentinel Lymph Nodes Positive/Resected": "0/6",
+          "Tumor Focality": "Multiple",
+          "Microcalcifications": "Yes",
+          "Ki67": "10%",
+          "Pathological Anatomic TNM Stage": "Stage IA - T1c N0 Mx",
+          "Pathological Prognostic TNM Stage": "Stage IA - T1c N0 Mx ER+, PR+, HER2 Neu-, Grade  I",
+          "*;*": null,
+          "Oncotype Dx - Rt Breast": "8",
+          "Clinical Note- Surgical Oncology": "\"She does have vertigo symptoms . . .  She is aware of the positive margin in the posterior and superior margins, all others were negative. We discussed postoperative MRI in 6 weeks to evaluate the extent of disease if she desires re-excision of margins; conversely we discussed mastectomy.\"",
+          "Clinical Note - Plastic Surgery": "\"We discussed implant based reconstruction which often begins with the placement of a tissue expander at the time of mastectomy . . . We discussed the possible position of the prosthesis either under the pectoralis major muscle (submuscular) or above the\npectoralis (prepectoral), and the benefits and drawbacks of both techniques . . . We also discussed the option of proceeding with immediate implant placement vs semi immediate implant placement.\"",
+          "Bone Scan": "No e/o malignancy. AP spine (L1-L4) T score -1.3.",
+          "Radiology Note": "Osteopenia, based on the bone mineral density measurement of the lumbar spine.",
+          "CBC": "WNL",
+          "Chem 7": "WNL",
+          "LFT": "WNL",
+          "EF": "Not Available",
+          "Functional Status- ECOG Score": "0",
+          "General Condition": "Able to do activities of daily living without assistance; no significant disease related symptoms.",
+          "Current Plan - Surgical Oncology": "\"She expresses interest in bilateral mastectomy and is leaning towards autologous reconstruction . . . Planned with right nipple-areola sparing mastectomy on June 4th, 2024 . . . Plastic surgery consult/evaluation for discussion of reconstruction options, tissue expansion and autologous reconstruction.\"",
+          "Patient Note": "\"She has questions on where the tissue expanders should be placed during the reconstruction part of her surgery. She advised that the plastic surgeon she saw at UW Medical said it would need to go \"above the muscle\" and the plastic surgeon she saw . . . at MD Anderson said it would need to go \"under the muscle\".\"",
+          "ICD10": "C50.411 (Malignant neoplasm of upper-outer quadrant of right female breast)"
+        },
+        "Past Medical History": {
+          "Anxiety": null,
+          "Apical Periodontal Cyst": null,
+          "Benign Left Breast Lump": null,
+          "Degenerative Disc Disease": null,
+          "Depression": null,
+          "Hyperlipidemia": null,
+          "Mortan'S Neuroma Of Right Foot": null,
+          "Ovarian Cyst": null,
+          "Note": "Underwent ovarian cyst removal surgery.",
+          "Pneumonia": null,
+          "Psoriasis": null,
+          "Uterine Fibroid": null
+        },
+        "Past Surgical History": {
+          "Bilateral Laser Eye Surgery": null,
+          "Dental Implant Placement": null,
+          "Left Breast Cyst Removal": null,
+          "Tonsillectomy": null
+        },
+        "GYN History": {
+          "Gravida": "0",
+          "Para": "0",
+          "Menopausal Status": "Postmenopausal",
+          "Note": "Last menstrual period was in December 2022.",
+          "History Of Oral Contraceptive Use": "Yes",
+          "History Of Hormone Replacement": "No"
+        },
+        "Family History": {
+          "Family History Of Cancer": "Yes (Maternal Grandfather - Throat Ca, Paternal Aunt - Breast Ca, Mother - Unknown Ca)"
+        },
+        "Social History": {
+          "Smoking History": "No",
+          "Alcohol History": "Yes (Not Currently)",
+          "Note": "Prior once a month or quarter.",
+          "Drug Use": "No"
+        },
+        "Allergies": {},
+        "Medications": {}
+      }
+    }
+  },
+  {
+    "patient_id": "68092",
+    "class": [
+      "NAV_19"
+    ],
+    "source": "parquet",
+    "patient_data": {
+      "case_id": "68092",
+      "survey_creation_date": "2024-04-29 04:25:32.978223",
+      "medical_data": {
+        "HPI": {
+          "Clinical Context": "40 year old woman with stage IIB (T2 N1 Mx) breast cancer, invasive ductal carcinoma, Estrogen Receptor (ER) status positive, Progesterone Receptor (PR) status positive, HER2 Neu status negative; underwent left skin sparing mastectomy/right nipple sparing mastectomy with tissue expander/left axillary sentinel lymph node biopsy with lymphatic mapping [April 2024]."
+        },
+        "Treating Institution": {},
+        "Provider Name 1": {},
+        "Provider Name 2": {},
+        "Provider Name 3": {},
+        "Oncology History": {
+          "Current Diagnosis": "Early Breast Cancer",
+          "Age": "40 Years Old",
+          "Gender": "Female",
+          "Complaint(S)": "Lt breast nipple discharge",
+          "Breast Cancer Laterality": "Left",
+          "Ipsilateral - Mass Character On US": "1.0*0.8*0.6 cm Lt breast upper outer quadrant lesion; 4 cm from nipple. 0.9*0.6*0.4 cm Lt breast upper outer quadrant lesion; 2 cm from nipple. 0.5*0.4*0.3 cm Lt breast upper outer quadrant lesion; 1.8 cm from nipple.",
+          "Radiology Note": "Enlarged left pericardial node. No pulmonary nodule, bone lesion, or effusion.",
+          "BIRADS": "IV",
+          "MSKCC Pathology Review": null,
+          "Diagnosis Made By": "Transbronchial Ultrasound Guided Fine Needle Aspiration - Mediastinum",
+          "Tumor Site": "Upper Outer Quadrant",
+          "Malignant Breast Disease": "Invasive Ductal Carcinoma",
+          "Cancer Grade": "II",
+          "MRBS": "6",
+          "Ductal Carcinoma In Situ": "Yes",
+          "Nuclear Grade": "II",
+          "Lymphovascular Invasion": "Positive",
+          "Estrogen Receptors ER - Status": "Positive",
+          "Estrogen Receptors ER - IHC": ">95%",
+          "Progesterone Receptors PR - Status": "Positive",
+          "Progesterone Receptors PR - IHC": "60%",
+          "HER 2 NEU Receptors - Status": "Negative",
+          "HER 2 NEU Receptors - IHC": "0",
+          "Ki67": "40%",
+          "Note": "Please [see](s3:current_plan_Redacted-9d20b57c-5333-4d5b-b10a-66dacf29339e.pdf) current plan.",
+          "MRI - Lt/Rt Breast": "9.3*6.5*4.5 cm Lt breast segmental non mass enhancement; involvement of upper outer quadrant; 4.0 cm posterior extension to base of nipple. 2.6*1.4 cm LLL lung lesion. No e/o malignancy in Rt breast.",
+          "Clinical Note - Genetic Counselling": "\"She appears to be an appropriate candidate for genetic testing for hereditary cancer risk . . . I will order the BRCA plus STAT panel. Result are expected within 1-2 weeks . . . the larger reflex test ordered is the 77-gene CancerNext-Expanded with RNAinsight panel from Ambry Genetics. Expected turnaround time for the test is 2-3 weeks.\"",
+          "CT Chest": "2.4*1.9 cm Lt lower pericardial LN. No e/o malignancy.",
+          "Pathology Note": "No e/o malignancy.",
+          "Clinical Note": "\"Discussed with interventional pulmonary . . . recommended PET/CT is final portion of the workup of the pericardial lymph node. Given biopsy results with predominantly histiocytes he feels it is safe to proceed with surgical scheduling . . . surgical orders submitted for bilateral mastectomy with left sentinel lymph node biopsy.\"",
+          "FDG- PET CT": "Lt breast upper outer quadrant thickening (SUV 4.9). 2.6*1.4 cm Rt breast upper outer quadrant ovoid structure (SUV 1.6); peripheral calcification. 2.1*1.4 cm LLL lung base nodule (non FDG avid); 0.8 cm lingular fat-containing nodule (non FDG avid). Rt pelvic uptake (SUV 9.2). 0.7 cm Lt axillary/retropectoral LN (SUV 4.9). No e/o malignancy elsewhere.||Radiology Note: Lt upper outer breast thickening with intense FDG avidity consistent with breast cancer. Right upper outer ovoid structure with peripheral calcification showing mild FDG avidity in lateral aspect. Intensely avid left axillary/retropectoral lymph node highly suspicious for metastatic disease. Non-FDG avid left lower base partially calcified nodule likely displaced from lingula favored to be hamartoma. Medial to this nodule is an ill-defined fat containing nodule likely corresponding to another smaller nodule in the lingula. Focus of intense FDG avidity in right pelvis may represent physiologic ovary uptake however cannot entirely exclude metastatic disease. ",
+          "Prior Surgery #1": null,
+          "Surgery Date": "April 8th, 2024",
+          "Intent-Timing": "Curative - Definitive - Upfront",
+          "Surgery Name": "Left Skin Sparing Mastectomy + Right Nipple Sparing Mastectomy with Tissue Expander + Left Axillary Sentinel Lymph Node Biopsy with Lymphatic Mapping",
+          "Pathological Tumor Site": "Left Breast Upper Outer Quadrant",
+          "Pathological Tumor Size (Cm)": "2.1",
+          "Final Margins- Surgery": "Negative",
+          "Number Of Pathological Left Axillary Sentinel Lymph Nodes Positive/Resected": "2/4",
+          "Extranodal Extension": "No",
+          "Necrosis": "Yes",
+          "Skin Involvement": "No",
+          "Pathological Anatomic TNM Stage": "Stage  IIB - T2 N1 Mx",
+          "Pathological Prognostic TNM Stage": "Stage  IB - T2 N1 Mx  ER+, PR+, HER2 Neu-, Grade II",
+          "EF": "Not Available",
+          "Functional Status- ECOG Score": "0",
+          "General Condition": "Able to do activities of daily living without assistance; no significant disease related symptoms.",
+          "Current Plan": "\"She would like her path to be sent for oncotype analysis, even though she is leaning more towards chemotherapy . . . Right ovarian lesion - pending pelvic US . . . She is stage IIB, ddAC-T will be my recommendation . . . After reviewing CT and PET with thoracic surgeon, IR and breast surgeon, it was concluded both lesions are abutting each other. The larger one more clearly has some calcium and the smaller component has fat - likely a hamartoma . . . It is reasonable to repeat CT in 6 months after completion of chemo and RT.\"",
+          "ICD10": "C50.412 (Malignant neoplasm of upper-outer quadrant of left female breast)"
+        },
+        "Past Medical History": {
+          "Allergic Rhinitis": null,
+          "Anal Fissure": null,
+          "Asthma": null,
+          "Attention-Deficit/Hyperactivity Disorder": null
+        },
+        "Past Surgical History": {
+          "Ablation Bilateral Saphenous Vein With Radiofrequency Ablation": null,
+          "Abdominoplasty (Cosmetic)": null,
+          "Augmentation Mammaplasty": null,
+          "Bilateral Breast Implant": null,
+          "Dental Implants": null
+        },
+        "GYN History": {
+          "Gravida": "5",
+          "Para": "3",
+          "Menopausal Status": "Premenopausal",
+          "History Of Oral Contraceptive Use": "No",
+          "History Of Hormone Replacement": "No"
+        },
+        "Family History": {
+          "Family History Of Cancer": "Yes (Sister - Breast Ca; Maternal Aunt - Adenoid Ca)",
+          "Note": "Sister with breast cancer at age 40. Genetic test negative.",
+          "Family History - Other": "Yes (Mother - Atrial Fibrillation, Hypertension; Sister - Depression)"
+        },
+        "Social History": {
+          "Smoking History": "Yes - 1.25 Pack Years [Quit 17.2 years ago]",
+          "Alcohol History": "Yes",
+          "Note": "1.0 - 2.0 standard drink of alcohol per week.",
+          "Drug Use": "Yes (Quit)||Note: Marijuana, 5 times per week. Not currently. ",
+          "Single": null
+        },
+        "Allergies": {},
+        "Medications": {}
+      }
+    }
+  },
+  {
+    "patient_id": "69711",
+    "class": [
+      "NAV_19"
+    ],
+    "source": "parquet",
+    "patient_data": {
+      "case_id": "69711",
+      "survey_creation_date": "2024-06-25 03:11:47.117931",
+      "medical_data": {
+        "HPI": {
+          "Clinical Context": "38 year old woman with stage IIB (T2 N1a(sn) Mx) breast cancer,  invasive ductal carcinoma, Estrogen Receptor (ER) status positive, Progesterone Receptor (PR) status positive, HER2 Neu status positive, germline BRCA 1/2 negative; underwent right breast nipple sparing mastectomy/right axillary lymph node biopsy [June 2024]."
+        },
+        "Treating Institution": {},
+        "Provider Name 1": {},
+        "Provider Name 2": {},
+        "Oncology History": {
+          "Current Diagnosis": "Locally Advanced Breast Cancer",
+          "Age": "38 Years Old",
+          "Gender": "Female",
+          "Complaint(S)": "Rt breast lump",
+          "Breast Cancer Laterality": "Right",
+          "Mammogram - Lt/Rt Breast": "Rt breast upper inner quadrant lesion, 2.0 cm from nipple; pleomorphic microcalcifications, architectural distortion. No e/o malignancy in Lt breast.",
+          "Ipsilateral - Mass Character On US": "1.8*1.7*1.3 cm Rt breast upper inner quadrant lesion, 2.0 cm from nipple. 1.5 cm Rt breast lower central aspect pleomorphic microcalcifications, 5.0 cm from nipple.",
+          "BIRADS": "IVC",
+          "Diagnosis Made By": "Germline Testing - Blood",
+          "Tumor Site": "6 o' clock position",
+          "Malignant Breast Disease": "Invasive Ductal Carcinoma",
+          "Pathology Note": "DCIS is 1.4*1.2*0.9 cm. Nuclear grade is III. Architectural Patterns are comedo, micropapillary, and solid. DCIS involves the nipple.",
+          "Cancer Grade": "III",
+          "MRBS": "8-9",
+          "Lymphovascular Invasion": "Positive",
+          "Estrogen Receptors ER - Status": "Positive",
+          "Estrogen Receptors ER - IHC": "97%",
+          "Progesterone Receptors PR - Status": "Positive",
+          "Progesterone Receptors PR - IHC": "50%",
+          "HER 2 NEU Receptors - Status": "Positive",
+          "HER 2 NEU Receptors - IHC": "2+",
+          "HER 2 NEU Receptors - FISH": "Overexpressed",
+          "Nuclear Grade": "II-III",
+          "Necrosis": "Yes (focal)",
+          "Calcifications": "Yes",
+          "Note": "Please [see](s3:Sx_Org_-_June_2024_Redacted-bcdad310-d932-4a63-9c56-0839d9b287c0.pdf) pathology report.",
+          "MRI - Lt/Rt Breast": "1.8*1.7*1.5 cm Rt breast upper inner quadrant lesion. 1.8*1.3*1.3 cm posterior Rt breast lower central aspect lesion. No e/o malignancy in Lt breast.",
+          "Germline Testing": "9 Gene Panel",
+          "BRCA 1": "Negative",
+          "BRCA 2": "Negative",
+          "Germline Testing Negative": "ATM, CDH1, CHEK2, PALB2, PTEN, STK11, TP53 negative in 9 gene panel.",
+          "Germline Testing Note": "No pathogenic variants were identified.",
+          "Clinical Note": "\"Ordering of additional germline genetic testing is pending. We discussed the option of reflexing to a more comprehensive panel . . . She is still undecided which multigene panel she is interested in reflexing to.\"",
+          "Clinical Note - Medical Oncology": "\"We discussed that chemotherapy with HER-2 therapy would be recommended. With the tumor size < 2 cm (T1c), it would be reasonable to proceed with upfront surgery followed by postoperative chemotherapy with HER-2 therapy . . . Based on the pathology report, we can decide on adjuvant chemotherapy regimen. If the invasive cancer remains small (<2 cm), and node negative, we could consider weekly paclitaxel+trastuzumab, followed by a year of trastuzumab. If the invasive cancer is larger than 2 cm, or if node positive, then we may recommend a more intensive regimen, such as TCHP, followed by a year of trastuzumab. She and her husband note that they may want to have a second child and how her treatment may impact that. They would like referral to oncology reproductive medicine for a consult to start . . . TCHP would have higher chance of infertility than paclitaxel+trastuzumab. We would also need to discuss the timing of her getting pregnant, with adjuvant chemotherapy and then hormonal therapy after that. I will see her back in clinic in approximately 2 weeks after surgery to review pathology report and make plans for adjuvant chemotherapy with HER-2 therapy. Of note, she and her family are going to Alaska at the end of July 2024. We should be able to start chemotherapy in early August 2024 after she returns.\"",
+          "Prior Surgery #1": null,
+          "Surgery Date": "June 14th, 2024",
+          "Intent-Timing": "Curative - Definitive - Upfront",
+          "Surgery Name": "Right Breast Nipple Sparing Mastectomy + Right Axillary Lymph Node Biopsy + Right Breast Reconstruction",
+          "Pathological Tumor Site": "Rt Breast Upper Inner Quadrant",
+          "Pathological Tumor Size (Cm)": "2.5*2.1*1.1",
+          "Tumor Focality": "Unifocal",
+          "Final Margins- Surgery": "Positive",
+          "Number Of Pathological Right Axillary Lymph Nodes Positive/Resected": "3/3",
+          "Extranodal Extension": "Yes (<2 mm)",
+          "Ductal Carcinoma In Situ": "Yes",
+          "Extensive Intraductal Component": "Negative",
+          "Pathological Anatomic TNM Stage": "Stage IIB - T2 N1a(sn) Mx",
+          "Pathological Prognostic TNM Stage": "Stage IB - T2 N1a(sn) Mx ER+, PR+, HER2 Neu +, Grade III",
+          "CBC": "WNL",
+          "Chem 7": "WNL",
+          "LFT": "WNL",
+          "Functional Status- ECOG Score": "0",
+          "General Condition": "Able to do activities of daily living without assistance; no significant disease related symptoms.",
+          "Current Plan": "Not Available",
+          "ICD10": "C50.211 (Malignant neoplasm of upper-inner quadrant of right female breast)"
+        },
+        "Past Medical History": {},
+        "Past Surgical History": {},
+        "GYN History": {
+          "Gravida": "1",
+          "Para": "1",
+          "Menopausal Status": "Premenopausal",
+          "History Of Hormone Replacement": "No"
+        },
+        "Family History": {
+          "Family History Of Cancer": "Yes (Mother - Endometrial Ca)"
+        },
+        "Social History": {
+          "Smoking History": "No",
+          "Alcohol History": "Yes",
+          "Note": "1 can of beer per week.",
+          "Drug Use": "No",
+          "Married": null
+        },
+        "Allergies": {},
+        "Medications": {}
+      }
+    }
+  },
+  {
+    "patient_id": "71989",
+    "class": [
+      "NAV_19"
+    ],
+    "source": "parquet",
+    "patient_data": {
+      "case_id": "71989",
+      "survey_creation_date": "2024-09-13 03:28:39.410984",
+      "medical_data": {
+        "HPI": {
+          "Clinical Context": "51 year old woman with stage IB (T1a N1mi M0) breast cancer,  invasive ductal carcinoma, Estrogen Receptor (ER) status positive, Progesterone Receptor (PR) status negative, HER2 Neu status negative; underwent cyclophosphamide/doxorubicin --> paclitaxel [March 2024 - June 2024] --> left breast nipple sparing mastectomy/left axillary lymph node(s) dissection/reconstruction [August 2024]; planned for radiation therapy to left chest wall."
+        },
+        "Treating Institution": {},
+        "Provider Name 1": {},
+        "Provider Name 2": {},
+        "Provider Name 3": {},
+        "Oncology History": {
+          "Current Diagnosis": "Locally Advanced Breast Cancer",
+          "Age": "51 Years Old",
+          "Gender": "Female",
+          "Complaint(S)": "Screen detected",
+          "Breast Cancer Laterality": "Left",
+          "Mammogram - Lt/Rt Breast": "1.5 cm medial, central, anterior one third aspect of Lt breast lesion; underlying distortion. No e/o malignancy in Rt breast.",
+          "Abnormal Ipsilateral Mammogram": "Partial Response. 1.5*1.4*0.6 cm Lt breast upper inner quadrant subareolar lesion. 1.1*0.9*0.6 cm Lt axillary LN.",
+          "Note": "Please [see](s3:Current_plan_-_August_26th_2024_Redacted-cc3334a2-4766-4ed1-838b-d19eba720a1a.pdf) current plan.",
+          "Diagnosis Made By": "Stereotactic - Core Biopsy - Lt Breast Upper Calcification",
+          "Malignant Breast Disease": "Invasive Ductal Carcinoma",
+          "Cancer Grade": "II",
+          "Ductal Carcinoma In Situ": "No",
+          "Pathology Note": "Micrometastases in one left axillary sentinel lymph node.",
+          "Estrogen Receptors ER - Status": "Positive",
+          "Estrogen Receptors ER - IHC": "71-80%",
+          "Progesterone Receptors PR - Status": "Negative",
+          "Progesterone Receptors PR - IHC": "< 1%",
+          "HER 2 NEU Receptors - Status": "Negative",
+          "HER 2 NEU Receptors - IHC": "1+",
+          "Ki67": "30-40%",
+          "MRI - Lt/Rt": "1.8*1.8*1.5 cm Lt central breast lesion; 1.2*0.7*0.6 cm superior, anterior non-mass enhancement. 1.8*1.1 cm level I Lt axillary LN; cortical thickening; mild surrounding edema; 1.0 cm superior LN; cortical thickening. No e/o malignancy in Rt breast.",
+          "CT Chest/Abdomen/Pelvis": "1.7 cm Left breast medial lesion. 1.0 cm Lt axillary LN; cortical thickening; superior 0.8 cm Lt axillary LN. 0.6 cm Lt retropectoral LN. No e/o malignancy elsewhere.||Radiology Note: Mildly prominent left axillary lymph node just superiorly and minimally prominent left retropectoral lymph node, may also represent metastases.",
+          "Bone Scan": "No e/o malignancy.",
+          "IHC- Positive": "Cytokeratin AE1/AE3",
+          "Prior Chemotherapy #1": null,
+          "Treatment Start Date": "March 13th, 2024",
+          "Intent-Timing": "Curative - Definitive - Neoadjuvant",
+          "Therapy/Regimen": "Cyclophosphamide(600)/Doxorubicin(60)#4 --> Paclitaxel(175)#4",
+          "Treatment End Date": "June 19th, 2024",
+          "Radiology Note": "Biopsy clip artifact in left breast marking biopsy-proven\nmalignancies without residual enhancement, consistent with favorable response . . . Decreased size of left axillary lymph node . . . also consistent with favorable response.",
+          "MRI- Lt/Rt Breast": "Favorable Response. Lt breast upper central biopsy clip artifact. Lt breast axillary biopsy clip artifact. No e/o malignancy in Rt breast.",
+          "Prior Surgery #1": null,
+          "Surgery Date": "August 2nd, 2024",
+          "Intent - Timing": "Curative - Definitive - Delayed",
+          "Surgery Name": "Left Breast Nipple Sparing Mastectomy + Left Axillary Lymph Node(s) Dissection + Reconstruction",
+          "Pathological Tumor Site": "Lt Breast Upper Inner Quadrant",
+          "Pathological Tumor Size (Cm)": "0.3",
+          "Final Margins- Surgery": "Negative (1-10mm)",
+          "Number Of Pathological Left Axillary Lymph Nodes Positive/Resected": "1/14",
+          "MRBS": "6 or 7",
+          "Skin Involvement": "No",
+          "Lymphovascular Invasion": "Negative",
+          "Pathological Anatomic TNM Stage": "Stage IB - T1a N1mi M0",
+          "Pathological Prognostic TNM Stage": "Stage IA -  T1a N1mi M0 ER+, PR-, HER2 Neu-, Grade II",
+          "Clinical Note": "\"To review consideration of adjuvant radiation . . . Reviewed role for endocrine therapy 5-10 years, tam followed by AI vs AI and monitor hormone levels, likely adjuvant cdk4/6i . . . likely adj bisphosphonate . . . genetics pending, genetics invitae 2024 stat breast panel and common hereditary panel.\"",
+          "CBC": "WNL",
+          "Chem 7": "Not Available",
+          "LFT": "Not Available",
+          "EF": "Not Available",
+          "Functional Status- ECOG Score": "0",
+          "General Condition": "Able to do activities of daily living without assistance; no significant disease related symptoms.",
+          "Current Plan": "\"Recommended radiotherapy to the left chest wall and draining lymphatics (excluding the dissected axilla). We discussed conventional vs. moderate\nhypofractionation, she favors the latter. DIBH may be used for cardiopulmonary sparing.\"",
+          "ICD10": "C50.212 (Malignant neoplasm of upper-inner quadrant of left female breast)"
+        },
+        "Past Medical History": {
+          "Aldosteronism": null,
+          "Diastasis Recti": null,
+          "Gastroesophageal Reflux Disease": null,
+          "Left Adrenal Adenoma": null
+        },
+        "Past Surgical History": {
+          "Appendectomy": null,
+          "Cesarean Section": null,
+          "Osteopenia": null,
+          "Total Adrenalectomy": null,
+          "Tympanostomy Tube Placement": null
+        },
+        "GYN History": {
+          "Gravida": "3",
+          "Para": "2",
+          "Menopausal Status": "Perimenopausal",
+          "Note": "Alternate report(s) indicate premenopausal.",
+          "History Of Oral Contraceptive Use": "Yes [35 years]",
+          "History Of Hormone Replacement": "No"
+        },
+        "Family History": {
+          "Family History Of Cancer": "Yes ( Father - Throat Ca, Basal Cell Carcinoma; Paternal Grandmother - Non-Melanoma Skin Ca; Maternal Grandmother - Basal Cell Carcinoma)"
+        },
+        "Social History": {
+          "Smoking History": "No",
+          "Alcohol History": "Yes",
+          "Note": "One to two per week.",
+          "Drug Use": "No",
+          "Married": null
+        },
+        "Allergies": {},
+        "Medications": {}
+      }
+    }
+  }
+]
