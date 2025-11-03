@@ -1,0 +1,4500 @@
+{
+  "55909": {
+    "age": {
+      "value": 62,
+      "category": "demographics"
+    },
+    "gender": {
+      "value": "female",
+      "category": "demographics"
+    },
+    "primary_diagnosis": {
+      "value": "Early Breast Cancer",
+      "category": "diagnosis"
+    },
+    "laterality": {
+      "value": "right",
+      "category": "diagnosis"
+    },
+    "histology": {
+      "value": "invasive_ductal_carcinoma",
+      "category": "diagnosis"
+    },
+    "grade": {
+      "value": "III",
+      "category": "diagnosis"
+    },
+    "stage": {
+      "value": "IA",
+      "category": "tnm_staging"
+    },
+    "t": {
+      "value": "T1c",
+      "category": "tnm_staging"
+    },
+    "n": {
+      "value": "N0",
+      "category": "tnm_staging"
+    },
+    "m": {
+      "value": "MX",
+      "category": "tnm_staging"
+    },
+    "pathological_tnm": {
+      "value": "Stage IA - T1c N0 MX",
+      "category": "tnm_staging"
+    },
+    "er.status": {
+      "value": "negative",
+      "category": "biomarkers"
+    },
+    "pr.status": {
+      "value": "negative",
+      "category": "biomarkers"
+    },
+    "her2.status": {
+      "value": "positive",
+      "category": "biomarkers"
+    },
+    "her2.ihc": {
+      "value": "3+",
+      "category": "biomarkers"
+    },
+    "ki67_percentage": {
+      "value": 37.5,
+      "category": "biomarkers"
+    },
+    "primary_site": {
+      "value": "breast",
+      "category": "tumor_characteristics"
+    },
+    "location": {
+      "value": "upper_inner_quadrant",
+      "category": "tumor_characteristics"
+    },
+    "size_cm": {
+      "value": 1.5,
+      "category": "tumor_characteristics"
+    },
+    "dcis_present": {
+      "value": true,
+      "category": "tumor_characteristics"
+    },
+    "lvi": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "margins": {
+      "value": "clear",
+      "category": "tumor_characteristics"
+    },
+    "margin_distance_mm": {
+      "value": 1,
+      "category": "tumor_characteristics"
+    },
+    "mitotic_rate": {
+      "value": "2",
+      "category": "tumor_characteristics"
+    },
+    "nipple_involvement": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "skin_involvement": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "dcis_nuclear_grade": {
+      "value": "III",
+      "category": "tumor_characteristics"
+    },
+    "extensive_intraductal_component": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "lcis_present": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "skeletal_muscle_extension": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "modified_bloom_richardson_score": {
+      "value": 8,
+      "category": "tumor_characteristics"
+    },
+    "tubular_score": {
+      "value": 3,
+      "category": "tumor_characteristics"
+    },
+    "nuclear_grade": {
+      "value": 3,
+      "category": "tumor_characteristics"
+    },
+    "[0].modality": {
+      "value": "mammogram",
+      "category": "imaging_findings"
+    },
+    "[0].finding_type": {
+      "value": "primary_tumor",
+      "category": "imaging_findings"
+    },
+    "[0].location": {
+      "value": "right upper inner quadrant",
+      "category": "imaging_findings"
+    },
+    "[0].size_cm": {
+      "value": 1.3,
+      "category": "imaging_findings"
+    },
+    "[0].birads": {
+      "value": "VI",
+      "category": "imaging_findings"
+    },
+    "[0].description": {
+      "value": "spherical lesion with two small nodules",
+      "category": "imaging_findings"
+    },
+    "[1].modality": {
+      "value": "ultrasound",
+      "category": "imaging_findings"
+    },
+    "[1].finding_type": {
+      "value": "primary_tumor",
+      "category": "imaging_findings"
+    },
+    "[1].location": {
+      "value": "right breast",
+      "category": "imaging_findings"
+    },
+    "[1].size_cm": {
+      "value": 1.0,
+      "category": "imaging_findings"
+    },
+    "[1].description": {
+      "value": "spherical lesion with two upper inner quadrant small cysts, no enlarged right axillary lymph nodes",
+      "category": "imaging_findings"
+    },
+    "[2].modality": {
+      "value": "mri",
+      "category": "imaging_findings"
+    },
+    "[2].finding_type": {
+      "value": "primary_tumor",
+      "category": "imaging_findings"
+    },
+    "[2].location": {
+      "value": "right breast medial mid depth",
+      "category": "imaging_findings"
+    },
+    "[2].dimensions_cm[0]": {
+      "value": 1.2,
+      "category": "imaging_findings"
+    },
+    "[2].dimensions_cm[1]": {
+      "value": 1.0,
+      "category": "imaging_findings"
+    },
+    "[2].dimensions_cm[2]": {
+      "value": 1.0,
+      "category": "imaging_findings"
+    },
+    "[2].description": {
+      "value": "approximate at 3:00 axis; 0.7 cm from medial skin; 3.9 cm anterior to chest wall; 3.5 cm deep to the nipple",
+      "category": "imaging_findings"
+    },
+    "complaints[0].symptom": {
+      "value": "breast lump",
+      "category": "clinical_presentation"
+    },
+    "complaints[0].laterality": {
+      "value": "right",
+      "category": "clinical_presentation"
+    },
+    "ecog": {
+      "value": 0,
+      "category": "clinical_presentation"
+    },
+    "[0].type": {
+      "value": "surgery",
+      "category": "treatment_history"
+    },
+    "[0].regimen": {
+      "value": "Right Lumpectomy + Deep Sentinel Lymph Node Biopsy + Mapping",
+      "category": "treatment_history"
+    },
+    "[0].start_date": {
+      "value": "2023-01-26",
+      "category": "treatment_history"
+    },
+    "[0].status": {
+      "value": "completed",
+      "category": "treatment_history"
+    },
+    "[0].intent": {
+      "value": "curative",
+      "category": "treatment_history"
+    },
+    "[0].timing": {
+      "value": "definitive upfront",
+      "category": "treatment_history"
+    },
+    "[0].sentinel_lymph_nodes_positive": {
+      "value": 0,
+      "category": "treatment_history"
+    },
+    "[0].sentinel_lymph_nodes_resected": {
+      "value": 3,
+      "category": "treatment_history"
+    },
+    "[0].pathological_tumor_size_cm": {
+      "value": 1.5,
+      "category": "treatment_history"
+    },
+    "[0].diagnosis_method": {
+      "value": "US Guided Needle Biopsy - Rt Breast (At 2:30)",
+      "category": "treatment_history"
+    },
+    "past_medical[0]": {
+      "value": "Acid Reflux",
+      "category": "medical_history"
+    },
+    "past_medical[1]": {
+      "value": "Arthritis - Both Hands",
+      "category": "medical_history"
+    },
+    "past_medical[2]": {
+      "value": "Depression",
+      "category": "medical_history"
+    },
+    "past_medical[3]": {
+      "value": "Hypertension",
+      "category": "medical_history"
+    },
+    "past_medical[4]": {
+      "value": "Irritable Bowel Syndrome",
+      "category": "medical_history"
+    },
+    "past_medical[5]": {
+      "value": "Mixed Incontinence",
+      "category": "medical_history"
+    },
+    "past_medical[6]": {
+      "value": "Myofascial Pain Syndrome",
+      "category": "medical_history"
+    },
+    "past_medical[7]": {
+      "value": "Vaginal Atrophy",
+      "category": "medical_history"
+    },
+    "past_medical[8]": {
+      "value": "Varicose Veins",
+      "category": "medical_history"
+    },
+    "past_surgical[0]": {
+      "value": "Left Knee Partial Medial Meniscectomy",
+      "category": "medical_history"
+    },
+    "past_surgical[1]": {
+      "value": "Left Knee Arthroscopic Removal Of Loose Body",
+      "category": "medical_history"
+    },
+    "past_surgical[2]": {
+      "value": "Colonoscopy",
+      "category": "medical_history"
+    },
+    "past_surgical[3]": {
+      "value": "Hysterectomy",
+      "category": "medical_history"
+    },
+    "cancer_history": {
+      "value": true,
+      "category": "family_history"
+    },
+    "details[0].relation": {
+      "value": "mother",
+      "category": "family_history"
+    },
+    "details[0].cancer_type": {
+      "value": "colon",
+      "category": "family_history"
+    },
+    "details[1].relation": {
+      "value": "paternal grandmother",
+      "category": "family_history"
+    },
+    "details[1].cancer_type": {
+      "value": "unknown metastatic cancer",
+      "category": "family_history"
+    },
+    "details[2].relation": {
+      "value": "maternal aunt",
+      "category": "family_history"
+    },
+    "details[2].cancer_type": {
+      "value": "breast",
+      "category": "family_history"
+    },
+    "smoking": {
+      "value": "never",
+      "category": "social_history"
+    },
+    "alcohol": {
+      "value": "current",
+      "category": "social_history"
+    },
+    "alcohol_description": {
+      "value": "Wine - 1-2 times/week",
+      "category": "social_history"
+    },
+    "drug_use": {
+      "value": "never",
+      "category": "social_history"
+    },
+    "code": {
+      "value": "C50.211",
+      "category": "icd10"
+    },
+    "amlodipine": {
+      "value": true,
+      "category": "allergies"
+    },
+    "valsartan": {
+      "value": true,
+      "category": "allergies"
+    },
+    "lisinopril": {
+      "value": true,
+      "category": "allergies"
+    },
+    "metoprolol": {
+      "value": true,
+      "category": "allergies"
+    },
+    "amitriptyline": {
+      "value": true,
+      "category": "medications"
+    },
+    "chlorthalidone": {
+      "value": true,
+      "category": "medications"
+    },
+    "cholecalciferol": {
+      "value": true,
+      "category": "medications"
+    },
+    "dicyclomine": {
+      "value": true,
+      "category": "medications"
+    },
+    "estradiol_topical": {
+      "value": true,
+      "category": "medications"
+    },
+    "irbesartan": {
+      "value": true,
+      "category": "medications"
+    },
+    "levomilnacipran": {
+      "value": true,
+      "category": "medications"
+    },
+    "potassium_chloride": {
+      "value": true,
+      "category": "medications"
+    },
+    "vilazodone": {
+      "value": true,
+      "category": "medications"
+    }
+  },
+  "63709": {
+    "age": {
+      "value": 66,
+      "category": "demographics"
+    },
+    "gender": {
+      "value": "female",
+      "category": "demographics"
+    },
+    "primary_diagnosis": {
+      "value": "Early Breast Cancer",
+      "category": "diagnosis"
+    },
+    "laterality": {
+      "value": "left",
+      "category": "diagnosis"
+    },
+    "histology": {
+      "value": "invasive_ductal_carcinoma",
+      "category": "diagnosis"
+    },
+    "grade": {
+      "value": "I",
+      "category": "diagnosis"
+    },
+    "stage": {
+      "value": "IA",
+      "category": "tnm_staging"
+    },
+    "t": {
+      "value": "T1a",
+      "category": "tnm_staging"
+    },
+    "n": {
+      "value": "N0(sn)",
+      "category": "tnm_staging"
+    },
+    "m": {
+      "value": "Mx",
+      "category": "tnm_staging"
+    },
+    "pathological_tnm": {
+      "value": "T1a N0(sn) Mx",
+      "category": "tnm_staging"
+    },
+    "er.status": {
+      "value": "positive",
+      "category": "biomarkers"
+    },
+    "er.percentage": {
+      "value": 95.5,
+      "category": "biomarkers"
+    },
+    "pr.status": {
+      "value": "negative",
+      "category": "biomarkers"
+    },
+    "pr.percentage": {
+      "value": 0.0,
+      "category": "biomarkers"
+    },
+    "her2.status": {
+      "value": "negative",
+      "category": "biomarkers"
+    },
+    "her2.ihc": {
+      "value": "1+",
+      "category": "biomarkers"
+    },
+    "primary_site": {
+      "value": "breast",
+      "category": "tumor_characteristics"
+    },
+    "location": {
+      "value": "lower_outer_quadrant",
+      "category": "tumor_characteristics"
+    },
+    "size_cm": {
+      "value": 0.3,
+      "category": "tumor_characteristics"
+    },
+    "dcis_present": {
+      "value": true,
+      "category": "tumor_characteristics"
+    },
+    "lvi": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "margins": {
+      "value": "clear",
+      "category": "tumor_characteristics"
+    },
+    "margin_distance_mm": {
+      "value": 2.0,
+      "category": "tumor_characteristics"
+    },
+    "focality": {
+      "value": "unifocal",
+      "category": "tumor_characteristics"
+    },
+    "mitotic_count": {
+      "value": 8,
+      "category": "tumor_characteristics"
+    },
+    "necrosis_present": {
+      "value": true,
+      "category": "tumor_characteristics"
+    },
+    "nipple_involvement": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "skin_involvement": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "[0].modality": {
+      "value": "bone_scan",
+      "category": "imaging_findings"
+    },
+    "[0].finding_type": {
+      "value": "other",
+      "category": "imaging_findings"
+    },
+    "[0].location": {
+      "value": "whole body",
+      "category": "imaging_findings"
+    },
+    "[0].description": {
+      "value": "No evidence of malignancy",
+      "category": "imaging_findings"
+    },
+    "complaints[0].symptom": {
+      "value": "screen detected",
+      "category": "clinical_presentation"
+    },
+    "ecog": {
+      "value": 0,
+      "category": "clinical_presentation"
+    },
+    "brca1": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "brca2": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "palb2": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "chek2": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "tp53": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[0].gene": {
+      "value": "ATM",
+      "category": "genetic_testing"
+    },
+    "other_genes[0].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[1].gene": {
+      "value": "CDH1",
+      "category": "genetic_testing"
+    },
+    "other_genes[1].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[2].gene": {
+      "value": "ERBB2",
+      "category": "genetic_testing"
+    },
+    "other_genes[2].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[3].gene": {
+      "value": "PIK3CA",
+      "category": "genetic_testing"
+    },
+    "other_genes[3].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[4].gene": {
+      "value": "PTEN",
+      "category": "genetic_testing"
+    },
+    "other_genes[4].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "panel_name": {
+      "value": "30 Gene Panel",
+      "category": "genetic_testing"
+    },
+    "menopausal_status": {
+      "value": "postmenopausal",
+      "category": "reproductive_history"
+    },
+    "gravida": {
+      "value": 2,
+      "category": "reproductive_history"
+    },
+    "para": {
+      "value": 2,
+      "category": "reproductive_history"
+    },
+    "oral_contraceptive_use": {
+      "value": true,
+      "category": "reproductive_history"
+    },
+    "hrt_use": {
+      "value": true,
+      "category": "reproductive_history"
+    },
+    "[0].type": {
+      "value": "surgery",
+      "category": "treatment_history"
+    },
+    "[0].regimen": {
+      "value": "Seed Localized Left Breast Lumpectomy",
+      "category": "treatment_history"
+    },
+    "[0].start_date": {
+      "value": "2023-09-08",
+      "category": "treatment_history"
+    },
+    "[0].status": {
+      "value": "completed",
+      "category": "treatment_history"
+    },
+    "[1].type": {
+      "value": "hormone_therapy",
+      "category": "treatment_history"
+    },
+    "[1].start_date": {
+      "value": "2023-10",
+      "category": "treatment_history"
+    },
+    "[1].status": {
+      "value": "planned",
+      "category": "treatment_history"
+    },
+    "[2].type": {
+      "value": "radiation",
+      "category": "treatment_history"
+    },
+    "[2].start_date": {
+      "value": "2023-10",
+      "category": "treatment_history"
+    },
+    "[2].status": {
+      "value": "planned",
+      "category": "treatment_history"
+    },
+    "past_medical[0]": {
+      "value": "Celiac Syndrome",
+      "category": "medical_history"
+    },
+    "past_medical[1]": {
+      "value": "Colon Polyps",
+      "category": "medical_history"
+    },
+    "past_medical[2]": {
+      "value": "Hypothyroidism",
+      "category": "medical_history"
+    },
+    "past_medical[3]": {
+      "value": "Insomnia",
+      "category": "medical_history"
+    },
+    "past_medical[4]": {
+      "value": "Psoriasis",
+      "category": "medical_history"
+    },
+    "past_medical[5]": {
+      "value": "Psoriatic Arthritis",
+      "category": "medical_history"
+    },
+    "past_surgical[0]": {
+      "value": "Cesarean Section",
+      "category": "medical_history"
+    },
+    "past_surgical[1]": {
+      "value": "Radius And Femur Fracture Repair",
+      "category": "medical_history"
+    },
+    "cancer_history": {
+      "value": true,
+      "category": "family_history"
+    },
+    "details[0].relation": {
+      "value": "maternal grandmother",
+      "category": "family_history"
+    },
+    "details[0].cancer_type": {
+      "value": "breast",
+      "category": "family_history"
+    },
+    "details[1].relation": {
+      "value": "maternal great grandmother",
+      "category": "family_history"
+    },
+    "details[1].cancer_type": {
+      "value": "breast",
+      "category": "family_history"
+    },
+    "details[2].relation": {
+      "value": "paternal grandmother",
+      "category": "family_history"
+    },
+    "details[2].cancer_type": {
+      "value": "breast",
+      "category": "family_history"
+    },
+    "details[3].relation": {
+      "value": "paternal great grandmother",
+      "category": "family_history"
+    },
+    "details[3].cancer_type": {
+      "value": "breast",
+      "category": "family_history"
+    },
+    "details[4].relation": {
+      "value": "brother",
+      "category": "family_history"
+    },
+    "details[4].cancer_type": {
+      "value": "brain tumor",
+      "category": "family_history"
+    },
+    "details[5].relation": {
+      "value": "mother",
+      "category": "family_history"
+    },
+    "details[5].cancer_type": {
+      "value": "dementia",
+      "category": "family_history"
+    },
+    "details[6].relation": {
+      "value": "father",
+      "category": "family_history"
+    },
+    "details[6].cancer_type": {
+      "value": "cerebral vascular accident",
+      "category": "family_history"
+    },
+    "first_degree_breast_cancer": {
+      "value": false,
+      "category": "family_history"
+    },
+    "smoking": {
+      "value": "never",
+      "category": "social_history"
+    },
+    "alcohol": {
+      "value": "current",
+      "category": "social_history"
+    },
+    "alcohol_units_per_week": {
+      "value": 7.0,
+      "category": "social_history"
+    },
+    "code": {
+      "value": "C50.512",
+      "category": "icd10"
+    }
+  },
+  "65912": {
+    "age": {
+      "value": 60,
+      "category": "demographics"
+    },
+    "gender": {
+      "value": "female",
+      "category": "demographics"
+    },
+    "primary_diagnosis": {
+      "value": "early breast cancer",
+      "category": "diagnosis"
+    },
+    "laterality": {
+      "value": "right",
+      "category": "diagnosis"
+    },
+    "histology": {
+      "value": "invasive_ductal_carcinoma",
+      "category": "diagnosis"
+    },
+    "grade": {
+      "value": "I",
+      "category": "diagnosis"
+    },
+    "stage": {
+      "value": "IA",
+      "category": "tnm_staging"
+    },
+    "t": {
+      "value": "T1c",
+      "category": "tnm_staging"
+    },
+    "n": {
+      "value": "N0",
+      "category": "tnm_staging"
+    },
+    "m": {
+      "value": "Mx",
+      "category": "tnm_staging"
+    },
+    "clinical_tnm": {
+      "value": "T1c N0 Mx",
+      "category": "tnm_staging"
+    },
+    "pathological_tnm": {
+      "value": "T1c N0 Mx",
+      "category": "tnm_staging"
+    },
+    "er.status": {
+      "value": "positive",
+      "category": "biomarkers"
+    },
+    "er.percentage": {
+      "value": 95.5,
+      "category": "biomarkers"
+    },
+    "pr.status": {
+      "value": "positive",
+      "category": "biomarkers"
+    },
+    "pr.percentage": {
+      "value": 85.5,
+      "category": "biomarkers"
+    },
+    "her2.status": {
+      "value": "negative",
+      "category": "biomarkers"
+    },
+    "her2.ihc": {
+      "value": "2+",
+      "category": "biomarkers"
+    },
+    "her2.fish": {
+      "value": "not_overexpressed",
+      "category": "biomarkers"
+    },
+    "ki67_percentage": {
+      "value": 5,
+      "category": "biomarkers"
+    },
+    "primary_site": {
+      "value": "breast",
+      "category": "tumor_characteristics"
+    },
+    "location": {
+      "value": "central",
+      "category": "tumor_characteristics"
+    },
+    "size_cm": {
+      "value": 1.5,
+      "category": "tumor_characteristics"
+    },
+    "dimensions_cm[0]": {
+      "value": 0.5,
+      "category": "tumor_characteristics"
+    },
+    "dimensions_cm[1]": {
+      "value": 0.4,
+      "category": "tumor_characteristics"
+    },
+    "dimensions_cm[2]": {
+      "value": 0.2,
+      "category": "tumor_characteristics"
+    },
+    "dcis_present": {
+      "value": true,
+      "category": "tumor_characteristics"
+    },
+    "lcis_present": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "lvi": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "margins": {
+      "value": "clear",
+      "category": "tumor_characteristics"
+    },
+    "margin_distance_mm": {
+      "value": 5.5,
+      "category": "tumor_characteristics"
+    },
+    "necrosis_present": {
+      "value": true,
+      "category": "tumor_characteristics"
+    },
+    "nipple_involvement": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "skin_involvement": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "distance_from_nipple_cm": {
+      "value": 5,
+      "category": "tumor_characteristics"
+    },
+    "[0].modality": {
+      "value": "ultrasound",
+      "category": "imaging_findings"
+    },
+    "[0].finding_type": {
+      "value": "primary_tumor",
+      "category": "imaging_findings"
+    },
+    "[0].location": {
+      "value": "right breast outer central aspect",
+      "category": "imaging_findings"
+    },
+    "[0].dimensions_cm[0]": {
+      "value": 0.5,
+      "category": "imaging_findings"
+    },
+    "[0].dimensions_cm[1]": {
+      "value": 0.4,
+      "category": "imaging_findings"
+    },
+    "[0].dimensions_cm[2]": {
+      "value": 0.2,
+      "category": "imaging_findings"
+    },
+    "[0].birads": {
+      "value": "5",
+      "category": "imaging_findings"
+    },
+    "complaints[0].symptom": {
+      "value": "screen detected",
+      "category": "clinical_presentation"
+    },
+    "ecog": {
+      "value": 1,
+      "category": "clinical_presentation"
+    },
+    "oncotype_dx_score": {
+      "value": 11,
+      "category": "genetic_testing"
+    },
+    "oncotype_dx_risk": {
+      "value": "low",
+      "category": "genetic_testing"
+    },
+    "menopausal_status": {
+      "value": "postmenopausal",
+      "category": "reproductive_history"
+    },
+    "gravida": {
+      "value": 4,
+      "category": "reproductive_history"
+    },
+    "para": {
+      "value": 2,
+      "category": "reproductive_history"
+    },
+    "oral_contraceptive_use": {
+      "value": true,
+      "category": "reproductive_history"
+    },
+    "hrt_use": {
+      "value": false,
+      "category": "reproductive_history"
+    },
+    "[0].type": {
+      "value": "surgery",
+      "category": "treatment_history"
+    },
+    "[0].regimen": {
+      "value": "right breast lumpectomy + right axillary sentinel lymph node biopsy",
+      "category": "treatment_history"
+    },
+    "[0].start_date": {
+      "value": "2024-01-05",
+      "category": "treatment_history"
+    },
+    "[0].status": {
+      "value": "completed",
+      "category": "treatment_history"
+    },
+    "[0].lymph_nodes_positive": {
+      "value": 0,
+      "category": "treatment_history"
+    },
+    "[0].lymph_nodes_resected": {
+      "value": 1,
+      "category": "treatment_history"
+    },
+    "[0].intent": {
+      "value": "curative - definitive - upfront",
+      "category": "treatment_history"
+    },
+    "[1].type": {
+      "value": "radiation",
+      "category": "treatment_history"
+    },
+    "[1].regimen": {
+      "value": "accelerated partial breast irradiation",
+      "category": "treatment_history"
+    },
+    "[1].dose": {
+      "value": "38.5 Gy in 10 fractions",
+      "category": "treatment_history"
+    },
+    "[1].status": {
+      "value": "planned",
+      "category": "treatment_history"
+    },
+    "[1].start_timing": {
+      "value": "6-8 weeks post-lumpectomy",
+      "category": "treatment_history"
+    },
+    "[2].type": {
+      "value": "hormone_therapy",
+      "category": "treatment_history"
+    },
+    "[2].regimen": {
+      "value": "aromatase inhibitor",
+      "category": "treatment_history"
+    },
+    "[2].status": {
+      "value": "planned",
+      "category": "treatment_history"
+    },
+    "[2].duration": {
+      "value": "at least 5 years",
+      "category": "treatment_history"
+    },
+    "cancer_history": {
+      "value": true,
+      "category": "family_history"
+    },
+    "details[0].relation": {
+      "value": "maternal grandmother",
+      "category": "family_history"
+    },
+    "details[0].cancer_type": {
+      "value": "breast",
+      "category": "family_history"
+    },
+    "details[1].relation": {
+      "value": "mother",
+      "category": "family_history"
+    },
+    "details[1].cancer_type": {
+      "value": "uterine",
+      "category": "family_history"
+    },
+    "details[2].relation": {
+      "value": "mother",
+      "category": "family_history"
+    },
+    "details[2].cancer_type": {
+      "value": "stomach",
+      "category": "family_history"
+    },
+    "details[3].relation": {
+      "value": "father",
+      "category": "family_history"
+    },
+    "details[3].cancer_type": {
+      "value": "esophageal",
+      "category": "family_history"
+    },
+    "details[4].relation": {
+      "value": "maternal uncle",
+      "category": "family_history"
+    },
+    "details[4].cancer_type": {
+      "value": "stomach",
+      "category": "family_history"
+    },
+    "details[5].relation": {
+      "value": "maternal grandfather",
+      "category": "family_history"
+    },
+    "details[5].cancer_type": {
+      "value": "stomach",
+      "category": "family_history"
+    },
+    "first_degree_breast_cancer": {
+      "value": false,
+      "category": "family_history"
+    },
+    "other_family_history": {
+      "value": "mother - hypothyroidism, obesity; father - bipolar disorder; maternal grandmother - stroke; half brother - bipolar disorder; half sister - depression",
+      "category": "family_history"
+    },
+    "smoking": {
+      "value": "never",
+      "category": "social_history"
+    },
+    "alcohol": {
+      "value": "former",
+      "category": "social_history"
+    },
+    "drug_use": {
+      "value": "never",
+      "category": "social_history"
+    },
+    "code": {
+      "value": "C50.111",
+      "category": "icd10"
+    },
+    "diagnosis_method": {
+      "value": "us guided core biopsy - right breast",
+      "category": "pathology_details"
+    },
+    "dcis_grade": {
+      "value": "II",
+      "category": "pathology_details"
+    },
+    "dcis_size_cm": {
+      "value": 1.9,
+      "category": "pathology_details"
+    },
+    "dcis_pattern": {
+      "value": "solid, cribriform",
+      "category": "pathology_details"
+    },
+    "dcis_extension": {
+      "value": "extends into lobules",
+      "category": "pathology_details"
+    },
+    "calcification_present": {
+      "value": true,
+      "category": "pathology_details"
+    },
+    "ihc_positive[0]": {
+      "value": "cytokeratin 5/6",
+      "category": "pathology_details"
+    },
+    "ihc_positive[1]": {
+      "value": "ER",
+      "category": "pathology_details"
+    },
+    "ihc_negative[0]": {
+      "value": "cytokeratin AE1/AE3",
+      "category": "pathology_details"
+    },
+    "ihc_negative[1]": {
+      "value": "CAM5.2",
+      "category": "pathology_details"
+    },
+    "mrbs_score": {
+      "value": 5,
+      "category": "pathology_details"
+    },
+    "radiation_oncology_note": {
+      "value": "given her grade 1, 1.5 cm, ER+ disease and age (60 yo), we do recommend accelerated partial breast irradiation to the right breast as a treatment option to a total dose of 38.5 Gy in 10 fractions over the course of 2 weeks using a 3D conformal radiotherapy technique; she is approximately 4 weeks post-op; we discussed that we standardly start radiation 6-8 weeks post-op; we also discussed an ongoing trial, BR007/DEBRA; she declined participation in the trial, as she is leaning towards radiation therapy; plan for adjuvant right partial breast irradiation to 26-38.5 Gy in 5-10 fractions; start date 6-8 weeks post-lumpectomy",
+      "category": "clinical_notes"
+    }
+  },
+  "69429": {
+    "age": {
+      "value": 69,
+      "category": "demographics"
+    },
+    "gender": {
+      "value": "female",
+      "category": "demographics"
+    },
+    "primary_diagnosis": {
+      "value": "Early Breast Cancer",
+      "category": "diagnosis"
+    },
+    "laterality": {
+      "value": "left",
+      "category": "diagnosis"
+    },
+    "histology": {
+      "value": "invasive_ductal_carcinoma",
+      "category": "diagnosis"
+    },
+    "grade": {
+      "value": "I",
+      "category": "diagnosis"
+    },
+    "stage": {
+      "value": "IA",
+      "category": "tnm_staging"
+    },
+    "t": {
+      "value": "T1a",
+      "category": "tnm_staging"
+    },
+    "n": {
+      "value": "N0(sn)",
+      "category": "tnm_staging"
+    },
+    "m": {
+      "value": "Mx",
+      "category": "tnm_staging"
+    },
+    "pathological_tnm": {
+      "value": "Stage IA - T1a N0(sn) Mx",
+      "category": "tnm_staging"
+    },
+    "er.status": {
+      "value": "positive",
+      "category": "biomarkers"
+    },
+    "er.percentage": {
+      "value": 95.5,
+      "category": "biomarkers"
+    },
+    "pr.status": {
+      "value": "positive",
+      "category": "biomarkers"
+    },
+    "pr.percentage": {
+      "value": 85.5,
+      "category": "biomarkers"
+    },
+    "her2.status": {
+      "value": "negative",
+      "category": "biomarkers"
+    },
+    "her2.ihc": {
+      "value": "2+",
+      "category": "biomarkers"
+    },
+    "her2.fish": {
+      "value": "not_overexpressed",
+      "category": "biomarkers"
+    },
+    "primary_site": {
+      "value": "breast",
+      "category": "tumor_characteristics"
+    },
+    "location": {
+      "value": "upper_inner_quadrant",
+      "category": "tumor_characteristics"
+    },
+    "size_cm": {
+      "value": 0.5,
+      "category": "tumor_characteristics"
+    },
+    "pathological_size_cm": {
+      "value": 0.9,
+      "category": "tumor_characteristics"
+    },
+    "dcis_present": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "lcis_present": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "lvi": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "margins": {
+      "value": "clear",
+      "category": "tumor_characteristics"
+    },
+    "margin_distance_mm": {
+      "value": 10,
+      "category": "tumor_characteristics"
+    },
+    "mitotic_rate": {
+      "value": "3-5",
+      "category": "tumor_characteristics"
+    },
+    "mitotic_count_description": {
+      "value": "Less than or equal to 8/10hpf",
+      "category": "tumor_characteristics"
+    },
+    "skin_involvement": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "calcification_present": {
+      "value": true,
+      "category": "tumor_characteristics"
+    },
+    "[0].modality": {
+      "value": "mammogram",
+      "category": "imaging_findings"
+    },
+    "[0].finding_type": {
+      "value": "primary_tumor",
+      "category": "imaging_findings"
+    },
+    "[0].location": {
+      "value": "left breast upper inner quadrant",
+      "category": "imaging_findings"
+    },
+    "[0].birads": {
+      "value": "4",
+      "category": "imaging_findings"
+    },
+    "[0].description": {
+      "value": "Lt breast upper inner quadrant lesion. No e/o malignancy in Rt breast.",
+      "category": "imaging_findings"
+    },
+    "[1].modality": {
+      "value": "ultrasound",
+      "category": "imaging_findings"
+    },
+    "[1].finding_type": {
+      "value": "primary_tumor",
+      "category": "imaging_findings"
+    },
+    "[1].location": {
+      "value": "left breast upper inner quadrant",
+      "category": "imaging_findings"
+    },
+    "[1].dimensions_cm[0]": {
+      "value": 0.5,
+      "category": "imaging_findings"
+    },
+    "[1].dimensions_cm[1]": {
+      "value": 0.4,
+      "category": "imaging_findings"
+    },
+    "[1].distance_from_nipple_cm": {
+      "value": 12,
+      "category": "imaging_findings"
+    },
+    "[1].description": {
+      "value": "Partial breast radiation using Florence regimen 5 fractions over 10 days",
+      "category": "treatment_history"
+    },
+    "[2].modality": {
+      "value": "bone_scan",
+      "category": "imaging_findings"
+    },
+    "[2].description": {
+      "value": "Aromatase inhibitor therapy with anastrozole 1 mg po daily for a total of 5 years",
+      "category": "treatment_history"
+    },
+    "complaints[0].symptom": {
+      "value": "screen_detected",
+      "category": "clinical_presentation"
+    },
+    "cbc": {
+      "value": "not_available",
+      "category": "laboratory"
+    },
+    "lft": {
+      "value": "not_available",
+      "category": "laboratory"
+    },
+    "ef_percentage": {
+      "value": "not_available",
+      "category": "laboratory"
+    },
+    "menopausal_status": {
+      "value": "postmenopausal",
+      "category": "reproductive_history"
+    },
+    "gravida": {
+      "value": 2,
+      "category": "reproductive_history"
+    },
+    "para": {
+      "value": 1,
+      "category": "reproductive_history"
+    },
+    "oral_contraceptive_use": {
+      "value": true,
+      "category": "reproductive_history"
+    },
+    "hrt_use": {
+      "value": true,
+      "category": "reproductive_history"
+    },
+    "hrt_details": {
+      "value": "Estradiol patch and progesterone 100 mg daily for about 3 years, discontinued on April 4th, 2024",
+      "category": "reproductive_history"
+    },
+    "[0].type": {
+      "value": "surgery",
+      "category": "treatment_history"
+    },
+    "[0].regimen": {
+      "value": "Left Breast Lumpectomy + Sentinel Lymph Node Dissection",
+      "category": "treatment_history"
+    },
+    "[0].start_date": {
+      "value": "2024-04-15",
+      "category": "treatment_history"
+    },
+    "[0].status": {
+      "value": "completed",
+      "category": "treatment_history"
+    },
+    "[0].intent": {
+      "value": "curative",
+      "category": "treatment_history"
+    },
+    "[0].timing": {
+      "value": "definitive",
+      "category": "treatment_history"
+    },
+    "[0].lymph_nodes_positive": {
+      "value": 0,
+      "category": "treatment_history"
+    },
+    "[0].lymph_nodes_resected": {
+      "value": 1,
+      "category": "treatment_history"
+    },
+    "[1].type": {
+      "value": "radiation",
+      "category": "treatment_history"
+    },
+    "[1].regimen": {
+      "value": "Partial Left Breast RT (Florence regimen)",
+      "category": "treatment_history"
+    },
+    "[1].start_date": {
+      "value": "2024-05-29",
+      "category": "treatment_history"
+    },
+    "[1].end_date": {
+      "value": "2024-06-07",
+      "category": "treatment_history"
+    },
+    "[1].status": {
+      "value": "completed",
+      "category": "treatment_history"
+    },
+    "[1].dose": {
+      "value": "30 Gy",
+      "category": "treatment_history"
+    },
+    "[1].fractions": {
+      "value": 5,
+      "category": "treatment_history"
+    },
+    "[2].type": {
+      "value": "hormone_therapy",
+      "category": "treatment_history"
+    },
+    "[2].drug_names[0]": {
+      "value": "anastrozole",
+      "category": "treatment_history"
+    },
+    "[2].dose": {
+      "value": "1 mg",
+      "category": "treatment_history"
+    },
+    "[2].frequency": {
+      "value": "daily",
+      "category": "treatment_history"
+    },
+    "[2].duration": {
+      "value": "5 years",
+      "category": "treatment_history"
+    },
+    "[2].status": {
+      "value": "planned",
+      "category": "treatment_history"
+    },
+    "past_medical[0]": {
+      "value": "Hyperlipidemia",
+      "category": "medical_history"
+    },
+    "past_medical[1]": {
+      "value": "Hypertension",
+      "category": "medical_history"
+    },
+    "past_medical[2]": {
+      "value": "Hypertensive Retinopathy",
+      "category": "medical_history"
+    },
+    "past_medical[3]": {
+      "value": "Prediabetes",
+      "category": "medical_history"
+    },
+    "past_medical[4]": {
+      "value": "Retinal Vein Occlusion",
+      "category": "medical_history"
+    },
+    "past_surgical[0]": {
+      "value": "Laser Assisted In Situ Keratomileusis Eye Surgery",
+      "category": "medical_history"
+    },
+    "past_surgical[1]": {
+      "value": "Uterine Ablation",
+      "category": "medical_history"
+    },
+    "past_surgical[2]": {
+      "value": "Uterine Fibroid Surgery",
+      "category": "medical_history"
+    },
+    "cancer_history": {
+      "value": true,
+      "category": "family_history"
+    },
+    "details[0].relation": {
+      "value": "paternal_aunt",
+      "category": "family_history"
+    },
+    "details[0].cancer_type": {
+      "value": "breast",
+      "category": "family_history"
+    },
+    "details[1].relation": {
+      "value": "sister",
+      "category": "family_history"
+    },
+    "details[1].cancer_type": {
+      "value": "unknown",
+      "category": "family_history"
+    },
+    "non_cancer_history[0].relation": {
+      "value": "mother",
+      "category": "family_history"
+    },
+    "non_cancer_history[0].conditions[0]": {
+      "value": "Hypertension",
+      "category": "family_history"
+    },
+    "non_cancer_history[0].conditions[1]": {
+      "value": "Stroke",
+      "category": "family_history"
+    },
+    "non_cancer_history[0].conditions[2]": {
+      "value": "Aneurysm",
+      "category": "family_history"
+    },
+    "non_cancer_history[1].relation": {
+      "value": "father",
+      "category": "family_history"
+    },
+    "non_cancer_history[1].conditions[0]": {
+      "value": "Diabetes",
+      "category": "family_history"
+    },
+    "non_cancer_history[1].conditions[1]": {
+      "value": "Hypertension",
+      "category": "family_history"
+    },
+    "non_cancer_history[2].relation": {
+      "value": "sister",
+      "category": "family_history"
+    },
+    "non_cancer_history[2].conditions[0]": {
+      "value": "Cerebral Aneurysm",
+      "category": "family_history"
+    },
+    "non_cancer_history[3].relation": {
+      "value": "brother",
+      "category": "family_history"
+    },
+    "non_cancer_history[3].conditions[0]": {
+      "value": "Hypertension",
+      "category": "family_history"
+    },
+    "non_cancer_history[4].relation": {
+      "value": "maternal_grandmother",
+      "category": "family_history"
+    },
+    "non_cancer_history[4].conditions[0]": {
+      "value": "Aneurysm",
+      "category": "family_history"
+    },
+    "smoking": {
+      "value": "former",
+      "category": "social_history"
+    },
+    "smoking_pack_years": {
+      "value": 0.5,
+      "category": "social_history"
+    },
+    "alcohol": {
+      "value": "current",
+      "category": "social_history"
+    },
+    "alcohol_description": {
+      "value": "Socially",
+      "category": "social_history"
+    },
+    "drug_use": {
+      "value": "never",
+      "category": "social_history"
+    },
+    "code": {
+      "value": "C50.212",
+      "category": "icd10"
+    },
+    "medical_oncology": {
+      "value": "She would not need adjuvant chemotherapy . . . Discussed antiestrogen therapy using an aromatase inhibitor . . . anastrozole 1 mg po daily for a total of 5 years . . . Discussed close surveillance of bone density examinations to determine whether she will require supportive care such as zoledronic acid . . . Return to clinic in about 6 weeks, after radiation therapy is complete.",
+      "category": "clinical_notes"
+    },
+    "radiation_oncology": {
+      "value": "Decision was made to proceed with partial breast radiation using Florence regimen 5 fractions over 10 days. She needs some additional time to complete decompression of operative seroma in left upper inner quadrant . . . Following completion of radiation she will return to radiation oncologist to finalize decision about her adjuvant antiestrogen.",
+      "category": "clinical_notes"
+    },
+    "diagnosis_method": {
+      "value": "US Guided - Core Biopsy - Lt Breast Upper Inner Quadrant",
+      "category": "pathology"
+    },
+    "pathological_tumor_site": {
+      "value": "Left Breast",
+      "category": "pathology"
+    },
+    "pathological_tumor_size_cm": {
+      "value": 0.5,
+      "category": "pathology"
+    }
+  },
+  "69949": {
+    "age": {
+      "value": 43,
+      "category": "demographics"
+    },
+    "gender": {
+      "value": "female",
+      "category": "demographics"
+    },
+    "primary_diagnosis": {
+      "value": "early breast cancer",
+      "category": "diagnosis"
+    },
+    "laterality": {
+      "value": "left",
+      "category": "diagnosis"
+    },
+    "histology": {
+      "value": "invasive_ductal_carcinoma",
+      "category": "diagnosis"
+    },
+    "grade": {
+      "value": "II",
+      "category": "diagnosis"
+    },
+    "stage": {
+      "value": "IA",
+      "category": "tnm_staging"
+    },
+    "t": {
+      "value": "T1c",
+      "category": "tnm_staging"
+    },
+    "n": {
+      "value": "N0",
+      "category": "tnm_staging"
+    },
+    "m": {
+      "value": "Mx",
+      "category": "tnm_staging"
+    },
+    "pathological_tnm": {
+      "value": "T1c N0 Mx",
+      "category": "tnm_staging"
+    },
+    "er.status": {
+      "value": "positive",
+      "category": "biomarkers"
+    },
+    "er.percentage": {
+      "value": 90,
+      "category": "biomarkers"
+    },
+    "pr.status": {
+      "value": "positive",
+      "category": "biomarkers"
+    },
+    "pr.percentage": {
+      "value": 90,
+      "category": "biomarkers"
+    },
+    "her2.status": {
+      "value": "negative",
+      "category": "biomarkers"
+    },
+    "her2.ihc": {
+      "value": "0",
+      "category": "biomarkers"
+    },
+    "ki67_percentage": {
+      "value": 12,
+      "category": "biomarkers"
+    },
+    "primary_site": {
+      "value": "breast",
+      "category": "tumor_characteristics"
+    },
+    "location": {
+      "value": "left breast",
+      "category": "tumor_characteristics"
+    },
+    "size_cm": {
+      "value": 1.5,
+      "category": "tumor_characteristics"
+    },
+    "dcis_present": {
+      "value": true,
+      "category": "tumor_characteristics"
+    },
+    "lcis_present": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "lvi": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "margins": {
+      "value": "clear",
+      "category": "tumor_characteristics"
+    },
+    "margin_distance_mm": {
+      "value": 5,
+      "category": "tumor_characteristics"
+    },
+    "focality": {
+      "value": "unifocal",
+      "category": "tumor_characteristics"
+    },
+    "mitotic_rate": {
+      "value": "less than or equal to 8 mitoses/10hpf",
+      "category": "tumor_characteristics"
+    },
+    "necrosis_present": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "nipple_involvement": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "skin_involvement": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "skeletal_muscle_involvement": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "calcifications_present": {
+      "value": true,
+      "category": "tumor_characteristics"
+    },
+    "lymph_nodes_positive": {
+      "value": 0,
+      "category": "tumor_characteristics"
+    },
+    "lymph_nodes_resected": {
+      "value": 2,
+      "category": "tumor_characteristics"
+    },
+    "mrbs_score": {
+      "value": "6-7",
+      "category": "tumor_characteristics"
+    },
+    "[0].modality": {
+      "value": "mri",
+      "category": "imaging_findings"
+    },
+    "[0].finding_type": {
+      "value": "primary_tumor",
+      "category": "imaging_findings"
+    },
+    "[0].location": {
+      "value": "left chest wall anterior to left pectoralis muscle",
+      "category": "imaging_findings"
+    },
+    "[0].dimensions_cm[0]": {
+      "value": 1.5,
+      "category": "imaging_findings"
+    },
+    "[0].dimensions_cm[1]": {
+      "value": 1.1,
+      "category": "imaging_findings"
+    },
+    "[0].dimensions_cm[2]": {
+      "value": 0.7,
+      "category": "imaging_findings"
+    },
+    "[0].description": {
+      "value": "high in location chest wall mass without evidence of pectoralis muscle invasion",
+      "category": "imaging_findings"
+    },
+    "[1].modality": {
+      "value": "mri",
+      "category": "imaging_findings"
+    },
+    "[1].finding_type": {
+      "value": "other",
+      "category": "imaging_findings"
+    },
+    "[1].location": {
+      "value": "left breast posterior lower quadrant",
+      "category": "imaging_findings"
+    },
+    "[1].size_cm": {
+      "value": 1.6,
+      "category": "imaging_findings"
+    },
+    "[1].description": {
+      "value": "adjuvant radiation therapy to left breast",
+      "category": "treatment_history"
+    },
+    "[2].modality": {
+      "value": "mri",
+      "category": "imaging_findings"
+    },
+    "[2].finding_type": {
+      "value": "other",
+      "category": "imaging_findings"
+    },
+    "[2].location": {
+      "value": "bilateral breast",
+      "category": "imaging_findings"
+    },
+    "[2].description": {
+      "value": "recommended to proceed with at least 5 years of tamoxifen",
+      "category": "treatment_history"
+    },
+    "[3].modality": {
+      "value": "mri",
+      "category": "imaging_findings"
+    },
+    "[3].finding_type": {
+      "value": "other",
+      "category": "imaging_findings"
+    },
+    "[3].location": {
+      "value": "right breast",
+      "category": "imaging_findings"
+    },
+    "[3].description": {
+      "value": "no evidence of malignancy",
+      "category": "imaging_findings"
+    },
+    "[4].modality": {
+      "value": "ultrasound",
+      "category": "imaging_findings"
+    },
+    "[4].finding_type": {
+      "value": "lymph_node",
+      "category": "imaging_findings"
+    },
+    "[4].location": {
+      "value": "bilateral cervical",
+      "category": "imaging_findings"
+    },
+    "[4].description": {
+      "value": "subcentimeter lymph nodes",
+      "category": "imaging_findings"
+    },
+    "[5].modality": {
+      "value": "ultrasound",
+      "category": "imaging_findings"
+    },
+    "[5].finding_type": {
+      "value": "other",
+      "category": "imaging_findings"
+    },
+    "[5].location": {
+      "value": "left lower thyroid",
+      "category": "imaging_findings"
+    },
+    "[5].description": {
+      "value": "small nodules",
+      "category": "imaging_findings"
+    },
+    "complaints[0].symptom": {
+      "value": "cervical lymph node swelling",
+      "category": "clinical_presentation"
+    },
+    "complaints[0].laterality": {
+      "value": "left",
+      "category": "clinical_presentation"
+    },
+    "ecog": {
+      "value": 0,
+      "category": "clinical_presentation"
+    },
+    "cbc": {
+      "value": "not available",
+      "category": "laboratory"
+    },
+    "lft": {
+      "value": "not available",
+      "category": "laboratory"
+    },
+    "rft": {
+      "value": "not available",
+      "category": "laboratory"
+    },
+    "brca1": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "brca2": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "palb2": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "chek2": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "tp53": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "oncotype_dx_score": {
+      "value": 12,
+      "category": "genetic_testing"
+    },
+    "oncotype_dx_risk": {
+      "value": "low",
+      "category": "genetic_testing"
+    },
+    "other_genes[0].gene": {
+      "value": "ATM",
+      "category": "genetic_testing"
+    },
+    "other_genes[0].result": {
+      "value": "positive",
+      "category": "genetic_testing"
+    },
+    "other_genes[0].variant": {
+      "value": "p.Asp1413Asn, exon 29",
+      "category": "genetic_testing"
+    },
+    "other_genes[1].gene": {
+      "value": "APC",
+      "category": "genetic_testing"
+    },
+    "other_genes[1].result": {
+      "value": "positive",
+      "category": "genetic_testing"
+    },
+    "other_genes[1].variant": {
+      "value": "p.Ile1307Lys, exon 16",
+      "category": "genetic_testing"
+    },
+    "other_genes[2].gene": {
+      "value": "CDH1",
+      "category": "genetic_testing"
+    },
+    "other_genes[2].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[3].gene": {
+      "value": "MLH1",
+      "category": "genetic_testing"
+    },
+    "other_genes[3].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[4].gene": {
+      "value": "MSH2",
+      "category": "genetic_testing"
+    },
+    "other_genes[4].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[5].gene": {
+      "value": "MSH6",
+      "category": "genetic_testing"
+    },
+    "other_genes[5].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[6].gene": {
+      "value": "PMS2",
+      "category": "genetic_testing"
+    },
+    "other_genes[6].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[7].gene": {
+      "value": "POLE",
+      "category": "genetic_testing"
+    },
+    "other_genes[7].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[8].gene": {
+      "value": "PTEN",
+      "category": "genetic_testing"
+    },
+    "other_genes[8].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[9].gene": {
+      "value": "STK11",
+      "category": "genetic_testing"
+    },
+    "other_genes[9].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "panel_name": {
+      "value": "57 gene panel",
+      "category": "genetic_testing"
+    },
+    "germline_testing_note": {
+      "value": "no potential therapeutic benefit for ATM and APC mutations in breast cancer",
+      "category": "genetic_testing"
+    },
+    "menopausal_status": {
+      "value": "premenopausal",
+      "category": "reproductive_history"
+    },
+    "[0].type": {
+      "value": "surgery",
+      "category": "treatment_history"
+    },
+    "[0].regimen": {
+      "value": "left breast lumpectomy + left axillary lymph node dissection + right breast tissue excision + bilateral reconstruction",
+      "category": "treatment_history"
+    },
+    "[0].start_date": {
+      "value": "2024-05-08",
+      "category": "treatment_history"
+    },
+    "[0].status": {
+      "value": "completed",
+      "category": "treatment_history"
+    },
+    "[0].intent": {
+      "value": "curative - definitive - upfront",
+      "category": "treatment_history"
+    },
+    "[1].type": {
+      "value": "radiation",
+      "category": "treatment_history"
+    },
+    "[1].status": {
+      "value": "planned",
+      "category": "treatment_history"
+    },
+    "[1].start_date": {
+      "value": "2024-06",
+      "category": "treatment_history"
+    },
+    "[2].type": {
+      "value": "hormone_therapy",
+      "category": "treatment_history"
+    },
+    "[2].drug_names[0]": {
+      "value": "tamoxifen",
+      "category": "treatment_history"
+    },
+    "[2].status": {
+      "value": "planned",
+      "category": "treatment_history"
+    },
+    "[2].duration": {
+      "value": "at least 5 years",
+      "category": "treatment_history"
+    },
+    "past_medical[0]": {
+      "value": "anxiety",
+      "category": "medical_history"
+    },
+    "past_medical[1]": {
+      "value": "left breast fibroadenoma",
+      "category": "medical_history"
+    },
+    "past_medical[2]": {
+      "value": "uterine fibroid",
+      "category": "medical_history"
+    },
+    "past_surgical[0]": {
+      "value": "left breast fibroadenoma excision",
+      "category": "medical_history"
+    },
+    "cancer_history": {
+      "value": true,
+      "category": "family_history"
+    },
+    "details[0].relation": {
+      "value": "paternal grandmother",
+      "category": "family_history"
+    },
+    "details[0].cancer_type": {
+      "value": "breast",
+      "category": "family_history"
+    },
+    "details[1].relation": {
+      "value": "maternal grandfather",
+      "category": "family_history"
+    },
+    "details[1].cancer_type": {
+      "value": "prostate",
+      "category": "family_history"
+    },
+    "details[2].relation": {
+      "value": "maternal grandfather",
+      "category": "family_history"
+    },
+    "details[2].cancer_type": {
+      "value": "non-hodgkin lymphoma",
+      "category": "family_history"
+    },
+    "smoking": {
+      "value": "never",
+      "category": "social_history"
+    },
+    "alcohol": {
+      "value": "current",
+      "category": "social_history"
+    },
+    "alcohol_frequency": {
+      "value": "rare",
+      "category": "social_history"
+    },
+    "drug_use": {
+      "value": "never",
+      "category": "social_history"
+    },
+    "code": {
+      "value": "C50.912",
+      "category": "icd10"
+    },
+    "tcv8_score": {
+      "value": "24.57% (high risk)",
+      "category": "clinical_notes"
+    },
+    "medical_oncology_note": {
+      "value": "discussed role of adjuvant systemic therapy; oncotype is 12 which is considered low risk and so would not recommend AI/OFS or especially chemotherapy; she could consider BSO in the future; recommended to proceed with at least 5 years of tamoxifen; will plan to see her back in about 4 months",
+      "category": "clinical_notes"
+    }
+  },
+  "70723": {
+    "age": {
+      "value": 47,
+      "category": "demographics"
+    },
+    "gender": {
+      "value": "female",
+      "category": "demographics"
+    },
+    "primary_diagnosis": {
+      "value": "Early Breast Cancer",
+      "category": "diagnosis"
+    },
+    "laterality": {
+      "value": "left",
+      "category": "diagnosis"
+    },
+    "histology": {
+      "value": "adenoid_cystic_carcinoma",
+      "category": "diagnosis"
+    },
+    "grade": {
+      "value": "II",
+      "category": "diagnosis"
+    },
+    "stage": {
+      "value": "IIA",
+      "category": "tnm_staging"
+    },
+    "t": {
+      "value": "T2",
+      "category": "tnm_staging"
+    },
+    "n": {
+      "value": "N0",
+      "category": "tnm_staging"
+    },
+    "m": {
+      "value": "Mx",
+      "category": "tnm_staging"
+    },
+    "pathological_tnm": {
+      "value": "T2 N0(sn) Mx",
+      "category": "tnm_staging"
+    },
+    "er.status": {
+      "value": "negative",
+      "category": "biomarkers"
+    },
+    "er.ihc": {
+      "value": "0",
+      "category": "biomarkers"
+    },
+    "er.percentage": {
+      "value": 0,
+      "category": "biomarkers"
+    },
+    "pr.status": {
+      "value": "negative",
+      "category": "biomarkers"
+    },
+    "pr.ihc": {
+      "value": "0",
+      "category": "biomarkers"
+    },
+    "pr.percentage": {
+      "value": 0,
+      "category": "biomarkers"
+    },
+    "her2.status": {
+      "value": "negative",
+      "category": "biomarkers"
+    },
+    "her2.ihc": {
+      "value": "2+",
+      "category": "biomarkers"
+    },
+    "her2.fish": {
+      "value": "negative",
+      "category": "biomarkers"
+    },
+    "ki67_percentage": {
+      "value": 10,
+      "category": "biomarkers"
+    },
+    "primary_site": {
+      "value": "breast",
+      "category": "tumor_characteristics"
+    },
+    "location": {
+      "value": "upper_outer_quadrant",
+      "category": "tumor_characteristics"
+    },
+    "size_cm": {
+      "value": 4.0,
+      "category": "tumor_characteristics"
+    },
+    "dcis_present": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "lcis_present": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "lvi": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "pni": {
+      "value": true,
+      "category": "tumor_characteristics"
+    },
+    "margins": {
+      "value": "clear",
+      "category": "tumor_characteristics"
+    },
+    "nipple_involvement": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "skin_involvement": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "skeletal_muscle_involvement": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "extensive_intraductal_component": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "lymph_nodes_positive": {
+      "value": 0,
+      "category": "tumor_characteristics"
+    },
+    "lymph_nodes_resected": {
+      "value": 2,
+      "category": "tumor_characteristics"
+    },
+    "mrbs_score": {
+      "value": "6-7",
+      "category": "tumor_characteristics"
+    },
+    "ihc_positive_markers[0]": {
+      "value": "CD117",
+      "category": "tumor_characteristics"
+    },
+    "ihc_positive_markers[1]": {
+      "value": "CK5/6",
+      "category": "tumor_characteristics"
+    },
+    "ihc_positive_markers[2]": {
+      "value": "CK7",
+      "category": "tumor_characteristics"
+    },
+    "ihc_positive_markers[3]": {
+      "value": "GATA3",
+      "category": "tumor_characteristics"
+    },
+    "ihc_positive_markers[4]": {
+      "value": "MYB",
+      "category": "tumor_characteristics"
+    },
+    "ihc_positive_markers[5]": {
+      "value": "P63",
+      "category": "tumor_characteristics"
+    },
+    "ihc_positive_markers[6]": {
+      "value": "SMA",
+      "category": "tumor_characteristics"
+    },
+    "ihc_positive_markers[7]": {
+      "value": "SOX10",
+      "category": "tumor_characteristics"
+    },
+    "[0].modality": {
+      "value": "mammogram",
+      "category": "imaging_findings"
+    },
+    "[0].finding_type": {
+      "value": "primary_tumor",
+      "category": "imaging_findings"
+    },
+    "[0].location": {
+      "value": "left upper outer quadrant posterior depth",
+      "category": "imaging_findings"
+    },
+    "[0].size_cm": {
+      "value": 2.0,
+      "category": "imaging_findings"
+    },
+    "[0].birads": {
+      "value": "VI",
+      "category": "imaging_findings"
+    },
+    "[1].modality": {
+      "value": "ultrasound",
+      "category": "imaging_findings"
+    },
+    "[1].finding_type": {
+      "value": "primary_tumor",
+      "category": "imaging_findings"
+    },
+    "[1].location": {
+      "value": "left upper outer quadrant",
+      "category": "imaging_findings"
+    },
+    "[1].dimensions_cm[0]": {
+      "value": 2.2,
+      "category": "imaging_findings"
+    },
+    "[1].dimensions_cm[1]": {
+      "value": 1.6,
+      "category": "imaging_findings"
+    },
+    "[1].dimensions_cm[2]": {
+      "value": 1.1,
+      "category": "imaging_findings"
+    },
+    "[1].description": {
+      "value": "5 cm from nipple",
+      "category": "imaging_findings"
+    },
+    "[2].modality": {
+      "value": "mri",
+      "category": "imaging_findings"
+    },
+    "[2].finding_type": {
+      "value": "primary_tumor",
+      "category": "imaging_findings"
+    },
+    "[2].location": {
+      "value": "left upper outer quadrant",
+      "category": "imaging_findings"
+    },
+    "[2].dimensions_cm[0]": {
+      "value": 1.7,
+      "category": "imaging_findings"
+    },
+    "[2].dimensions_cm[1]": {
+      "value": 1.6,
+      "category": "imaging_findings"
+    },
+    "[2].dimensions_cm[2]": {
+      "value": 1.5,
+      "category": "imaging_findings"
+    },
+    "[2].description": {
+      "value": "5.0 cm from nipple. No e/o malignancy elsewhere.",
+      "category": "imaging_findings"
+    },
+    "complaints[0].symptom": {
+      "value": "breast pain",
+      "category": "clinical_presentation"
+    },
+    "complaints[0].laterality": {
+      "value": "left",
+      "category": "clinical_presentation"
+    },
+    "ecog": {
+      "value": 0,
+      "category": "clinical_presentation"
+    },
+    "cbc": {
+      "value": "not_available",
+      "category": "laboratory"
+    },
+    "lft": {
+      "value": "not_available",
+      "category": "laboratory"
+    },
+    "rft": {
+      "value": "not_available",
+      "category": "laboratory"
+    },
+    "ef_percentage": {
+      "value": "not_available",
+      "category": "laboratory"
+    },
+    "brca1": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "brca2": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "palb2": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "chek2": {
+      "value": "positive",
+      "category": "genetic_testing"
+    },
+    "tp53": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "panel_name": {
+      "value": "70 Gene Panel",
+      "category": "genetic_testing"
+    },
+    "other_genes[0].gene": {
+      "value": "CHEK2",
+      "category": "genetic_testing"
+    },
+    "other_genes[0].result": {
+      "value": "positive",
+      "category": "genetic_testing"
+    },
+    "other_genes[0].variant": {
+      "value": "p.Thr367Metfs*15, Exon 11",
+      "category": "genetic_testing"
+    },
+    "other_genes[1].gene": {
+      "value": "APC",
+      "category": "genetic_testing"
+    },
+    "other_genes[1].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[2].gene": {
+      "value": "ATM",
+      "category": "genetic_testing"
+    },
+    "other_genes[2].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[3].gene": {
+      "value": "EGFR",
+      "category": "genetic_testing"
+    },
+    "other_genes[3].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[4].gene": {
+      "value": "MET",
+      "category": "genetic_testing"
+    },
+    "other_genes[4].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[5].gene": {
+      "value": "MLH1",
+      "category": "genetic_testing"
+    },
+    "other_genes[5].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[6].gene": {
+      "value": "MSH2",
+      "category": "genetic_testing"
+    },
+    "other_genes[6].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[7].gene": {
+      "value": "MSH3",
+      "category": "genetic_testing"
+    },
+    "other_genes[7].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[8].gene": {
+      "value": "MSH6",
+      "category": "genetic_testing"
+    },
+    "other_genes[8].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[9].gene": {
+      "value": "POLE",
+      "category": "genetic_testing"
+    },
+    "other_genes[9].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[10].gene": {
+      "value": "PTEN",
+      "category": "genetic_testing"
+    },
+    "other_genes[10].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[11].gene": {
+      "value": "RET",
+      "category": "genetic_testing"
+    },
+    "other_genes[11].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "germline_testing_note": {
+      "value": "No therapies with potential benefit for above mutations in breast cancer.",
+      "category": "genetic_testing"
+    },
+    "menopausal_status": {
+      "value": "premenopausal",
+      "category": "reproductive_history"
+    },
+    "gravida": {
+      "value": 3,
+      "category": "reproductive_history"
+    },
+    "para": {
+      "value": 2,
+      "category": "reproductive_history"
+    },
+    "oral_contraceptive_use": {
+      "value": true,
+      "category": "reproductive_history"
+    },
+    "hrt_use": {
+      "value": false,
+      "category": "reproductive_history"
+    },
+    "iud_use": {
+      "value": "hormone eluting IUD",
+      "category": "reproductive_history"
+    },
+    "[0].type": {
+      "value": "surgery",
+      "category": "treatment_history"
+    },
+    "[0].regimen": {
+      "value": "Left Partial Mastectomy + Sentinel Lymph Node(s) Biopsy + Bilateral Reduction Mammoplasty",
+      "category": "treatment_history"
+    },
+    "[0].start_date": {
+      "value": "2024-10-01",
+      "category": "treatment_history"
+    },
+    "[0].status": {
+      "value": "completed",
+      "category": "treatment_history"
+    },
+    "[0].intent": {
+      "value": "curative",
+      "category": "treatment_history"
+    },
+    "[0].timing": {
+      "value": "definitive upfront",
+      "category": "treatment_history"
+    },
+    "[1].type": {
+      "value": "chemotherapy",
+      "category": "treatment_history"
+    },
+    "[1].regimen": {
+      "value": "docetaxel/carboplatin",
+      "category": "treatment_history"
+    },
+    "[1].drug_names[0]": {
+      "value": "docetaxel",
+      "category": "treatment_history"
+    },
+    "[1].drug_names[1]": {
+      "value": "carboplatin",
+      "category": "treatment_history"
+    },
+    "[1].status": {
+      "value": "planned",
+      "category": "treatment_history"
+    },
+    "[1].cycles_planned": {
+      "value": 4,
+      "category": "treatment_history"
+    },
+    "[1].start_date": {
+      "value": "2024-11-13",
+      "category": "treatment_history"
+    },
+    "[2].type": {
+      "value": "radiation",
+      "category": "treatment_history"
+    },
+    "[2].regimen": {
+      "value": "whole left breast 40Gy/15fx with SIB 48Gy/15fx",
+      "category": "treatment_history"
+    },
+    "[2].status": {
+      "value": "planned",
+      "category": "treatment_history"
+    },
+    "[2].dose": {
+      "value": "40Gy/15fx with SIB 48Gy/15fx",
+      "category": "treatment_history"
+    },
+    "[2].technique": {
+      "value": "3D conformal radiotherapy",
+      "category": "treatment_history"
+    },
+    "past_medical[0]": {
+      "value": "colon polyps",
+      "category": "medical_history"
+    },
+    "past_medical[1]": {
+      "value": "menorrhagia",
+      "category": "medical_history"
+    },
+    "past_surgical[0]": {
+      "value": "cesarean section",
+      "category": "medical_history"
+    },
+    "past_surgical[1]": {
+      "value": "left wrist surgery",
+      "category": "medical_history"
+    },
+    "past_surgical[2]": {
+      "value": "wisdom tooth extraction",
+      "category": "medical_history"
+    },
+    "additional_notes": {
+      "value": "Endometrial biopsy done on April 3rd, 2024, showed no e/o malignancy.",
+      "category": "medical_history"
+    },
+    "cancer_history": {
+      "value": true,
+      "category": "family_history"
+    },
+    "details[0].relation": {
+      "value": "paternal grandmother",
+      "category": "family_history"
+    },
+    "details[0].cancer_type": {
+      "value": "colon",
+      "category": "family_history"
+    },
+    "details[1].relation": {
+      "value": "paternal grandfather",
+      "category": "family_history"
+    },
+    "details[1].cancer_type": {
+      "value": "glioblastoma",
+      "category": "family_history"
+    },
+    "details[2].relation": {
+      "value": "paternal grandfather",
+      "category": "family_history"
+    },
+    "details[2].cancer_type": {
+      "value": "breast",
+      "category": "family_history"
+    },
+    "details[3].relation": {
+      "value": "paternal uncle",
+      "category": "family_history"
+    },
+    "details[3].cancer_type": {
+      "value": "prostate",
+      "category": "family_history"
+    },
+    "other_conditions[0].relation": {
+      "value": "brother",
+      "category": "family_history"
+    },
+    "other_conditions[0].condition": {
+      "value": "sarcoidosis",
+      "category": "family_history"
+    },
+    "other_conditions[1].relation": {
+      "value": "maternal aunt",
+      "category": "family_history"
+    },
+    "other_conditions[1].condition": {
+      "value": "lupus",
+      "category": "family_history"
+    },
+    "other_conditions[2].relation": {
+      "value": "maternal uncle",
+      "category": "family_history"
+    },
+    "other_conditions[2].condition": {
+      "value": "multiple sclerosis",
+      "category": "family_history"
+    },
+    "other_conditions[3].relation": {
+      "value": "paternal grandmother",
+      "category": "family_history"
+    },
+    "other_conditions[3].condition": {
+      "value": "alzheimer's disease",
+      "category": "family_history"
+    },
+    "smoking": {
+      "value": "never",
+      "category": "social_history"
+    },
+    "alcohol": {
+      "value": "current",
+      "category": "social_history"
+    },
+    "alcohol_units_per_week": {
+      "value": 1,
+      "category": "social_history"
+    },
+    "drug_use": {
+      "value": "never",
+      "category": "social_history"
+    },
+    "marital_status": {
+      "value": "married",
+      "category": "social_history"
+    },
+    "code": {
+      "value": "C50.412",
+      "category": "icd10"
+    }
+  },
+  "70950": {
+    "age": {
+      "value": 60,
+      "category": "demographics"
+    },
+    "gender": {
+      "value": "female",
+      "category": "demographics"
+    },
+    "primary_diagnosis": {
+      "value": "Early Breast Cancer",
+      "category": "diagnosis"
+    },
+    "laterality": {
+      "value": "right",
+      "category": "diagnosis"
+    },
+    "histology": {
+      "value": "invasive_ductal_carcinoma",
+      "category": "diagnosis"
+    },
+    "grade": {
+      "value": "I",
+      "category": "diagnosis"
+    },
+    "stage": {
+      "value": "IA",
+      "category": "tnm_staging"
+    },
+    "t": {
+      "value": "T1b",
+      "category": "tnm_staging"
+    },
+    "n": {
+      "value": "N0",
+      "category": "tnm_staging"
+    },
+    "m": {
+      "value": "Mx",
+      "category": "tnm_staging"
+    },
+    "pathological_tnm": {
+      "value": "T1b N0(sn) Mx",
+      "category": "tnm_staging"
+    },
+    "er.status": {
+      "value": "positive",
+      "category": "biomarkers"
+    },
+    "er.percentage": {
+      "value": 100,
+      "category": "biomarkers"
+    },
+    "pr.status": {
+      "value": "positive",
+      "category": "biomarkers"
+    },
+    "pr.percentage": {
+      "value": 90,
+      "category": "biomarkers"
+    },
+    "her2.status": {
+      "value": "negative",
+      "category": "biomarkers"
+    },
+    "her2.ihc": {
+      "value": "1+",
+      "category": "biomarkers"
+    },
+    "primary_site": {
+      "value": "breast",
+      "category": "tumor_characteristics"
+    },
+    "location": {
+      "value": "upper_central",
+      "category": "tumor_characteristics"
+    },
+    "size_cm": {
+      "value": 0.9,
+      "category": "tumor_characteristics"
+    },
+    "dcis_present": {
+      "value": true,
+      "category": "tumor_characteristics"
+    },
+    "dcis_grade": {
+      "value": "I",
+      "category": "tumor_characteristics"
+    },
+    "lvi": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "pni": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "margins": {
+      "value": "negative",
+      "category": "tumor_characteristics"
+    },
+    "necrosis_present": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "nipple_distance_cm": {
+      "value": 7,
+      "category": "tumor_characteristics"
+    },
+    "[0].modality": {
+      "value": "mammogram",
+      "category": "imaging_findings"
+    },
+    "[0].finding_type": {
+      "value": "primary_tumor",
+      "category": "imaging_findings"
+    },
+    "[0].location": {
+      "value": "right breast upper central aspect middle posterior depth",
+      "category": "imaging_findings"
+    },
+    "[0].description": {
+      "value": "subtle architectural distortion",
+      "category": "imaging_findings"
+    },
+    "[0].birads": {
+      "value": "IVC",
+      "category": "imaging_findings"
+    },
+    "[1].modality": {
+      "value": "ultrasound",
+      "category": "imaging_findings"
+    },
+    "[1].finding_type": {
+      "value": "primary_tumor",
+      "category": "imaging_findings"
+    },
+    "[1].location": {
+      "value": "posterior right breast upper central aspect",
+      "category": "imaging_findings"
+    },
+    "[1].dimensions_cm[0]": {
+      "value": 0.6,
+      "category": "imaging_findings"
+    },
+    "[1].dimensions_cm[1]": {
+      "value": 0.5,
+      "category": "imaging_findings"
+    },
+    "[1].dimensions_cm[2]": {
+      "value": 0.5,
+      "category": "imaging_findings"
+    },
+    "[1].description": {
+      "value": "post lumpectomy radiation therapy to the right breast using the accelerated Canadian fractionation",
+      "category": "treatment_history"
+    },
+    "complaints[0].symptom": {
+      "value": "screen detected",
+      "category": "clinical_presentation"
+    },
+    "ecog": {
+      "value": 1,
+      "category": "clinical_presentation"
+    },
+    "cbc": {
+      "value": "wnl",
+      "category": "laboratory"
+    },
+    "chem_7": {
+      "value": "wnl",
+      "category": "laboratory"
+    },
+    "lft": {
+      "value": "wnl",
+      "category": "laboratory"
+    },
+    "brca1": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "brca2": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "palb2": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "chek2": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "tp53": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[0].gene": {
+      "value": "ATM",
+      "category": "genetic_testing"
+    },
+    "other_genes[0].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[1].gene": {
+      "value": "CDH1",
+      "category": "genetic_testing"
+    },
+    "other_genes[1].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[2].gene": {
+      "value": "PTEN",
+      "category": "genetic_testing"
+    },
+    "other_genes[2].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "panel_name": {
+      "value": "71 Gene Panel",
+      "category": "genetic_testing"
+    },
+    "msi_status": {
+      "value": "stable",
+      "category": "genetic_testing"
+    },
+    "mammaprint_score": {
+      "value": 0.454,
+      "category": "genetic_testing"
+    },
+    "mammaprint_risk": {
+      "value": "ultra low",
+      "category": "genetic_testing"
+    },
+    "mammaprint_subtype": {
+      "value": "luminal type A",
+      "category": "genetic_testing"
+    },
+    "menopausal_status": {
+      "value": "postmenopausal",
+      "category": "reproductive_history"
+    },
+    "gravida": {
+      "value": 1,
+      "category": "reproductive_history"
+    },
+    "para": {
+      "value": 0,
+      "category": "reproductive_history"
+    },
+    "oral_contraceptive_use": {
+      "value": true,
+      "category": "reproductive_history"
+    },
+    "oral_contraceptive_duration_years": {
+      "value": 30,
+      "category": "reproductive_history"
+    },
+    "hrt_use": {
+      "value": false,
+      "category": "reproductive_history"
+    },
+    "[0].type": {
+      "value": "surgery",
+      "category": "treatment_history"
+    },
+    "[0].regimen": {
+      "value": "SAVI Localized Right Breast Lumpectomy + Sentinel Lymph Node Biopsy",
+      "category": "treatment_history"
+    },
+    "[0].start_date": {
+      "value": "2024-07-09",
+      "category": "treatment_history"
+    },
+    "[0].status": {
+      "value": "completed",
+      "category": "treatment_history"
+    },
+    "[0].intent": {
+      "value": "curative",
+      "category": "treatment_history"
+    },
+    "[0].timing": {
+      "value": "definitive upfront",
+      "category": "treatment_history"
+    },
+    "[0].lymph_nodes_positive": {
+      "value": 0,
+      "category": "treatment_history"
+    },
+    "[0].lymph_nodes_resected": {
+      "value": 2,
+      "category": "treatment_history"
+    },
+    "[1].type": {
+      "value": "radiation",
+      "category": "treatment_history"
+    },
+    "[1].status": {
+      "value": "planned",
+      "category": "treatment_history"
+    },
+    "[1].start_date": {
+      "value": "2024-07",
+      "category": "treatment_history"
+    },
+    "[1].expected_completion": {
+      "value": "end of September 2024",
+      "category": "treatment_history"
+    },
+    "[2].type": {
+      "value": "hormone_therapy",
+      "category": "treatment_history"
+    },
+    "[2].status": {
+      "value": "planned",
+      "category": "treatment_history"
+    },
+    "[2].description": {
+      "value": "adjuvant endocrine treatment with aromatase inhibitors",
+      "category": "treatment_history"
+    },
+    "past_medical[0]": {
+      "value": "hypertension",
+      "category": "medical_history"
+    },
+    "past_medical[1]": {
+      "value": "left shoulder subluxation",
+      "category": "medical_history"
+    },
+    "past_medical[2]": {
+      "value": "left elbow fracture",
+      "category": "medical_history"
+    },
+    "past_medical[3]": {
+      "value": "perioral herpes",
+      "category": "medical_history"
+    },
+    "past_medical[4]": {
+      "value": "right radial head fracture",
+      "category": "medical_history"
+    },
+    "past_surgical[0]": {
+      "value": "left shoulder subluxation/left elbow fracture surgery",
+      "category": "medical_history"
+    },
+    "cancer_history": {
+      "value": true,
+      "category": "family_history"
+    },
+    "details[0].relation": {
+      "value": "mother",
+      "category": "family_history"
+    },
+    "details[0].cancer_type": {
+      "value": "breast",
+      "category": "family_history"
+    },
+    "details[1].relation": {
+      "value": "mother",
+      "category": "family_history"
+    },
+    "details[1].cancer_type": {
+      "value": "oral",
+      "category": "family_history"
+    },
+    "details[2].relation": {
+      "value": "father",
+      "category": "family_history"
+    },
+    "details[2].cancer_type": {
+      "value": "prostate",
+      "category": "family_history"
+    },
+    "details[3].relation": {
+      "value": "paternal uncle",
+      "category": "family_history"
+    },
+    "details[3].cancer_type": {
+      "value": "prostate",
+      "category": "family_history"
+    },
+    "details[4].relation": {
+      "value": "maternal aunt",
+      "category": "family_history"
+    },
+    "details[4].cancer_type": {
+      "value": "breast",
+      "category": "family_history"
+    },
+    "details[5].relation": {
+      "value": "maternal great aunt",
+      "category": "family_history"
+    },
+    "details[5].cancer_type": {
+      "value": "breast",
+      "category": "family_history"
+    },
+    "first_degree_breast_cancer": {
+      "value": true,
+      "category": "family_history"
+    },
+    "other_conditions[0].relation": {
+      "value": "father",
+      "category": "family_history"
+    },
+    "other_conditions[0].condition": {
+      "value": "cerebrovascular accident",
+      "category": "family_history"
+    },
+    "other_conditions[1].relation": {
+      "value": "father",
+      "category": "family_history"
+    },
+    "other_conditions[1].condition": {
+      "value": "hypertension",
+      "category": "family_history"
+    },
+    "other_conditions[2].relation": {
+      "value": "mother",
+      "category": "family_history"
+    },
+    "other_conditions[2].condition": {
+      "value": "hypertension",
+      "category": "family_history"
+    },
+    "smoking": {
+      "value": "former",
+      "category": "social_history"
+    },
+    "smoking_quit_years_ago": {
+      "value": 39,
+      "category": "social_history"
+    },
+    "smoking_packs_per_day": {
+      "value": 0.1,
+      "category": "social_history"
+    },
+    "alcohol": {
+      "value": "current",
+      "category": "social_history"
+    },
+    "alcohol_description": {
+      "value": "Two glasses at dinner",
+      "category": "social_history"
+    },
+    "drug_use": {
+      "value": "never",
+      "category": "social_history"
+    },
+    "code": {
+      "value": "C50.411",
+      "category": "icd10"
+    },
+    "radiation_completion": {
+      "value": "end of September 2024",
+      "category": "current_plan"
+    },
+    "endocrine_therapy": {
+      "value": "aromatase inhibitors",
+      "category": "current_plan"
+    },
+    "dexa_scan": {
+      "value": "planned",
+      "category": "current_plan"
+    },
+    "breast_mri": {
+      "value": "for future surveillance and follow-up",
+      "category": "current_plan"
+    },
+    "follow_up": {
+      "value": "8 weeks or earlier if needed",
+      "category": "current_plan"
+    }
+  },
+  "72668": {
+    "age": {
+      "value": 61,
+      "category": "demographics"
+    },
+    "gender": {
+      "value": "female",
+      "category": "demographics"
+    },
+    "primary_diagnosis": {
+      "value": "early breast cancer",
+      "category": "diagnosis"
+    },
+    "laterality": {
+      "value": "left",
+      "category": "diagnosis"
+    },
+    "histology": {
+      "value": "invasive_ductal_carcinoma",
+      "category": "diagnosis"
+    },
+    "grade": {
+      "value": "II",
+      "category": "diagnosis"
+    },
+    "stage": {
+      "value": "IIB",
+      "category": "tnm_staging"
+    },
+    "t": {
+      "value": "T2",
+      "category": "tnm_staging"
+    },
+    "n": {
+      "value": "N1a",
+      "category": "tnm_staging"
+    },
+    "m": {
+      "value": "M0",
+      "category": "tnm_staging"
+    },
+    "pathological_tnm": {
+      "value": "T2 N1a M0",
+      "category": "tnm_staging"
+    },
+    "pathological_anatomic_stage": {
+      "value": "Stage IIB - T2 N1a(sn) M0",
+      "category": "tnm_staging"
+    },
+    "pathological_prognostic_stage": {
+      "value": "Stage IB - T2 N1a(sn) M0, ER+, PR+, HER2 Neu-, Grade II",
+      "category": "tnm_staging"
+    },
+    "er.status": {
+      "value": "positive",
+      "category": "biomarkers"
+    },
+    "er.percentage": {
+      "value": 92.5,
+      "category": "biomarkers"
+    },
+    "pr.status": {
+      "value": "positive",
+      "category": "biomarkers"
+    },
+    "pr.percentage": {
+      "value": 17.5,
+      "category": "biomarkers"
+    },
+    "her2.status": {
+      "value": "negative",
+      "category": "biomarkers"
+    },
+    "her2.ihc": {
+      "value": "2+",
+      "category": "biomarkers"
+    },
+    "her2.fish": {
+      "value": "not overexpressed",
+      "category": "biomarkers"
+    },
+    "ki67_percentage": {
+      "value": 20,
+      "category": "biomarkers"
+    },
+    "primary_site": {
+      "value": "breast",
+      "category": "tumor_characteristics"
+    },
+    "location": {
+      "value": "lower_inner_quadrant",
+      "category": "tumor_characteristics"
+    },
+    "size_cm": {
+      "value": 2.2,
+      "category": "tumor_characteristics"
+    },
+    "dcis_present": {
+      "value": true,
+      "category": "tumor_characteristics"
+    },
+    "lcis_present": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "lvi": {
+      "value": true,
+      "category": "tumor_characteristics"
+    },
+    "margins": {
+      "value": "negative",
+      "category": "tumor_characteristics"
+    },
+    "margin_note": {
+      "value": "Inferior margin is focally involved by invasive carcinoma and DCIS. New medial inferior and lateral inferior margins are negative. Next closest margin is focally at 2.5 mm away from the superior margin.",
+      "category": "tumor_characteristics"
+    },
+    "margin_distance_mm": {
+      "value": 2.5,
+      "category": "tumor_characteristics"
+    },
+    "extensive_intraductal_component": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "mrbs_score": {
+      "value": 6,
+      "category": "tumor_characteristics"
+    },
+    "[0].modality": {
+      "value": "mammogram",
+      "category": "imaging_findings"
+    },
+    "[0].finding_type": {
+      "value": "primary_tumor",
+      "category": "imaging_findings"
+    },
+    "[0].location": {
+      "value": "left breast lower inner quadrant",
+      "category": "imaging_findings"
+    },
+    "[0].size_cm": {
+      "value": 1.5,
+      "category": "imaging_findings"
+    },
+    "[0].description": {
+      "value": "1-2 cm Lt breast lower inner quadrant lesion; focal skin retraction. No e/o malignancy in Rt breast.",
+      "category": "imaging_findings"
+    },
+    "[0].birads": {
+      "value": "IV",
+      "category": "imaging_findings"
+    },
+    "[1].modality": {
+      "value": "ultrasound",
+      "category": "imaging_findings"
+    },
+    "[1].finding_type": {
+      "value": "primary_tumor",
+      "category": "imaging_findings"
+    },
+    "[1].location": {
+      "value": "left breast lower inner quadrant",
+      "category": "imaging_findings"
+    },
+    "[1].dimensions_cm[0]": {
+      "value": 1.6,
+      "category": "imaging_findings"
+    },
+    "[1].dimensions_cm[1]": {
+      "value": 1.2,
+      "category": "imaging_findings"
+    },
+    "[1].dimensions_cm[2]": {
+      "value": 0.9,
+      "category": "imaging_findings"
+    },
+    "[1].description": {
+      "value": "1.6*1.2*0.9 cm Lt breast lower inner quadrant lesion, 5 cm from nipple",
+      "category": "imaging_findings"
+    },
+    "[2].modality": {
+      "value": "pet_ct",
+      "category": "imaging_findings"
+    },
+    "[2].finding_type": {
+      "value": "other",
+      "category": "imaging_findings"
+    },
+    "[2].location": {
+      "value": "left breast lower",
+      "category": "imaging_findings"
+    },
+    "[2].description": {
+      "value": "Marked skin thickening with FDG uptake throughout the lower Lt breast with fat stranding and associated mild FDG uptake. This may reflect postsurgical changes, however infectious etiology such as mastitis/cellulitis can't be excluded. Postsurgical scar is seen along the left axilla which also demonstrates increased FDG uptake, likely post surgical changes. Focal FDG uptake in region of vocal cord, which maybe physiologic. No e/o metastatic disease within chest, abdomen or pelvis.",
+      "category": "imaging_findings"
+    },
+    "[3].modality": {
+      "value": "bone_scan",
+      "category": "imaging_findings"
+    },
+    "[3].finding_type": {
+      "value": "other",
+      "category": "imaging_findings"
+    },
+    "[3].description": {
+      "value": "Osteopenia. Significant 5.4% decrease in femoral neck parameter.",
+      "category": "imaging_findings"
+    },
+    "complaints[0].symptom": {
+      "value": "breast lump",
+      "category": "clinical_presentation"
+    },
+    "complaints[0].laterality": {
+      "value": "left",
+      "category": "clinical_presentation"
+    },
+    "complaints[1].symptom": {
+      "value": "pain",
+      "category": "clinical_presentation"
+    },
+    "ecog": {
+      "value": 0,
+      "category": "clinical_presentation"
+    },
+    "cbc": {
+      "value": "wnl",
+      "category": "laboratory"
+    },
+    "lft": {
+      "value": "wnl",
+      "category": "laboratory"
+    },
+    "ef_percentage": {
+      "value": 62.5,
+      "category": "laboratory"
+    },
+    "creatinine": {
+      "value": 1.24,
+      "category": "laboratory"
+    },
+    "brca1": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "brca2": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "palb2": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "chek2": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "tp53": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "panel_name": {
+      "value": "85 Gene Panel",
+      "category": "genetic_testing"
+    },
+    "other_genes[0].gene": {
+      "value": "ATM",
+      "category": "genetic_testing"
+    },
+    "other_genes[0].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[1].gene": {
+      "value": "CDH1",
+      "category": "genetic_testing"
+    },
+    "other_genes[1].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[2].gene": {
+      "value": "MLH1",
+      "category": "genetic_testing"
+    },
+    "other_genes[2].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[3].gene": {
+      "value": "MSH2",
+      "category": "genetic_testing"
+    },
+    "other_genes[3].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[4].gene": {
+      "value": "MSH6",
+      "category": "genetic_testing"
+    },
+    "other_genes[4].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[5].gene": {
+      "value": "PMS2",
+      "category": "genetic_testing"
+    },
+    "other_genes[5].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "other_genes[6].gene": {
+      "value": "PTEN",
+      "category": "genetic_testing"
+    },
+    "other_genes[6].result": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "germline_testing_note": {
+      "value": "No pathogenic mutations, variants of unknown significance, or gross deletions or duplications were detected.",
+      "category": "genetic_testing"
+    },
+    "menopausal_status": {
+      "value": "postmenopausal",
+      "category": "reproductive_history"
+    },
+    "gravida": {
+      "value": 1,
+      "category": "reproductive_history"
+    },
+    "para": {
+      "value": 1,
+      "category": "reproductive_history"
+    },
+    "[0].type": {
+      "value": "surgery",
+      "category": "treatment_history"
+    },
+    "[0].regimen": {
+      "value": "Left Breast Lumpectomy + Left Sentinel Lymph Node(s) Biopsy + Left Axillary Lymph Node(s) Dissection",
+      "category": "treatment_history"
+    },
+    "[0].start_date": {
+      "value": "2024-09-24",
+      "category": "treatment_history"
+    },
+    "[0].status": {
+      "value": "completed",
+      "category": "treatment_history"
+    },
+    "[0].operative_note": {
+      "value": "Palpable left breast mass 2 cm in size with overlying skin dimpling without erythema. The removed sentinel lymph nodes showing atypical cells. Suspected close breast margins in inferior-medial and inferior-lateral directions. Additional breast tissues were removed from the two directions.",
+      "category": "treatment_history"
+    },
+    "[0].pathological_findings.tumor_size_cm": {
+      "value": 2.2,
+      "category": "treatment_history"
+    },
+    "[0].pathological_findings.sentinel_lymph_nodes_positive": {
+      "value": 2,
+      "category": "treatment_history"
+    },
+    "[0].pathological_findings.sentinel_lymph_nodes_resected": {
+      "value": 3,
+      "category": "treatment_history"
+    },
+    "[0].pathological_findings.axillary_lymph_nodes_positive": {
+      "value": 0,
+      "category": "treatment_history"
+    },
+    "[0].pathological_findings.axillary_lymph_nodes_resected": {
+      "value": 10,
+      "category": "treatment_history"
+    },
+    "[1].type": {
+      "value": "chemotherapy",
+      "category": "treatment_history"
+    },
+    "[1].status": {
+      "value": "planned",
+      "category": "treatment_history"
+    },
+    "[1].regimen": {
+      "value": "cyclophosphamide + docetaxel",
+      "category": "treatment_history"
+    },
+    "[1].plan_note": {
+      "value": "Since she has 2 lymph nodes positive, I recommended MammaPrint to see if she has high risk of distant recurrence. If she does qualify then I would recommend adjuvant chemotherapy in the form of cyclophosphamide + docetaxel.",
+      "category": "treatment_history"
+    },
+    "[2].type": {
+      "value": "radiation",
+      "category": "treatment_history"
+    },
+    "[2].status": {
+      "value": "planned",
+      "category": "treatment_history"
+    },
+    "[2].dose": {
+      "value": "50 Gy + 10 Gy boost",
+      "category": "treatment_history"
+    },
+    "[2].frequency": {
+      "value": "30 fractions over 6 weeks",
+      "category": "treatment_history"
+    },
+    "[2].target": {
+      "value": "left breast and regional nodes to lumpectomy cavity",
+      "category": "treatment_history"
+    },
+    "[2].plan_note": {
+      "value": "If chemo is required, it is usually sequenced prior to radiation. She is eligible for antiestrogenic therapy post radiation. She will be scheduled for CT simulation and treatment planning tentatively on 10/22/24 (can be adjusted pending mammaprint results) with treatment intended to start shortly after.",
+      "category": "treatment_history"
+    },
+    "[3].type": {
+      "value": "hormone_therapy",
+      "category": "treatment_history"
+    },
+    "[3].status": {
+      "value": "planned",
+      "category": "treatment_history"
+    },
+    "[3].duration": {
+      "value": "5 to 10 years",
+      "category": "treatment_history"
+    },
+    "[3].plan_note": {
+      "value": "5 to 10 years of antiestrogen therapy can potentially decrease the relative risk of recurrence breast cancer by 30%. We will discuss more at future visit when it's time to start.",
+      "category": "treatment_history"
+    },
+    "past_medical[0]": {
+      "value": "Abnormal Mammogram Of Right Breast - Pathology Note: Right breast stereotactic core biopsy showed numerous microcalcifications associated with benign ducts.",
+      "category": "medical_history"
+    },
+    "past_medical[1]": {
+      "value": "Abnormal Pap Smear - Clinical Note: Benign reactive changes.",
+      "category": "medical_history"
+    },
+    "past_medical[2]": {
+      "value": "Hyperlipidemia",
+      "category": "medical_history"
+    },
+    "past_medical[3]": {
+      "value": "Hypothyroidism",
+      "category": "medical_history"
+    },
+    "past_medical[4]": {
+      "value": "Irritable Bowel Syndrome",
+      "category": "medical_history"
+    },
+    "past_medical[5]": {
+      "value": "Left Ovary Cyst",
+      "category": "medical_history"
+    },
+    "past_medical[6]": {
+      "value": "Renal Cyst",
+      "category": "medical_history"
+    },
+    "past_medical[7]": {
+      "value": "Right Foot Plantar Nerve Lesion",
+      "category": "medical_history"
+    },
+    "past_surgical[0]": {
+      "value": "Appendectomy",
+      "category": "medical_history"
+    },
+    "past_surgical[1]": {
+      "value": "Laparoscopic Abdominal Surgery",
+      "category": "medical_history"
+    },
+    "cancer_history": {
+      "value": true,
+      "category": "family_history"
+    },
+    "details[0].relation": {
+      "value": "mother",
+      "category": "family_history"
+    },
+    "details[0].cancer_type": {
+      "value": "lung",
+      "category": "family_history"
+    },
+    "details[1].relation": {
+      "value": "maternal aunt",
+      "category": "family_history"
+    },
+    "details[1].cancer_type": {
+      "value": "lung",
+      "category": "family_history"
+    },
+    "details[2].relation": {
+      "value": "maternal grandfather",
+      "category": "family_history"
+    },
+    "details[2].cancer_type": {
+      "value": "prostate",
+      "category": "family_history"
+    },
+    "details[3].relation": {
+      "value": "maternal grandfather",
+      "category": "family_history"
+    },
+    "details[3].cancer_type": {
+      "value": "colon",
+      "category": "family_history"
+    },
+    "details[4].relation": {
+      "value": "paternal uncle",
+      "category": "family_history"
+    },
+    "details[4].cancer_type": {
+      "value": "unknown",
+      "category": "family_history"
+    },
+    "other_family_history": {
+      "value": "Mother - Eczema, Glaucoma, Hypertension, Osteogenesis Imperfecta, Urolithiasis; Father - Coronary Artery Disease, Hyperlipidemia; Brother - Hyperlipidemia; Maternal Grandmother - Hypertension, Osteogenesis Imperfecta",
+      "category": "family_history"
+    },
+    "smoking": {
+      "value": "never",
+      "category": "social_history"
+    },
+    "alcohol": {
+      "value": "never",
+      "category": "social_history"
+    },
+    "drug_use": {
+      "value": "never",
+      "category": "social_history"
+    },
+    "code": {
+      "value": "C50.312",
+      "category": "icd10"
+    }
+  },
+  "73150": {
+    "age": {
+      "value": 55,
+      "category": "demographics"
+    },
+    "gender": {
+      "value": "female",
+      "category": "demographics"
+    },
+    "primary_diagnosis": {
+      "value": "Early Breast Cancer",
+      "category": "diagnosis"
+    },
+    "laterality": {
+      "value": "right",
+      "category": "tumor_characteristics"
+    },
+    "histology": {
+      "value": "invasive_ductal_carcinoma",
+      "category": "diagnosis"
+    },
+    "grade": {
+      "value": "III",
+      "category": "diagnosis"
+    },
+    "stage": {
+      "value": "IIA",
+      "category": "diagnosis"
+    },
+    "clinical_anatomic_tnm.stage": {
+      "value": "IIA",
+      "category": "tnm_staging"
+    },
+    "clinical_anatomic_tnm.t": {
+      "value": "T2",
+      "category": "tnm_staging"
+    },
+    "clinical_anatomic_tnm.n": {
+      "value": "N0",
+      "category": "tnm_staging"
+    },
+    "clinical_anatomic_tnm.m": {
+      "value": "Mx",
+      "category": "tnm_staging"
+    },
+    "clinical_prognostic_tnm.stage": {
+      "value": "IIB",
+      "category": "tnm_staging"
+    },
+    "clinical_prognostic_tnm.t": {
+      "value": "T2",
+      "category": "tnm_staging"
+    },
+    "clinical_prognostic_tnm.n": {
+      "value": "N0",
+      "category": "tnm_staging"
+    },
+    "clinical_prognostic_tnm.m": {
+      "value": "Mx",
+      "category": "tnm_staging"
+    },
+    "pathological_anatomic_tnm.stage": {
+      "value": "IIA",
+      "category": "tnm_staging"
+    },
+    "pathological_anatomic_tnm.t": {
+      "value": "ypT2",
+      "category": "tnm_staging"
+    },
+    "pathological_anatomic_tnm.n": {
+      "value": "pN0(sn)",
+      "category": "tnm_staging"
+    },
+    "pathological_anatomic_tnm.m": {
+      "value": "M0",
+      "category": "tnm_staging"
+    },
+    "pathological_prognostic_tnm.stage": {
+      "value": "IIA",
+      "category": "tnm_staging"
+    },
+    "pathological_prognostic_tnm.t": {
+      "value": "ypT2",
+      "category": "tnm_staging"
+    },
+    "pathological_prognostic_tnm.n": {
+      "value": "pN0(sn)",
+      "category": "tnm_staging"
+    },
+    "pathological_prognostic_tnm.m": {
+      "value": "M0",
+      "category": "tnm_staging"
+    },
+    "er.status": {
+      "value": "negative",
+      "category": "biomarkers"
+    },
+    "er.ihc": {
+      "value": "0",
+      "category": "biomarkers"
+    },
+    "er.percentage": {
+      "value": 0,
+      "category": "biomarkers"
+    },
+    "pr.status": {
+      "value": "negative",
+      "category": "biomarkers"
+    },
+    "pr.ihc": {
+      "value": "0",
+      "category": "biomarkers"
+    },
+    "pr.percentage": {
+      "value": 0,
+      "category": "biomarkers"
+    },
+    "her2.status": {
+      "value": "negative",
+      "category": "biomarkers"
+    },
+    "her2.ihc": {
+      "value": "1+",
+      "category": "biomarkers"
+    },
+    "primary_site": {
+      "value": "breast",
+      "category": "tumor_characteristics"
+    },
+    "location": {
+      "value": "upper_outer_quadrant",
+      "category": "tumor_characteristics"
+    },
+    "pathological_tumor_size_1_cm": {
+      "value": 0.4,
+      "category": "tumor_characteristics"
+    },
+    "pathological_tumor_size_2_cm": {
+      "value": 0.3,
+      "category": "tumor_characteristics"
+    },
+    "focality": {
+      "value": "multifocal",
+      "category": "tumor_characteristics"
+    },
+    "tumor_count": {
+      "value": 4,
+      "category": "tumor_characteristics"
+    },
+    "margins": {
+      "value": "negative",
+      "category": "tumor_characteristics"
+    },
+    "margin_distance_range_mm": {
+      "value": "1-10",
+      "category": "tumor_characteristics"
+    },
+    "lvi": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "dcis_present": {
+      "value": false,
+      "category": "tumor_characteristics"
+    },
+    "calcification": {
+      "value": true,
+      "category": "tumor_characteristics"
+    },
+    "mrbs_score": {
+      "value": "8-9",
+      "category": "tumor_characteristics"
+    },
+    "ihc_positive_markers[0]": {
+      "value": "ADH-5",
+      "category": "tumor_characteristics"
+    },
+    "ihc_positive_markers[1]": {
+      "value": "Collagen IV",
+      "category": "tumor_characteristics"
+    },
+    "ihc_positive_markers[2]": {
+      "value": "Laminin",
+      "category": "tumor_characteristics"
+    },
+    "ihc_positive_markers[3]": {
+      "value": "S-100",
+      "category": "tumor_characteristics"
+    },
+    "[0].modality": {
+      "value": "mammogram",
+      "category": "imaging_findings"
+    },
+    "[0].finding_type": {
+      "value": "primary_tumor",
+      "category": "imaging_findings"
+    },
+    "[0].location": {
+      "value": "right breast posterior upper outer quadrant",
+      "category": "imaging_findings"
+    },
+    "[0].size_cm": {
+      "value": 2.6,
+      "category": "imaging_findings"
+    },
+    "[1].modality": {
+      "value": "mammogram",
+      "category": "imaging_findings"
+    },
+    "[1].finding_type": {
+      "value": "other",
+      "category": "imaging_findings"
+    },
+    "[1].location": {
+      "value": "right breast upper outer quadrant",
+      "category": "imaging_findings"
+    },
+    "[1].size_cm": {
+      "value": 6.2,
+      "category": "imaging_findings"
+    },
+    "[1].description": {
+      "value": "asymmetry-distortion, anterior",
+      "category": "imaging_findings"
+    },
+    "[2].modality": {
+      "value": "mammogram",
+      "category": "imaging_findings"
+    },
+    "[2].finding_type": {
+      "value": "other",
+      "category": "imaging_findings"
+    },
+    "[2].location": {
+      "value": "left breast",
+      "category": "imaging_findings"
+    },
+    "[2].description": {
+      "value": "No evidence of malignancy",
+      "category": "imaging_findings"
+    },
+    "[3].modality": {
+      "value": "mammogram",
+      "category": "imaging_findings"
+    },
+    "[3].finding_type": {
+      "value": "other",
+      "category": "imaging_findings"
+    },
+    "[3].location": {
+      "value": "right breast subareolar",
+      "category": "imaging_findings"
+    },
+    "[3].description": {
+      "value": "Interval decrease in size of oval circumscribed mass, consistent with benign lesion",
+      "category": "imaging_findings"
+    },
+    "[4].modality": {
+      "value": "ultrasound",
+      "category": "imaging_findings"
+    },
+    "[4].finding_type": {
+      "value": "primary_tumor",
+      "category": "imaging_findings"
+    },
+    "[4].location": {
+      "value": "right breast upper outer quadrant",
+      "category": "imaging_findings"
+    },
+    "[4].size_cm": {
+      "value": 2.4,
+      "category": "imaging_findings"
+    },
+    "[4].distance_from_nipple_cm": {
+      "value": 9,
+      "category": "imaging_findings"
+    },
+    "[5].modality": {
+      "value": "ultrasound",
+      "category": "imaging_findings"
+    },
+    "[5].finding_type": {
+      "value": "other",
+      "category": "imaging_findings"
+    },
+    "[5].location": {
+      "value": "right breast upper outer quadrant",
+      "category": "imaging_findings"
+    },
+    "[5].description": {
+      "value": "Anterior asymmetry-architectural distortion",
+      "category": "imaging_findings"
+    },
+    "[6].modality": {
+      "value": "ultrasound",
+      "category": "imaging_findings"
+    },
+    "[6].finding_type": {
+      "value": "lymph_node",
+      "category": "imaging_findings"
+    },
+    "[6].location": {
+      "value": "axillary",
+      "category": "imaging_findings"
+    },
+    "[6].description": {
+      "value": "No evidence of malignancy",
+      "category": "imaging_findings"
+    },
+    "[7].modality": {
+      "value": "mri",
+      "category": "imaging_findings"
+    },
+    "[7].finding_type": {
+      "value": "primary_tumor",
+      "category": "imaging_findings"
+    },
+    "[7].location": {
+      "value": "right breast",
+      "category": "imaging_findings"
+    },
+    "[7].dimensions_cm[0]": {
+      "value": 0.6,
+      "category": "imaging_findings"
+    },
+    "[7].dimensions_cm[1]": {
+      "value": 0.5,
+      "category": "imaging_findings"
+    },
+    "[8].modality": {
+      "value": "mri",
+      "category": "imaging_findings"
+    },
+    "[8].finding_type": {
+      "value": "primary_tumor",
+      "category": "imaging_findings"
+    },
+    "[8].location": {
+      "value": "right breast",
+      "category": "imaging_findings"
+    },
+    "[8].dimensions_cm[0]": {
+      "value": 5.1,
+      "category": "imaging_findings"
+    },
+    "[8].dimensions_cm[1]": {
+      "value": 5.0,
+      "category": "imaging_findings"
+    },
+    "[8].dimensions_cm[2]": {
+      "value": 2.7,
+      "category": "imaging_findings"
+    },
+    "[9].modality": {
+      "value": "mri",
+      "category": "imaging_findings"
+    },
+    "[9].finding_type": {
+      "value": "other",
+      "category": "imaging_findings"
+    },
+    "[9].location": {
+      "value": "left breast",
+      "category": "imaging_findings"
+    },
+    "[9].description": {
+      "value": "No evidence of malignancy",
+      "category": "imaging_findings"
+    },
+    "[10].modality": {
+      "value": "mri",
+      "category": "imaging_findings"
+    },
+    "[10].finding_type": {
+      "value": "other",
+      "category": "imaging_findings"
+    },
+    "[10].location": {
+      "value": "right breast",
+      "category": "imaging_findings"
+    },
+    "[10].description": {
+      "value": "Significant treatment response. Prior masses no longer well delineated, with known mass enhancement seen in region of disease",
+      "category": "imaging_findings"
+    },
+    "complaints[0].symptom": {
+      "value": "breast lump",
+      "category": "clinical_presentation"
+    },
+    "complaints[0].laterality": {
+      "value": "right",
+      "category": "clinical_presentation"
+    },
+    "ecog": {
+      "value": 1,
+      "category": "clinical_presentation"
+    },
+    "hemoglobin": {
+      "value": 9.0,
+      "category": "laboratory"
+    },
+    "hemoglobin_status": {
+      "value": "low",
+      "category": "laboratory"
+    },
+    "cbc": {
+      "value": "abnormal",
+      "category": "laboratory"
+    },
+    "chem_7": {
+      "value": "not_available",
+      "category": "laboratory"
+    },
+    "lft": {
+      "value": "not_available",
+      "category": "laboratory"
+    },
+    "ef_percentage": {
+      "value": "not_available",
+      "category": "laboratory"
+    },
+    "brca1": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "brca2": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "germline_testing": {
+      "value": "negative",
+      "category": "genetic_testing"
+    },
+    "menopausal_status": {
+      "value": "postmenopausal",
+      "category": "reproductive_history"
+    },
+    "[0].type": {
+      "value": "chemotherapy",
+      "category": "treatment_history"
+    },
+    "[0].regimen": {
+      "value": "Pembrolizumab/Carboplatin/Paclitaxel",
+      "category": "treatment_history"
+    },
+    "[0].drug_names[0]": {
+      "value": "Pembrolizumab",
+      "category": "treatment_history"
+    },
+    "[0].drug_names[1]": {
+      "value": "Carboplatin",
+      "category": "treatment_history"
+    },
+    "[0].drug_names[2]": {
+      "value": "Paclitaxel",
+      "category": "treatment_history"
+    },
+    "[0].doses.pembrolizumab": {
+      "value": "200",
+      "category": "treatment_history"
+    },
+    "[0].doses.paclitaxel": {
+      "value": "80",
+      "category": "treatment_history"
+    },
+    "[0].frequency": {
+      "value": "q21",
+      "category": "treatment_history"
+    },
+    "[0].cycles_planned": {
+      "value": 4,
+      "category": "treatment_history"
+    },
+    "[0].start_date": {
+      "value": "2024-04-19",
+      "category": "treatment_history"
+    },
+    "[0].end_date": {
+      "value": "2024-07-12",
+      "category": "treatment_history"
+    },
+    "[0].status": {
+      "value": "discontinued",
+      "category": "treatment_history"
+    },
+    "[0].intent": {
+      "value": "curative",
+      "category": "treatment_history"
+    },
+    "[0].timing": {
+      "value": "neoadjuvant",
+      "category": "treatment_history"
+    },
+    "[0].side_effects[0]": {
+      "value": "febrile neutropenia",
+      "category": "treatment_history"
+    },
+    "[0].response": {
+      "value": "good clinical response",
+      "category": "treatment_history"
+    },
+    "[1].type": {
+      "value": "chemotherapy",
+      "category": "treatment_history"
+    },
+    "[1].regimen": {
+      "value": "Pembrolizumab/Doxorubicin/Cyclophosphamide",
+      "category": "treatment_history"
+    },
+    "[1].drug_names[0]": {
+      "value": "Pembrolizumab",
+      "category": "treatment_history"
+    },
+    "[1].drug_names[1]": {
+      "value": "Doxorubicin",
+      "category": "treatment_history"
+    },
+    "[1].drug_names[2]": {
+      "value": "Cyclophosphamide",
+      "category": "treatment_history"
+    },
+    "[1].doses.pembrolizumab": {
+      "value": "200",
+      "category": "treatment_history"
+    },
+    "[1].doses.doxorubicin": {
+      "value": "60",
+      "category": "treatment_history"
+    },
+    "[1].doses.cyclophosphamide": {
+      "value": "600",
+      "category": "treatment_history"
+    },
+    "[1].frequency": {
+      "value": "q21",
+      "category": "treatment_history"
+    },
+    "[1].start_date": {
+      "value": "2024-04-19",
+      "category": "treatment_history"
+    },
+    "[1].end_date": {
+      "value": "2024-07-12",
+      "category": "treatment_history"
+    },
+    "[1].status": {
+      "value": "discontinued",
+      "category": "treatment_history"
+    },
+    "[1].intent": {
+      "value": "curative",
+      "category": "treatment_history"
+    },
+    "[1].timing": {
+      "value": "neoadjuvant",
+      "category": "treatment_history"
+    },
+    "[1].side_effects[0]": {
+      "value": "febrile neutropenia",
+      "category": "treatment_history"
+    },
+    "[2].type": {
+      "value": "surgery",
+      "category": "treatment_history"
+    },
+    "[2].surgery_name": {
+      "value": "Right Breast Bracketed Reflector Directed Lumpectomy + Right Sentinel Lymph Node(s) Biopsy",
+      "category": "treatment_history"
+    },
+    "[2].procedure": {
+      "value": "lumpectomy with sentinel lymph node biopsy",
+      "category": "treatment_history"
+    },
+    "[2].laterality": {
+      "value": "right",
+      "category": "treatment_history"
+    },
+    "[2].surgery_date": {
+      "value": "2024-09-03",
+      "category": "treatment_history"
+    },
+    "[2].intent": {
+      "value": "curative",
+      "category": "treatment_history"
+    },
+    "[2].timing": {
+      "value": "delayed",
+      "category": "treatment_history"
+    },
+    "[2].lymph_nodes_sentinel_right.positive": {
+      "value": 0,
+      "category": "treatment_history"
+    },
+    "[2].lymph_nodes_sentinel_right.resected": {
+      "value": 3,
+      "category": "treatment_history"
+    },
+    "[2].lymph_nodes_mammary_right.positive": {
+      "value": 0,
+      "category": "treatment_history"
+    },
+    "[2].lymph_nodes_mammary_right.resected": {
+      "value": 1,
+      "category": "treatment_history"
+    },
+    "prior_cancer_history.cancer_type": {
+      "value": "Endometrial Cancer",
+      "category": "medical_history"
+    },
+    "prior_cancer_history.diagnosis_date": {
+      "value": "2023-06",
+      "category": "medical_history"
+    },
+    "prior_cancer_history.stage": {
+      "value": "FIGO stage IA",
+      "category": "medical_history"
+    },
+    "prior_cancer_history.histology": {
+      "value": "endometrial cancer",
+      "category": "medical_history"
+    },
+    "prior_cancer_history.msi_status": {
+      "value": "high",
+      "category": "medical_history"
+    },
+    "prior_cancer_history.germline_brca": {
+      "value": "negative",
+      "category": "medical_history"
+    },
+    "prior_cancer_history.treatment": {
+      "value": "total laparoscopic hysterectomy/bilateral salpingo-oophorectomy/sentinel lymph node dissection",
+      "category": "medical_history"
+    },
+    "prior_cancer_history.treatment_date": {
+      "value": "2023-06",
+      "category": "medical_history"
+    },
+    "prior_cancer_history.follow_up_status": {
+      "value": "observation",
+      "category": "medical_history"
+    },
+    "prior_cancer_history.follow_up_start": {
+      "value": "2023-07",
+      "category": "medical_history"
+    },
+    "diagnosis_method": {
+      "value": "MRI Guided - Core Biopsy - Right Breast Anterior Upper Outer Quadrant",
+      "category": "pathology"
+    },
+    "malignant_breast_disease": {
+      "value": "Invasive Ductal Carcinoma",
+      "category": "pathology"
+    },
+    "birads": {
+      "value": "VI",
+      "category": "pathology"
+    },
+    "plan_description": {
+      "value": "We had previously planned to reinitiate adjuvant doxorubicin/cyclophosphamide/pembrolizumab. However, since our last visit she was hospitalized for an adrenal crisis. She also had pancreatitis noted on that hospitalization and possible cardiac dysfunction. She is scheduled to see cardiology as an outpatient, I am concerned about the multitude of side effects that she has had. Her pembrolizumab likely caused the pancreatitis. Additionally, it is unclear if she has cardiac dysfunction due to therapy. I am worried about the potential for rehospitalization and/or worsening of her functional status if we were to give the currently planned therapy. She additionally has significant concerns about additional cardiotoxic medication and/or pembrolizumab. We have jointly agreed not to proceed on with the current therapy. She was referred urgently for adjuvant radiation. She is agreeable to consideration of adjuvant capecitabine after completion of radiation. This will be planned for 6 months as per CREATE X trial. Will see her back in 1 month",
+      "category": "current_plan"
+    },
+    "planned_radiation": {
+      "value": true,
+      "category": "current_plan"
+    },
+    "planned_capecitabine": {
+      "value": true,
+      "category": "current_plan"
+    },
+    "capecitabine_duration_months": {
+      "value": 6,
+      "category": "current_plan"
+    },
+    "follow_up_interval": {
+      "value": "1 month",
+      "category": "current_plan"
+    },
+    "medical_oncology": {
+      "value": "I am planning to present her case at multidisciplinary tumor board on Friday. I am concerned about her risk. Interestingly, her pathology report does note the acinic cell carcinoma generally noted to be a more favorable histology then the classic invasive ductal carcinoma with TNBC. Due to the lack of prospective data though, I do not think that we can utilize this information to de-escalate or omit therapy. My general recommendation would be to complete the last 3 cycles of doxorubicin/cyclophosphamide at dose reduction with concurrent pembrolizumab followed by capecitabine for 6 months after completion of radiation. I will call her after tumor board with a formal plan",
+      "category": "clinical_notes"
+    },
+    "surgical_oncology": {
+      "value": "Genetic testing, negative. I will arrange any necessary referrals for consideration of adjuvant therapy. Follow-up in 2-3 weeks to assess final healing. Ultimately, she will follow up with me in February 2025 or 6 months after completion of her adjuvant radiation treatment with bilateral screening mammogram. This will be followed by her annual clinical visit and physical exam",
+      "category": "clinical_notes"
+    },
+    "chemotherapy_clinical_note": {
+      "value": "She underwent neoadjuvant treatment with a good clinical response. Her neoadjuvant treatment was stopped prematurely secondary to significant complications and side effects",
+      "category": "clinical_notes"
+    },
+    "code": {
+      "value": "C50.411",
+      "category": "icd10"
+    }
+  }
+}

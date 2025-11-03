@@ -1,0 +1,1748 @@
+================================================================================
+NAV_3 BRANCHING TREE COVERAGE REPORT
+================================================================================
+
+Total patients: 5
+Total facts: 916
+Total unique fields: 346
+Covered fields: 346
+Missing fields: 0
+Coverage: 100.0%
+
+🎉 100% COVERAGE ACHIEVED!
+
+
+================================================================================
+COVERED FIELDS DETAILS
+================================================================================
+
+[0].birads
+  Category: imaging_findings
+  Count: 3
+  Patients: 3
+
+[0].cycles_planned
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[0].description
+  Category: imaging_findings
+  Count: 4
+  Patients: 3
+
+[0].dimensions_cm[0]
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[0].dimensions_cm[1]
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[0].dimensions_cm[2]
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[0].distance_from_nipple_cm
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[0].doses.paclitaxel
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[0].doses.pembrolizumab
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[0].drug_names[0]
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[0].drug_names[1]
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[0].drug_names[2]
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[0].end_date
+  Category: treatment_history
+  Count: 2
+  Patients: 2
+
+[0].extension[0]
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[0].extension[1]
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[0].extension[2]
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[0].finding_type
+  Category: imaging_findings
+  Count: 7
+  Patients: 5
+
+[0].frequency
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[0].intent
+  Category: treatment_history
+  Count: 2
+  Patients: 2
+
+[0].location
+  Category: imaging_findings
+  Count: 7
+  Patients: 5
+
+[0].modality
+  Category: imaging_findings
+  Count: 7
+  Patients: 5
+
+[0].regimen
+  Category: treatment_history
+  Count: 7
+  Patients: 5
+
+[0].response
+  Category: treatment_history
+  Count: 2
+  Patients: 1
+
+[0].side_effects[0]
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[0].size_cm
+  Category: imaging_findings
+  Count: 5
+  Patients: 3
+
+[0].start_date
+  Category: treatment_history
+  Count: 7
+  Patients: 5
+
+[0].status
+  Category: treatment_history
+  Count: 7
+  Patients: 5
+
+[0].timing
+  Category: treatment_history
+  Count: 2
+  Patients: 2
+
+[0].type
+  Category: treatment_history
+  Count: 7
+  Patients: 5
+
+[10].description
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[10].finding_type
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[10].location
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[10].modality
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[1].cycles_completed
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[1].cycles_planned
+  Category: treatment_history
+  Count: 4
+  Patients: 4
+
+[1].description
+  Category: imaging_findings
+  Count: 4
+  Patients: 3
+
+[1].dimensions_cm[0]
+  Category: imaging_findings
+  Count: 5
+  Patients: 4
+
+[1].dimensions_cm[1]
+  Category: imaging_findings
+  Count: 5
+  Patients: 4
+
+[1].dimensions_cm[2]
+  Category: imaging_findings
+  Count: 5
+  Patients: 4
+
+[1].dose
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[1].doses.cyclophosphamide
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[1].doses.doxorubicin
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[1].doses.pembrolizumab
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[1].drug_names[0]
+  Category: treatment_history
+  Count: 5
+  Patients: 4
+
+[1].drug_names[1]
+  Category: treatment_history
+  Count: 5
+  Patients: 4
+
+[1].drug_names[2]
+  Category: treatment_history
+  Count: 2
+  Patients: 1
+
+[1].end_date
+  Category: treatment_history
+  Count: 3
+  Patients: 2
+
+[1].finding_type
+  Category: imaging_findings
+  Count: 7
+  Patients: 5
+
+[1].frequency
+  Category: treatment_history
+  Count: 4
+  Patients: 3
+
+[1].intent
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[1].location
+  Category: imaging_findings
+  Count: 7
+  Patients: 5
+
+[1].modality
+  Category: imaging_findings
+  Count: 7
+  Patients: 5
+
+[1].modification
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[1].regimen
+  Category: treatment_history
+  Count: 7
+  Patients: 5
+
+[1].side_effects[0]
+  Category: treatment_history
+  Count: 2
+  Patients: 2
+
+[1].side_effects[1]
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[1].side_effects[2]
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[1].side_effects[3]
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[1].size_cm
+  Category: imaging_findings
+  Count: 2
+  Patients: 1
+
+[1].start_date
+  Category: treatment_history
+  Count: 7
+  Patients: 5
+
+[1].status
+  Category: treatment_history
+  Count: 7
+  Patients: 5
+
+[1].timing
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[1].type
+  Category: treatment_history
+  Count: 7
+  Patients: 5
+
+[2].cycles_planned
+  Category: treatment_history
+  Count: 2
+  Patients: 1
+
+[2].description
+  Category: imaging_findings
+  Count: 8
+  Patients: 5
+
+[2].dimensions_cm[0]
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[2].dimensions_cm[1]
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[2].dimensions_cm[2]
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[2].dose
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[2].drug_names[0]
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[2].drug_names[1]
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[2].drug_names[2]
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[2].end_date
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[2].finding_type
+  Category: imaging_findings
+  Count: 7
+  Patients: 5
+
+[2].frequency
+  Category: treatment_history
+  Count: 2
+  Patients: 2
+
+[2].intent
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[2].laterality
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[2].location
+  Category: imaging_findings
+  Count: 7
+  Patients: 5
+
+[2].lymph_nodes_mammary_right.positive
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[2].lymph_nodes_mammary_right.resected
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[2].lymph_nodes_sentinel_right.positive
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[2].lymph_nodes_sentinel_right.resected
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[2].modality
+  Category: imaging_findings
+  Count: 7
+  Patients: 5
+
+[2].procedure
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[2].regimen
+  Category: treatment_history
+  Count: 3
+  Patients: 2
+
+[2].size_cm
+  Category: imaging_findings
+  Count: 5
+  Patients: 4
+
+[2].start_date
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[2].status
+  Category: treatment_history
+  Count: 3
+  Patients: 2
+
+[2].surgery_date
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[2].surgery_name
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[2].suv
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[2].timing
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[2].type
+  Category: treatment_history
+  Count: 4
+  Patients: 2
+
+[3].birads
+  Category: imaging_findings
+  Count: 2
+  Patients: 1
+
+[3].description
+  Category: imaging_findings
+  Count: 5
+  Patients: 4
+
+[3].dimensions_cm[0]
+  Category: imaging_findings
+  Count: 5
+  Patients: 4
+
+[3].dimensions_cm[1]
+  Category: imaging_findings
+  Count: 5
+  Patients: 4
+
+[3].dimensions_cm[2]
+  Category: imaging_findings
+  Count: 3
+  Patients: 2
+
+[3].finding_type
+  Category: imaging_findings
+  Count: 7
+  Patients: 5
+
+[3].location
+  Category: imaging_findings
+  Count: 7
+  Patients: 5
+
+[3].modality
+  Category: imaging_findings
+  Count: 7
+  Patients: 5
+
+[3].regimen
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[3].size_cm
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[3].start_date
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[3].status
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[3].type
+  Category: treatment_history
+  Count: 1
+  Patients: 1
+
+[4].description
+  Category: imaging_findings
+  Count: 4
+  Patients: 4
+
+[4].dimensions_cm[0]
+  Category: imaging_findings
+  Count: 2
+  Patients: 2
+
+[4].dimensions_cm[1]
+  Category: imaging_findings
+  Count: 2
+  Patients: 2
+
+[4].dimensions_cm[2]
+  Category: imaging_findings
+  Count: 2
+  Patients: 2
+
+[4].distance_from_nipple_cm
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[4].finding_type
+  Category: imaging_findings
+  Count: 5
+  Patients: 4
+
+[4].location
+  Category: imaging_findings
+  Count: 5
+  Patients: 4
+
+[4].modality
+  Category: imaging_findings
+  Count: 5
+  Patients: 4
+
+[4].size_cm
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[5].description
+  Category: imaging_findings
+  Count: 3
+  Patients: 3
+
+[5].finding_type
+  Category: imaging_findings
+  Count: 3
+  Patients: 3
+
+[5].location
+  Category: imaging_findings
+  Count: 3
+  Patients: 3
+
+[5].modality
+  Category: imaging_findings
+  Count: 3
+  Patients: 3
+
+[6].description
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[6].finding_type
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[6].location
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[6].modality
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[7].dimensions_cm[0]
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[7].dimensions_cm[1]
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[7].finding_type
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[7].location
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[7].modality
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[8].dimensions_cm[0]
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[8].dimensions_cm[1]
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[8].dimensions_cm[2]
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[8].finding_type
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[8].location
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[8].modality
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[9].description
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[9].finding_type
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[9].location
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+[9].modality
+  Category: imaging_findings
+  Count: 1
+  Patients: 1
+
+additional_tumors[0].dimensions_cm[0]
+  Category: tumor_characteristics
+  Count: 1
+  Patients: 1
+
+additional_tumors[0].dimensions_cm[1]
+  Category: tumor_characteristics
+  Count: 1
+  Patients: 1
+
+additional_tumors[0].dimensions_cm[2]
+  Category: tumor_characteristics
+  Count: 1
+  Patients: 1
+
+additional_tumors[0].location
+  Category: tumor_characteristics
+  Count: 1
+  Patients: 1
+
+additional_tumors[0].site
+  Category: tumor_characteristics
+  Count: 1
+  Patients: 1
+
+additional_tumors[0].size_cm
+  Category: tumor_characteristics
+  Count: 2
+  Patients: 2
+
+additional_tumors[0].tumor_number
+  Category: tumor_characteristics
+  Count: 2
+  Patients: 2
+
+additional_tumors[1].dimensions_cm[0]
+  Category: tumor_characteristics
+  Count: 1
+  Patients: 1
+
+additional_tumors[1].dimensions_cm[1]
+  Category: tumor_characteristics
+  Count: 1
+  Patients: 1
+
+additional_tumors[1].dimensions_cm[2]
+  Category: tumor_characteristics
+  Count: 1
+  Patients: 1
+
+additional_tumors[1].site
+  Category: tumor_characteristics
+  Count: 1
+  Patients: 1
+
+additional_tumors[1].size_cm
+  Category: tumor_characteristics
+  Count: 2
+  Patients: 2
+
+additional_tumors[1].tumor_number
+  Category: tumor_characteristics
+  Count: 2
+  Patients: 2
+
+age
+  Category: demographics
+  Count: 7
+  Patients: 5
+
+age_at_first_pregnancy
+  Category: reproductive_history
+  Count: 2
+  Patients: 1
+
+age_at_menarche
+  Category: reproductive_history
+  Count: 3
+  Patients: 2
+
+alcohol
+  Category: social_history
+  Count: 5
+  Patients: 4
+
+alcohol_units_per_week
+  Category: social_history
+  Count: 1
+  Patients: 1
+
+atr
+  Category: genetic_testing
+  Count: 1
+  Patients: 1
+
+birads
+  Category: pathology
+  Count: 1
+  Patients: 1
+
+brca1
+  Category: genetic_testing
+  Count: 7
+  Patients: 5
+
+brca2
+  Category: genetic_testing
+  Count: 7
+  Patients: 5
+
+breastfeeding_history
+  Category: reproductive_history
+  Count: 2
+  Patients: 1
+
+bun
+  Category: laboratory
+  Count: 1
+  Patients: 1
+
+calcification
+  Category: oncology_history
+  Count: 2
+  Patients: 1
+
+cancer_history
+  Category: family_history
+  Count: 5
+  Patients: 4
+
+capecitabine_duration_months
+  Category: current_plan
+  Count: 1
+  Patients: 1
+
+cbc
+  Category: laboratory
+  Count: 5
+  Patients: 4
+
+chek2
+  Category: genetic_testing
+  Count: 4
+  Patients: 3
+
+chem_7
+  Category: laboratory
+  Count: 1
+  Patients: 1
+
+chemotherapy_clinical_note
+  Category: clinical_notes
+  Count: 1
+  Patients: 1
+
+chemotherapy_side_effects
+  Category: oncology_history
+  Count: 1
+  Patients: 1
+
+ck7.status
+  Category: biomarkers
+  Count: 1
+  Patients: 1
+
+clinical_anatomic_tnm.m
+  Category: tnm_staging
+  Count: 1
+  Patients: 1
+
+clinical_anatomic_tnm.n
+  Category: tnm_staging
+  Count: 1
+  Patients: 1
+
+clinical_anatomic_tnm.stage
+  Category: tnm_staging
+  Count: 1
+  Patients: 1
+
+clinical_anatomic_tnm.t
+  Category: tnm_staging
+  Count: 1
+  Patients: 1
+
+clinical_note_medical_oncology
+  Category: oncology_history
+  Count: 1
+  Patients: 1
+
+clinical_note_surgical_oncology
+  Category: oncology_history
+  Count: 1
+  Patients: 1
+
+clinical_prognostic_tnm.m
+  Category: tnm_staging
+  Count: 1
+  Patients: 1
+
+clinical_prognostic_tnm.n
+  Category: tnm_staging
+  Count: 1
+  Patients: 1
+
+clinical_prognostic_tnm.stage
+  Category: tnm_staging
+  Count: 1
+  Patients: 1
+
+clinical_prognostic_tnm.t
+  Category: tnm_staging
+  Count: 1
+  Patients: 1
+
+clinical_tnm
+  Category: tnm_staging
+  Count: 2
+  Patients: 2
+
+code
+  Category: icd10
+  Count: 7
+  Patients: 5
+
+complaints[0].laterality
+  Category: clinical_presentation
+  Count: 6
+  Patients: 4
+
+complaints[0].symptom
+  Category: clinical_presentation
+  Count: 7
+  Patients: 5
+
+creatinine
+  Category: laboratory
+  Count: 2
+  Patients: 2
+
+current_diagnosis
+  Category: oncology_history
+  Count: 1
+  Patients: 1
+
+dcis_present
+  Category: tumor_characteristics
+  Count: 7
+  Patients: 5
+
+details[0].cancer_type
+  Category: family_history
+  Count: 5
+  Patients: 4
+
+details[0].relation
+  Category: family_history
+  Count: 5
+  Patients: 4
+
+details[1].cancer_type
+  Category: family_history
+  Count: 4
+  Patients: 3
+
+details[1].relation
+  Category: family_history
+  Count: 4
+  Patients: 3
+
+details[2].cancer_type
+  Category: family_history
+  Count: 4
+  Patients: 3
+
+details[2].relation
+  Category: family_history
+  Count: 4
+  Patients: 3
+
+details[3].cancer_type
+  Category: family_history
+  Count: 4
+  Patients: 3
+
+details[3].relation
+  Category: family_history
+  Count: 4
+  Patients: 3
+
+details[4].cancer_type
+  Category: family_history
+  Count: 4
+  Patients: 3
+
+details[4].relation
+  Category: family_history
+  Count: 4
+  Patients: 3
+
+details[5].cancer_type
+  Category: family_history
+  Count: 4
+  Patients: 3
+
+details[5].relation
+  Category: family_history
+  Count: 4
+  Patients: 3
+
+details[6].cancer_type
+  Category: family_history
+  Count: 2
+  Patients: 1
+
+details[6].relation
+  Category: family_history
+  Count: 2
+  Patients: 1
+
+details[7].cancer_type
+  Category: family_history
+  Count: 2
+  Patients: 1
+
+details[7].relation
+  Category: family_history
+  Count: 2
+  Patients: 1
+
+details[8].cancer_type
+  Category: family_history
+  Count: 2
+  Patients: 1
+
+details[8].relation
+  Category: family_history
+  Count: 2
+  Patients: 1
+
+diagnosis_made_by
+  Category: oncology_history
+  Count: 2
+  Patients: 2
+
+diagnosis_method
+  Category: pathology
+  Count: 1
+  Patients: 1
+
+dimensions_cm[0]
+  Category: tumor_characteristics
+  Count: 2
+  Patients: 2
+
+dimensions_cm[1]
+  Category: tumor_characteristics
+  Count: 2
+  Patients: 2
+
+dimensions_cm[2]
+  Category: tumor_characteristics
+  Count: 2
+  Patients: 2
+
+distance_from_nipple_cm
+  Category: tumor_characteristics
+  Count: 1
+  Patients: 1
+
+drug_use
+  Category: social_history
+  Count: 4
+  Patients: 3
+
+ecog
+  Category: clinical_presentation
+  Count: 4
+  Patients: 2
+
+ef_percentage
+  Category: laboratory
+  Count: 1
+  Patients: 1
+
+er.ihc
+  Category: biomarkers
+  Count: 5
+  Patients: 3
+
+er.percentage
+  Category: biomarkers
+  Count: 5
+  Patients: 3
+
+er.status
+  Category: biomarkers
+  Count: 7
+  Patients: 5
+
+final_margins_surgery
+  Category: oncology_history
+  Count: 1
+  Patients: 1
+
+first_degree_breast_cancer
+  Category: family_history
+  Count: 3
+  Patients: 2
+
+focality
+  Category: tumor_characteristics
+  Count: 5
+  Patients: 4
+
+follow_up_interval
+  Category: current_plan
+  Count: 1
+  Patients: 1
+
+gender
+  Category: demographics
+  Count: 7
+  Patients: 5
+
+germline_testing
+  Category: genetic_testing
+  Count: 1
+  Patients: 1
+
+glucose
+  Category: laboratory
+  Count: 1
+  Patients: 1
+
+grade
+  Category: diagnosis
+  Count: 7
+  Patients: 5
+
+gravida
+  Category: reproductive_history
+  Count: 3
+  Patients: 2
+
+hemoglobin
+  Category: laboratory
+  Count: 5
+  Patients: 3
+
+hemoglobin_status
+  Category: laboratory
+  Count: 1
+  Patients: 1
+
+her2.fish
+  Category: biomarkers
+  Count: 4
+  Patients: 3
+
+her2.ihc
+  Category: biomarkers
+  Count: 6
+  Patients: 4
+
+her2.status
+  Category: biomarkers
+  Count: 7
+  Patients: 5
+
+histology
+  Category: diagnosis
+  Count: 7
+  Patients: 5
+
+hrt_use
+  Category: reproductive_history
+  Count: 3
+  Patients: 2
+
+ihc_positive
+  Category: oncology_history
+  Count: 1
+  Patients: 1
+
+ihc_positive_markers[0]
+  Category: tumor_characteristics
+  Count: 1
+  Patients: 1
+
+ihc_positive_markers[1]
+  Category: tumor_characteristics
+  Count: 1
+  Patients: 1
+
+ihc_positive_markers[2]
+  Category: tumor_characteristics
+  Count: 1
+  Patients: 1
+
+ihc_positive_markers[3]
+  Category: tumor_characteristics
+  Count: 1
+  Patients: 1
+
+intent_timing
+  Category: oncology_history
+  Count: 1
+  Patients: 1
+
+ki67_percentage
+  Category: biomarkers
+  Count: 3
+  Patients: 2
+
+laterality
+  Category: diagnosis
+  Count: 8
+  Patients: 5
+
+lcis_present
+  Category: tumor_characteristics
+  Count: 2
+  Patients: 2
+
+lft
+  Category: laboratory
+  Count: 5
+  Patients: 4
+
+location
+  Category: tumor_characteristics
+  Count: 7
+  Patients: 5
+
+lvi
+  Category: tumor_characteristics
+  Count: 7
+  Patients: 5
+
+lymph_nodes_positive
+  Category: tumor_characteristics
+  Count: 1
+  Patients: 1
+
+lymph_nodes_resected
+  Category: tumor_characteristics
+  Count: 1
+  Patients: 1
+
+m
+  Category: tnm_staging
+  Count: 6
+  Patients: 5
+
+malignant_breast_disease
+  Category: oncology_history
+  Count: 2
+  Patients: 1
+
+margin_distance_mm
+  Category: tumor_characteristics
+  Count: 3
+  Patients: 3
+
+margin_distance_range_mm
+  Category: tumor_characteristics
+  Count: 1
+  Patients: 1
+
+margins
+  Category: tumor_characteristics
+  Count: 7
+  Patients: 5
+
+medical_oncology
+  Category: clinical_notes
+  Count: 1
+  Patients: 1
+
+menopausal_status
+  Category: reproductive_history
+  Count: 3
+  Patients: 2
+
+microcalcifications
+  Category: oncology_history
+  Count: 1
+  Patients: 1
+
+mrbs
+  Category: oncology_history
+  Count: 2
+  Patients: 2
+
+mrbs_score
+  Category: tumor_characteristics
+  Count: 2
+  Patients: 2
+
+n
+  Category: tnm_staging
+  Count: 6
+  Patients: 5
+
+necrosis_present
+  Category: tumor_characteristics
+  Count: 1
+  Patients: 1
+
+nipple_involvement
+  Category: tumor_characteristics
+  Count: 4
+  Patients: 3
+
+number_of_pathological_sentinel_lymph_nodes_positive
+  Category: oncology_history
+  Count: 1
+  Patients: 1
+
+number_of_pathological_sentinel_lymph_nodes_resected
+  Category: oncology_history
+  Count: 1
+  Patients: 1
+
+number_of_right_mammary_pathological_lymph_nodes_positive_resected
+  Category: oncology_history
+  Count: 1
+  Patients: 1
+
+number_of_right_sentinel_pathological_lymph_nodes_positive_resected
+  Category: oncology_history
+  Count: 1
+  Patients: 1
+
+oral_contraceptive_use
+  Category: reproductive_history
+  Count: 2
+  Patients: 1
+
+other_genes[0].gene
+  Category: genetic_testing
+  Count: 4
+  Patients: 3
+
+other_genes[0].result
+  Category: genetic_testing
+  Count: 4
+  Patients: 3
+
+other_genes[0].variant
+  Category: genetic_testing
+  Count: 2
+  Patients: 1
+
+other_genes[1].gene
+  Category: genetic_testing
+  Count: 3
+  Patients: 2
+
+other_genes[1].result
+  Category: genetic_testing
+  Count: 3
+  Patients: 2
+
+other_genes[2].gene
+  Category: genetic_testing
+  Count: 3
+  Patients: 2
+
+other_genes[2].result
+  Category: genetic_testing
+  Count: 3
+  Patients: 2
+
+other_genes[3].gene
+  Category: genetic_testing
+  Count: 3
+  Patients: 2
+
+other_genes[3].result
+  Category: genetic_testing
+  Count: 3
+  Patients: 2
+
+palb2
+  Category: genetic_testing
+  Count: 4
+  Patients: 3
+
+panel_name
+  Category: genetic_testing
+  Count: 4
+  Patients: 3
+
+para
+  Category: reproductive_history
+  Count: 3
+  Patients: 2
+
+past_medical[0]
+  Category: medical_history
+  Count: 3
+  Patients: 2
+
+past_medical[1]
+  Category: medical_history
+  Count: 2
+  Patients: 1
+
+past_medical[2]
+  Category: medical_history
+  Count: 2
+  Patients: 1
+
+past_medical[3]
+  Category: medical_history
+  Count: 2
+  Patients: 1
+
+past_medical[4]
+  Category: medical_history
+  Count: 2
+  Patients: 1
+
+past_medical[5]
+  Category: medical_history
+  Count: 2
+  Patients: 1
+
+past_medical[6]
+  Category: medical_history
+  Count: 2
+  Patients: 1
+
+past_medical[7]
+  Category: medical_history
+  Count: 2
+  Patients: 1
+
+past_medical[8]
+  Category: medical_history
+  Count: 2
+  Patients: 1
+
+past_surgical[0]
+  Category: medical_history
+  Count: 2
+  Patients: 1
+
+past_surgical[1]
+  Category: medical_history
+  Count: 2
+  Patients: 1
+
+past_surgical[2]
+  Category: medical_history
+  Count: 2
+  Patients: 1
+
+past_surgical[3]
+  Category: medical_history
+  Count: 2
+  Patients: 1
+
+past_surgical[4]
+  Category: medical_history
+  Count: 2
+  Patients: 1
+
+past_surgical[5]
+  Category: medical_history
+  Count: 2
+  Patients: 1
+
+pathological_anatomic_tnm.m
+  Category: tnm_staging
+  Count: 1
+  Patients: 1
+
+pathological_anatomic_tnm.n
+  Category: tnm_staging
+  Count: 1
+  Patients: 1
+
+pathological_anatomic_tnm.stage
+  Category: tnm_staging
+  Count: 1
+  Patients: 1
+
+pathological_anatomic_tnm.t
+  Category: tnm_staging
+  Count: 1
+  Patients: 1
+
+pathological_prognostic_tnm.m
+  Category: tnm_staging
+  Count: 1
+  Patients: 1
+
+pathological_prognostic_tnm.n
+  Category: tnm_staging
+  Count: 1
+  Patients: 1
+
+pathological_prognostic_tnm.stage
+  Category: tnm_staging
+  Count: 1
+  Patients: 1
+
+pathological_prognostic_tnm.t
+  Category: tnm_staging
+  Count: 1
+  Patients: 1
+
+pathological_tnm
+  Category: tnm_staging
+  Count: 6
+  Patients: 5
+
+pathological_tumor_site
+  Category: oncology_history
+  Count: 1
+  Patients: 1
+
+pathological_tumor_size_1_cm
+  Category: oncology_history
+  Count: 2
+  Patients: 1
+
+pathological_tumor_size_2_cm
+  Category: oncology_history
+  Count: 2
+  Patients: 1
+
+plan_description
+  Category: current_plan
+  Count: 1
+  Patients: 1
+
+planned_capecitabine
+  Category: current_plan
+  Count: 1
+  Patients: 1
+
+planned_radiation
+  Category: current_plan
+  Count: 1
+  Patients: 1
+
+pni
+  Category: tumor_characteristics
+  Count: 1
+  Patients: 1
+
+pr.ihc
+  Category: biomarkers
+  Count: 4
+  Patients: 2
+
+pr.percentage
+  Category: biomarkers
+  Count: 5
+  Patients: 3
+
+pr.status
+  Category: biomarkers
+  Count: 7
+  Patients: 5
+
+primary_diagnosis
+  Category: diagnosis
+  Count: 7
+  Patients: 5
+
+primary_site
+  Category: tumor_characteristics
+  Count: 7
+  Patients: 5
+
+prior_cancer
+  Category: medical_history
+  Count: 1
+  Patients: 1
+
+prior_cancer_history.cancer_type
+  Category: medical_history
+  Count: 1
+  Patients: 1
+
+prior_cancer_history.diagnosis_date
+  Category: medical_history
+  Count: 1
+  Patients: 1
+
+prior_cancer_history.follow_up_start
+  Category: medical_history
+  Count: 1
+  Patients: 1
+
+prior_cancer_history.follow_up_status
+  Category: medical_history
+  Count: 1
+  Patients: 1
+
+prior_cancer_history.germline_brca
+  Category: medical_history
+  Count: 1
+  Patients: 1
+
+prior_cancer_history.histology
+  Category: medical_history
+  Count: 1
+  Patients: 1
+
+prior_cancer_history.msi_status
+  Category: medical_history
+  Count: 1
+  Patients: 1
+
+prior_cancer_history.stage
+  Category: medical_history
+  Count: 1
+  Patients: 1
+
+prior_cancer_history.treatment
+  Category: medical_history
+  Count: 1
+  Patients: 1
+
+prior_cancer_history.treatment_date
+  Category: medical_history
+  Count: 1
+  Patients: 1
+
+prior_history_of_cancer
+  Category: oncology_history
+  Count: 1
+  Patients: 1
+
+radiology_note_mammogram
+  Category: oncology_history
+  Count: 1
+  Patients: 1
+
+radiology_note_mri
+  Category: oncology_history
+  Count: 1
+  Patients: 1
+
+rbc
+  Category: laboratory
+  Count: 1
+  Patients: 1
+
+rft
+  Category: laboratory
+  Count: 1
+  Patients: 1
+
+size_cm
+  Category: tumor_characteristics
+  Count: 6
+  Patients: 5
+
+skeletal_muscle_involvement
+  Category: tumor_characteristics
+  Count: 1
+  Patients: 1
+
+skin_involvement
+  Category: tumor_characteristics
+  Count: 2
+  Patients: 2
+
+smoking
+  Category: social_history
+  Count: 5
+  Patients: 4
+
+smoking_pack_years
+  Category: social_history
+  Count: 2
+  Patients: 1
+
+stage
+  Category: tnm_staging
+  Count: 13
+  Patients: 5
+
+substage
+  Category: diagnosis
+  Count: 1
+  Patients: 1
+
+surgery_date
+  Category: oncology_history
+  Count: 1
+  Patients: 1
+
+surgical_oncology
+  Category: clinical_notes
+  Count: 1
+  Patients: 1
+
+t
+  Category: tnm_staging
+  Count: 6
+  Patients: 5
+
+til_percentage
+  Category: tumor_characteristics
+  Count: 1
+  Patients: 1
+
+tp53
+  Category: genetic_testing
+  Count: 4
+  Patients: 3
+
+tumor_count
+  Category: tumor_characteristics
+  Count: 1
+  Patients: 1
+
+tumor_focality
+  Category: oncology_history
+  Count: 1
+  Patients: 1
+
+tumor_infiltrating_lymphocytes
+  Category: tumor_characteristics
+  Count: 1
+  Patients: 1
+
+wbc
+  Category: laboratory
+  Count: 3
+  Patients: 2
+

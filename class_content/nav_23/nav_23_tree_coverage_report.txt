@@ -1,0 +1,629 @@
+================================================================================
+NAV_23 BRANCHING TREE COVERAGE REPORT
+================================================================================
+
+## SUMMARY
+
+NAV_23 Case IDs: 7
+Case IDs: 57758, 59325, 60972, 61092, 62305, 67171, 73968
+
+Total Facts in MongoDB: 344
+Unique Atomic Fact Fields: 106
+Fields in Branching Tree: 107
+
+✅ Fields Covered: 106
+❌ Fields Missing from Tree: 0
+⚠️  Fields in Tree but not in Data: 1
+
+Coverage: 100.0%
+
+================================================================================
+## ✅ FIELDS COVERED IN TREE
+================================================================================
+
+### BIOMARKERS
+
+  ✅ er
+     Category: biomarkers
+     Count: 7 facts across 7 patients
+     Sample values: {'status': 'positive', 'ihc': '3+', 'percentage': 95}, {'status': 'positive', 'percentage': 40}, {'s...
+
+  ✅ her2
+     Category: biomarkers
+     Count: 7 facts across 7 patients
+     Sample values: {'status': 'negative', 'fish': 'not overexpressed'}, {'status': 'negative', 'ihc': '0'}, {'status': ...
+
+  ✅ ki67_percentage
+     Category: biomarkers
+     Count: 2 facts across 2 patients
+     Sample values: 30, 35
+
+  ✅ pr
+     Category: biomarkers
+     Count: 7 facts across 7 patients
+     Sample values: {'status': 'positive', 'ihc': '3+', 'percentage': 95}, {'status': 'positive', 'percentage': 25.5}, {...
+
+### CLINICAL_PRESENTATION
+
+  ✅ birads
+     Category: clinical_presentation
+     Count: 2 facts across 2 patients
+     Sample values: 5
+
+  ✅ complaints
+     Category: clinical_presentation
+     Count: 7 facts across 7 patients
+     Sample values: [{'symptom': 'nipple discharge', 'laterality': 'bilateral'}], [{'symptom': 'screen detected'}], [{'s...
+
+  ✅ ecog
+     Category: clinical_presentation
+     Count: 4 facts across 4 patients
+     Sample values: 0, 1
+
+### DEMOGRAPHICS
+
+  ✅ age
+     Category: demographics
+     Count: 7 facts across 7 patients
+     Sample values: 59, 64, 67, 69, 73
+
+  ✅ gender
+     Category: demographics
+     Count: 7 facts across 7 patients
+     Sample values: female
+
+### DIAGNOSIS
+
+  ✅ grade
+     Category: diagnosis
+     Count: 7 facts across 7 patients
+     Sample values: II, III
+
+  ✅ histology
+     Category: diagnosis
+     Count: 7 facts across 7 patients
+     Sample values: invasive_ductal_carcinoma
+
+  ✅ laterality
+     Category: diagnosis
+     Count: 7 facts across 7 patients
+     Sample values: bilateral, left, right
+
+  ✅ primary_diagnosis
+     Category: diagnosis
+     Count: 7 facts across 7 patients
+     Sample values: Early Breast Cancer, Locally Advanced Breast Cancer, Synchronous Bilateral Breast Cancer, early brea...
+
+### FAMILY_HISTORY
+
+  ✅ cancer_history
+     Category: family_history
+     Count: 6 facts across 6 patients
+     Sample values: False, True
+
+  ✅ first_degree_breast_cancer
+     Category: family_history
+     Count: 4 facts across 4 patients
+     Sample values: False, True
+
+### GENETIC_TESTING
+
+  ✅ brca1
+     Category: genetic_testing
+     Count: 3 facts across 3 patients
+     Sample values: negative
+
+  ✅ brca2
+     Category: genetic_testing
+     Count: 3 facts across 3 patients
+     Sample values: negative
+
+  ✅ chek2
+     Category: genetic_testing
+     Count: 2 facts across 2 patients
+     Sample values: negative
+
+  ✅ oncotype_dx_risk
+     Category: genetic_testing
+     Count: 3 facts across 3 patients
+     Sample values: high, intermediate
+
+  ✅ oncotype_dx_score
+     Category: genetic_testing
+     Count: 5 facts across 5 patients
+     Sample values: 27, 28, 29, 37, 5
+
+  ✅ other_genes
+     Category: genetic_testing
+     Count: 2 facts across 2 patients
+     Sample values: [{'gene': 'ATM', 'result': 'negative'}, {'gene': 'CDH1', 'result': 'negative'}, {'gene': 'ERBB2', 'r...
+
+  ✅ palb2
+     Category: genetic_testing
+     Count: 2 facts across 2 patients
+     Sample values: negative
+
+  ✅ panel_name
+     Category: genetic_testing
+     Count: 3 facts across 3 patients
+     Sample values: 47 Gene Panel, 56 Gene Panel, 70 Gene Panel
+
+  ✅ tp53
+     Category: genetic_testing
+     Count: 2 facts across 2 patients
+     Sample values: negative
+
+### ICD10
+
+  ✅ code
+     Category: icd10
+     Count: 7 facts across 7 patients
+     Sample values: C50.111, C50.411, C50.811, C50.911, C50.912
+
+### LABORATORY
+
+  ✅ cbc
+     Category: laboratory
+     Count: 5 facts across 5 patients
+     Sample values: abnormal, wnl
+
+  ✅ chem_7
+     Category: laboratory
+     Count: 1 facts across 1 patients
+     Sample values: wnl
+
+  ✅ ef_percentage
+     Category: laboratory
+     Count: 3 facts across 3 patients
+     Sample values: 65, 7, wnl
+
+  ✅ hemoglobin
+     Category: laboratory
+     Count: 1 facts across 1 patients
+     Sample values: 10.6
+
+  ✅ lft
+     Category: laboratory
+     Count: 5 facts across 5 patients
+     Sample values: wnl
+
+  ✅ rft
+     Category: laboratory
+     Count: 2 facts across 2 patients
+     Sample values: wnl
+
+### MEDICAL_HISTORY
+
+  ✅ past_medical
+     Category: medical_history
+     Count: 1 facts across 1 patients
+     Sample values: ['left breast cancer (2010)', 'colitis', 'diverticulitis', 'dyslipidemia', 'gastroesophageal reflux 
+
+  ✅ past_surgical
+     Category: medical_history
+     Count: 1 facts across 1 patients
+     Sample values: ['bilateral reduction mammoplasty', 'colectomy with partial anastomosis']
+
+### ONCOLOGY_HISTORY
+
+  ✅ cancer_grade
+     Category: oncology_history
+     Count: 1 facts across 1 patients
+     Sample values: III
+
+  ✅ diagnosis_made_by
+     Category: oncology_history
+     Count: 3 facts across 3 patients
+     Sample values: Core Biopsy - Lt Breast, US guided core biopsy right axillary lymph node, ultrasound guided biopsy -...
+
+  ✅ extranodal_extension
+     Category: oncology_history
+     Count: 3 facts across 3 patients
+     Sample values: False, True
+
+  ✅ final_margins_surgery
+     Category: oncology_history
+     Count: 1 facts across 1 patients
+     Sample values: negative
+
+  ✅ her2_neu_average_copy_number
+     Category: oncology_history
+     Count: 1 facts across 1 patients
+     Sample values: 1.7
+
+  ✅ ihc_negative
+     Category: oncology_history
+     Count: 1 facts across 1 patients
+     Sample values: ['CK 8/18', 'Pan-CK']
+
+  ✅ lymph_node_location
+     Category: oncology_history
+     Count: 1 facts across 1 patients
+     Sample values: right sentinel and internal mammary
+
+  ✅ malignant_disease
+     Category: oncology_history
+     Count: 1 facts across 1 patients
+     Sample values: carcinoma
+
+  ✅ microcalcification
+     Category: oncology_history
+     Count: 1 facts across 1 patients
+     Sample values: False
+
+  ✅ mrbs
+     Category: oncology_history
+     Count: 3 facts across 3 patients
+     Sample values: 6, 7, 8
+
+  ✅ number_of_pathological_regional_lymph_nodes_positive
+     Category: oncology_history
+     Count: 1 facts across 1 patients
+     Sample values: 2
+
+  ✅ number_of_pathological_regional_lymph_nodes_resected
+     Category: oncology_history
+     Count: 1 facts across 1 patients
+     Sample values: 11
+
+  ✅ oncotype_dx_chemotherapy_benefit_percentage
+     Category: oncology_history
+     Count: 1 facts across 1 patients
+     Sample values: 15
+
+  ✅ oncotype_dx_recurrence_risk_9yr_with_hormone_therapy_alone
+     Category: oncology_history
+     Count: 1 facts across 1 patients
+     Sample values: 29
+
+  ✅ pathological_regional_lymph_nodes_size_cm
+     Category: oncology_history
+     Count: 1 facts across 1 patients
+     Sample values: 0.9
+
+  ✅ pathological_tumor_site
+     Category: oncology_history
+     Count: 1 facts across 1 patients
+     Sample values: right breast
+
+  ✅ pathological_tumor_site_2
+     Category: oncology_history
+     Count: 1 facts across 1 patients
+     Sample values: left breast
+
+  ✅ pathological_tumor_size_cm
+     Category: oncology_history
+     Count: 2 facts across 2 patients
+     Sample values: 1.5, 1.6
+
+  ✅ prior_history_of_cancer
+     Category: oncology_history
+     Count: 1 facts across 1 patients
+     Sample values: left breast cancer (2010)
+
+  ✅ skeletal_muscle_involvement
+     Category: oncology_history
+     Count: 2 facts across 2 patients
+     Sample values: False
+
+  ✅ surgery_date
+     Category: oncology_history
+     Count: 2 facts across 2 patients
+     Sample values: 2023-03-09, 2023-06-19
+
+  ✅ surgery_intent_timing
+     Category: oncology_history
+     Count: 1 facts across 1 patients
+     Sample values: curative - definitive - upfront
+
+  ✅ tumor_site
+     Category: oncology_history
+     Count: 1 facts across 1 patients
+     Sample values: 8 o'clock, middle depth
+
+### ONCOLOGY_HISTORY_ADDITIONAL
+
+  ✅ intent_timing
+     Category: oncology_history_additional
+     Count: 1 facts across 1 patients
+     Sample values: Curative - Definitive - Adjuvant
+
+  ✅ number_of_pathological_left_sentinel_lymph_nodes_positive_resected
+     Category: oncology_history_additional
+     Count: 1 facts across 1 patients
+     Sample values: 2/2
+
+  ✅ pathological_prognostic_tnm_stage
+     Category: oncology_history_additional
+     Count: 1 facts across 1 patients
+     Sample values: Stage IA - T1c N1a Mx, ER+, PR+, HER2 Neu-, Grade 2
+
+  ✅ surgery_name
+     Category: oncology_history_additional
+     Count: 1 facts across 1 patients
+     Sample values: Left Breast Medial And Posterior Margin Re-Excision
+
+  ✅ therapy_regimen
+     Category: oncology_history_additional
+     Count: 1 facts across 1 patients
+     Sample values: Docetaxel/Cyclophosphamide#
+
+  ✅ treatment_end_date
+     Category: oncology_history_additional
+     Count: 1 facts across 1 patients
+     Sample values: Ongoing
+
+  ✅ treatment_start_date
+     Category: oncology_history_additional
+     Count: 1 facts across 1 patients
+     Sample values: 2023-05-11
+
+### PATHOLOGY_DETAILS
+
+  ✅ diagnosis_method
+     Category: pathology_details
+     Count: 1 facts across 1 patients
+     Sample values: US Guided - Core Biopsy - Right Axillary Lymph Node
+
+  ✅ modified_bloom_richardson_score
+     Category: pathology_details
+     Count: 1 facts across 1 patients
+     Sample values: 6
+
+  ✅ pathological_right_axillary_lymph_node_size_cm
+     Category: pathology_details
+     Count: 1 facts across 1 patients
+     Sample values: 0.9
+
+  ✅ pathological_right_axillary_lymph_nodes_positive
+     Category: pathology_details
+     Count: 1 facts across 1 patients
+     Sample values: 16
+
+  ✅ pathological_right_axillary_lymph_nodes_resected
+     Category: pathology_details
+     Count: 1 facts across 1 patients
+     Sample values: 18
+
+  ✅ pathological_right_axillary_sentinel_lymph_nodes_positive
+     Category: pathology_details
+     Count: 1 facts across 1 patients
+     Sample values: 1
+
+  ✅ pathological_right_axillary_sentinel_lymph_nodes_resected
+     Category: pathology_details
+     Count: 1 facts across 1 patients
+     Sample values: 2
+
+### REPRODUCTIVE_HISTORY
+
+  ✅ age_at_first_pregnancy
+     Category: reproductive_history
+     Count: 1 facts across 1 patients
+     Sample values: 32
+
+  ✅ age_at_menarche
+     Category: reproductive_history
+     Count: 1 facts across 1 patients
+     Sample values: 12
+
+  ✅ gravida
+     Category: reproductive_history
+     Count: 4 facts across 4 patients
+     Sample values: 0, 1, 2, 3
+
+  ✅ hrt_use
+     Category: reproductive_history
+     Count: 3 facts across 3 patients
+     Sample values: False, True
+
+  ✅ menopausal_status
+     Category: reproductive_history
+     Count: 5 facts across 5 patients
+     Sample values: postmenopausal
+
+  ✅ oral_contraceptive_use
+     Category: reproductive_history
+     Count: 3 facts across 3 patients
+     Sample values: True
+
+  ✅ para
+     Category: reproductive_history
+     Count: 4 facts across 4 patients
+     Sample values: 0, 1, 2
+
+### SOCIAL_HISTORY
+
+  ✅ alcohol
+     Category: social_history
+     Count: 7 facts across 7 patients
+     Sample values: current
+
+  ✅ alcohol_units_per_week
+     Category: social_history
+     Count: 6 facts across 6 patients
+     Sample values: 0, 14, 2, 4, 6
+
+  ✅ drug_use
+     Category: social_history
+     Count: 4 facts across 4 patients
+     Sample values: never
+
+  ✅ smoking
+     Category: social_history
+     Count: 7 facts across 7 patients
+     Sample values: former, never
+
+### TNM_STAGING
+
+  ✅ clinical_tnm
+     Category: tnm_staging
+     Count: 2 facts across 2 patients
+     Sample values: Stage IIA - T1c N1a Mx, T1c N3 M0
+
+  ✅ m
+     Category: tnm_staging
+     Count: 7 facts across 7 patients
+     Sample values: M0, Mx
+
+  ✅ n
+     Category: tnm_staging
+     Count: 7 facts across 7 patients
+     Sample values: N0, N0(sn), N1a, N3a, pN3a
+
+  ✅ pathological_prognostic_stage
+     Category: tnm_staging
+     Count: 1 facts across 1 patients
+     Sample values: IIIB
+
+  ✅ pathological_tnm
+     Category: tnm_staging
+     Count: 7 facts across 7 patients
+     Sample values: Stage IA - T1c N0(sn) Mx (left), T1b N0(sn) Mx (right), Stage IIA - T1c N1a Mx, T1c N1a Mx, T1c N3a ...
+
+  ✅ stage
+     Category: tnm_staging
+     Count: 13 facts across 7 patients
+     Sample values: IA, IIA, IIIC
+
+  ✅ t
+     Category: tnm_staging
+     Count: 7 facts across 7 patients
+     Sample values: T1c, pT1c
+
+### TUMOR_CHARACTERISTICS
+
+  ✅ additional_tumors
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: [{'tumor_number': 1, 'site': 'left breast', 'location': 'upper_outer_quadrant', 'size_cm': 0.7}, {'t
+
+  ✅ dcis_present
+     Category: tumor_characteristics
+     Count: 7 facts across 7 patients
+     Sample values: False, True
+
+  ✅ dimensions_cm
+     Category: tumor_characteristics
+     Count: 4 facts across 4 patients
+     Sample values: [1.5, 1.2, 1], [1.5, 1.4, 1], [1.6, 1.2, 1.2], [1.8, 0.5, 0.5]
+
+  ✅ focality
+     Category: tumor_characteristics
+     Count: 3 facts across 3 patients
+     Sample values: multifocal
+
+  ✅ lcis_present
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: False
+
+  ✅ location
+     Category: tumor_characteristics
+     Count: 6 facts across 6 patients
+     Sample values: 6_oclock_1cm_from_nipple, right_breast_inner_central, upper_outer_quadrant
+
+  ✅ lvi
+     Category: tumor_characteristics
+     Count: 6 facts across 6 patients
+     Sample values: False
+
+  ✅ lymph_nodes_positive
+     Category: tumor_characteristics
+     Count: 3 facts across 3 patients
+     Sample values: 0, 14
+
+  ✅ lymph_nodes_resected
+     Category: tumor_characteristics
+     Count: 3 facts across 3 patients
+     Sample values: 22, 5
+
+  ✅ margin_distance_mm
+     Category: tumor_characteristics
+     Count: 5 facts across 5 patients
+     Sample values: 1, 10, 5.5
+
+  ✅ margins
+     Category: tumor_characteristics
+     Count: 7 facts across 7 patients
+     Sample values: clear, negative
+
+  ✅ microcalcification_present
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: True
+
+  ✅ muscle_involvement
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: False
+
+  ✅ necrosis_present
+     Category: tumor_characteristics
+     Count: 2 facts across 2 patients
+     Sample values: False, True
+
+  ✅ nipple_involvement
+     Category: tumor_characteristics
+     Count: 3 facts across 3 patients
+     Sample values: False
+
+  ✅ primary_site
+     Category: tumor_characteristics
+     Count: 7 facts across 7 patients
+     Sample values: breast
+
+  ✅ size_cm
+     Category: tumor_characteristics
+     Count: 6 facts across 6 patients
+     Sample values: 1.4, 1.5, 1.6, 1.8
+
+  ✅ skin_involvement
+     Category: tumor_characteristics
+     Count: 4 facts across 4 patients
+     Sample values: False
+
+================================================================================
+## ❌ FIELDS MISSING FROM TREE (NEED TO BE ADDED)
+================================================================================
+
+🎉 No missing fields! All atomic facts are represented in the tree.
+
+================================================================================
+## ⚠️  FIELDS IN TREE BUT NOT IN NAV_23 DATA
+================================================================================
+
+These fields are defined in the tree but don't appear in NAV_23 MongoDB data:
+
+  ⚠️  dermal_lymphovascular_invasion
+
+NOTE: This is OK if these are valid fields that just don't happen to
+have data in the 7 NAV_23 patients.
+
+================================================================================
+## 📝 EXCLUDED FIELDS (Notes/Descriptions)
+================================================================================
+
+These fields were excluded as they are not atomic facts:
+
+  • abnormal_ipsilateral_mammogram
+  • clinical_context
+  • clinical_note
+  • current_plan
+  • dcis_description
+  • description
+  • details
+  • general_condition
+  • note
+  • oncology_note
+  • oncotype_dx_description
+  • pathology_note
+  • smoking_note
+
+================================================================================
+## 💡 RECOMMENDATIONS
+================================================================================
+
+✅ Tree has 100% coverage of all atomic facts in NAV_23!
+
+================================================================================

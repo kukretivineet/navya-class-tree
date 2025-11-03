@@ -1,0 +1,2098 @@
+================================================================================
+NAV_15 BRANCHING TREE COVERAGE REPORT
+================================================================================
+
+## SUMMARY
+
+NAV_15 Case IDs: 9
+Case IDs: 55909, 63709, 65912, 69429, 69949, 70723, 70950, 72668, 73150
+
+Total Facts in MongoDB: 1134
+Unique Atomic Fact Fields: 400
+Fields in Branching Tree: 400
+
+✅ Fields Covered: 400
+❌ Fields Missing from Tree: 0
+⚠️  Fields in Tree but not in Data: 0
+
+Coverage: 100.0%
+
+================================================================================
+## ✅ FIELDS COVERED IN TREE
+================================================================================
+
+### ALLERGIES
+
+  ✅ amlodipine
+     Category: allergies
+     Count: 1 facts across 1 patients
+     Sample values: True
+
+  ✅ lisinopril
+     Category: allergies
+     Count: 1 facts across 1 patients
+     Sample values: True
+
+  ✅ metoprolol
+     Category: allergies
+     Count: 1 facts across 1 patients
+     Sample values: True
+
+  ✅ valsartan
+     Category: allergies
+     Count: 1 facts across 1 patients
+     Sample values: True
+
+### BIOMARKERS
+
+  ✅ er.ihc
+     Category: biomarkers
+     Count: 2 facts across 2 patients
+     Sample values: 0
+
+  ✅ er.percentage
+     Category: biomarkers
+     Count: 8 facts across 8 patients
+     Sample values: 0, 100, 90, 92.5, 95.5
+
+  ✅ er.status
+     Category: biomarkers
+     Count: 9 facts across 9 patients
+     Sample values: negative, positive
+
+  ✅ her2.fish
+     Category: biomarkers
+     Count: 4 facts across 4 patients
+     Sample values: negative, not overexpressed, not_overexpressed
+
+  ✅ her2.ihc
+     Category: biomarkers
+     Count: 9 facts across 9 patients
+     Sample values: 0, 1+, 2+, 3+
+
+  ✅ her2.status
+     Category: biomarkers
+     Count: 9 facts across 9 patients
+     Sample values: negative, positive
+
+  ✅ ki67_percentage
+     Category: biomarkers
+     Count: 5 facts across 5 patients
+     Sample values: 10, 12, 20, 37.5, 5
+
+  ✅ pr.ihc
+     Category: biomarkers
+     Count: 2 facts across 2 patients
+     Sample values: 0
+
+  ✅ pr.percentage
+     Category: biomarkers
+     Count: 8 facts across 8 patients
+     Sample values: 0, 0.0, 17.5, 85.5, 90
+
+  ✅ pr.status
+     Category: biomarkers
+     Count: 9 facts across 9 patients
+     Sample values: negative, positive
+
+### CLINICAL_NOTES
+
+  ✅ chemotherapy_clinical_note
+     Category: clinical_notes
+     Count: 1 facts across 1 patients
+     Sample values: She underwent neoadjuvant treatment with a good clinical response. Her neoadjuvant treatment was sto
+
+  ✅ medical_oncology
+     Category: clinical_notes
+     Count: 2 facts across 2 patients
+     Sample values: I am planning to present her case at multidisciplinary tumor board on Friday. I am concerned about h...
+
+  ✅ medical_oncology_note
+     Category: clinical_notes
+     Count: 1 facts across 1 patients
+     Sample values: discussed role of adjuvant systemic therapy; oncotype is 12 which is considered low risk and so woul
+
+  ✅ radiation_oncology
+     Category: clinical_notes
+     Count: 1 facts across 1 patients
+     Sample values: Decision was made to proceed with partial breast radiation using Florence regimen 5 fractions over 1
+
+  ✅ radiation_oncology_note
+     Category: clinical_notes
+     Count: 1 facts across 1 patients
+     Sample values: given her grade 1, 1.5 cm, ER+ disease and age (60 yo), we do recommend accelerated partial breast i
+
+  ✅ surgical_oncology
+     Category: clinical_notes
+     Count: 1 facts across 1 patients
+     Sample values: Genetic testing, negative. I will arrange any necessary referrals for consideration of adjuvant ther
+
+  ✅ tcv8_score
+     Category: clinical_notes
+     Count: 1 facts across 1 patients
+     Sample values: 24.57% (high risk)
+
+### CLINICAL_PRESENTATION
+
+  ✅ complaints[0].laterality
+     Category: clinical_presentation
+     Count: 5 facts across 5 patients
+     Sample values: left, right
+
+  ✅ complaints[0].symptom
+     Category: clinical_presentation
+     Count: 9 facts across 9 patients
+     Sample values: breast lump, breast pain, cervical lymph node swelling, screen detected, screen_detected
+
+  ✅ complaints[1].symptom
+     Category: clinical_presentation
+     Count: 1 facts across 1 patients
+     Sample values: pain
+
+  ✅ ecog
+     Category: clinical_presentation
+     Count: 8 facts across 8 patients
+     Sample values: 0, 1
+
+### CURRENT_PLAN
+
+  ✅ breast_mri
+     Category: current_plan
+     Count: 1 facts across 1 patients
+     Sample values: for future surveillance and follow-up
+
+  ✅ capecitabine_duration_months
+     Category: current_plan
+     Count: 1 facts across 1 patients
+     Sample values: 6
+
+  ✅ dexa_scan
+     Category: current_plan
+     Count: 1 facts across 1 patients
+     Sample values: planned
+
+  ✅ endocrine_therapy
+     Category: current_plan
+     Count: 1 facts across 1 patients
+     Sample values: aromatase inhibitors
+
+  ✅ follow_up
+     Category: current_plan
+     Count: 1 facts across 1 patients
+     Sample values: 8 weeks or earlier if needed
+
+  ✅ follow_up_interval
+     Category: current_plan
+     Count: 1 facts across 1 patients
+     Sample values: 1 month
+
+  ✅ plan_description
+     Category: current_plan
+     Count: 1 facts across 1 patients
+     Sample values: We had previously planned to reinitiate adjuvant doxorubicin/cyclophosphamide/pembrolizumab. However
+
+  ✅ planned_capecitabine
+     Category: current_plan
+     Count: 1 facts across 1 patients
+     Sample values: True
+
+  ✅ planned_radiation
+     Category: current_plan
+     Count: 1 facts across 1 patients
+     Sample values: True
+
+  ✅ radiation_completion
+     Category: current_plan
+     Count: 1 facts across 1 patients
+     Sample values: end of September 2024
+
+### DEMOGRAPHICS
+
+  ✅ age
+     Category: demographics
+     Count: 9 facts across 9 patients
+     Sample values: 43, 60, 62, 66, 69
+
+  ✅ gender
+     Category: demographics
+     Count: 9 facts across 9 patients
+     Sample values: female
+
+### DIAGNOSIS
+
+  ✅ grade
+     Category: diagnosis
+     Count: 9 facts across 9 patients
+     Sample values: I, II, III
+
+  ✅ histology
+     Category: diagnosis
+     Count: 9 facts across 9 patients
+     Sample values: adenoid_cystic_carcinoma, invasive_ductal_carcinoma
+
+  ✅ primary_diagnosis
+     Category: diagnosis
+     Count: 9 facts across 9 patients
+     Sample values: Early Breast Cancer, early breast cancer
+
+  ✅ stage
+     Category: diagnosis
+     Count: 17 facts across 9 patients
+     Sample values: IA, IIA, IIB
+
+### FAMILY_HISTORY
+
+  ✅ cancer_history
+     Category: family_history
+     Count: 8 facts across 8 patients
+     Sample values: True
+
+  ✅ details[0].cancer_type
+     Category: family_history
+     Count: 8 facts across 8 patients
+     Sample values: breast, colon, lung
+
+  ✅ details[0].relation
+     Category: family_history
+     Count: 8 facts across 8 patients
+     Sample values: maternal grandmother, mother, paternal grandmother, paternal_aunt
+
+  ✅ details[1].cancer_type
+     Category: family_history
+     Count: 8 facts across 8 patients
+     Sample values: breast, prostate, unknown, unknown metastatic cancer, uterine
+
+  ✅ details[1].relation
+     Category: family_history
+     Count: 8 facts across 8 patients
+     Sample values: maternal grandfather, maternal great grandmother, mother, paternal grandmother, sister
+
+  ✅ details[2].cancer_type
+     Category: family_history
+     Count: 7 facts across 7 patients
+     Sample values: breast, non-hodgkin lymphoma, prostate, stomach
+
+  ✅ details[2].relation
+     Category: family_history
+     Count: 7 facts across 7 patients
+     Sample values: maternal aunt, maternal grandfather, mother, paternal grandfather, paternal grandmother
+
+  ✅ details[3].cancer_type
+     Category: family_history
+     Count: 5 facts across 5 patients
+     Sample values: breast, colon, esophageal, prostate
+
+  ✅ details[3].relation
+     Category: family_history
+     Count: 5 facts across 5 patients
+     Sample values: father, maternal grandfather, paternal great grandmother, paternal uncle
+
+  ✅ details[4].cancer_type
+     Category: family_history
+     Count: 4 facts across 4 patients
+     Sample values: brain tumor, breast, stomach, unknown
+
+  ✅ details[4].relation
+     Category: family_history
+     Count: 4 facts across 4 patients
+     Sample values: brother, maternal aunt, maternal uncle, paternal uncle
+
+  ✅ details[5].cancer_type
+     Category: family_history
+     Count: 3 facts across 3 patients
+     Sample values: breast, dementia, stomach
+
+  ✅ details[5].relation
+     Category: family_history
+     Count: 3 facts across 3 patients
+     Sample values: maternal grandfather, maternal great aunt, mother
+
+  ✅ details[6].cancer_type
+     Category: family_history
+     Count: 1 facts across 1 patients
+     Sample values: cerebral vascular accident
+
+  ✅ details[6].relation
+     Category: family_history
+     Count: 1 facts across 1 patients
+     Sample values: father
+
+  ✅ first_degree_breast_cancer
+     Category: family_history
+     Count: 3 facts across 3 patients
+     Sample values: False, True
+
+  ✅ non_cancer_history[0].conditions[0]
+     Category: family_history
+     Count: 1 facts across 1 patients
+     Sample values: Hypertension
+
+  ✅ non_cancer_history[0].conditions[1]
+     Category: family_history
+     Count: 1 facts across 1 patients
+     Sample values: Stroke
+
+  ✅ non_cancer_history[0].conditions[2]
+     Category: family_history
+     Count: 1 facts across 1 patients
+     Sample values: Aneurysm
+
+  ✅ non_cancer_history[0].relation
+     Category: family_history
+     Count: 1 facts across 1 patients
+     Sample values: mother
+
+  ✅ non_cancer_history[1].conditions[0]
+     Category: family_history
+     Count: 1 facts across 1 patients
+     Sample values: Diabetes
+
+  ✅ non_cancer_history[1].conditions[1]
+     Category: family_history
+     Count: 1 facts across 1 patients
+     Sample values: Hypertension
+
+  ✅ non_cancer_history[1].relation
+     Category: family_history
+     Count: 1 facts across 1 patients
+     Sample values: father
+
+  ✅ non_cancer_history[2].conditions[0]
+     Category: family_history
+     Count: 1 facts across 1 patients
+     Sample values: Cerebral Aneurysm
+
+  ✅ non_cancer_history[2].relation
+     Category: family_history
+     Count: 1 facts across 1 patients
+     Sample values: sister
+
+  ✅ non_cancer_history[3].conditions[0]
+     Category: family_history
+     Count: 1 facts across 1 patients
+     Sample values: Hypertension
+
+  ✅ non_cancer_history[3].relation
+     Category: family_history
+     Count: 1 facts across 1 patients
+     Sample values: brother
+
+  ✅ non_cancer_history[4].conditions[0]
+     Category: family_history
+     Count: 1 facts across 1 patients
+     Sample values: Aneurysm
+
+  ✅ non_cancer_history[4].relation
+     Category: family_history
+     Count: 1 facts across 1 patients
+     Sample values: maternal_grandmother
+
+  ✅ other_conditions[0].condition
+     Category: family_history
+     Count: 2 facts across 2 patients
+     Sample values: cerebrovascular accident, sarcoidosis
+
+  ✅ other_conditions[0].relation
+     Category: family_history
+     Count: 2 facts across 2 patients
+     Sample values: brother, father
+
+  ✅ other_conditions[1].condition
+     Category: family_history
+     Count: 2 facts across 2 patients
+     Sample values: hypertension, lupus
+
+  ✅ other_conditions[1].relation
+     Category: family_history
+     Count: 2 facts across 2 patients
+     Sample values: father, maternal aunt
+
+  ✅ other_conditions[2].condition
+     Category: family_history
+     Count: 2 facts across 2 patients
+     Sample values: hypertension, multiple sclerosis
+
+  ✅ other_conditions[2].relation
+     Category: family_history
+     Count: 2 facts across 2 patients
+     Sample values: maternal uncle, mother
+
+  ✅ other_conditions[3].condition
+     Category: family_history
+     Count: 1 facts across 1 patients
+     Sample values: alzheimer's disease
+
+  ✅ other_conditions[3].relation
+     Category: family_history
+     Count: 1 facts across 1 patients
+     Sample values: paternal grandmother
+
+  ✅ other_family_history
+     Category: family_history
+     Count: 2 facts across 2 patients
+     Sample values: Mother - Eczema, Glaucoma, Hypertension, Osteogenesis Imperfecta, Urolithiasis; Father - Coronary Ar...
+
+### GENETIC_TESTING
+
+  ✅ brca1
+     Category: genetic_testing
+     Count: 6 facts across 6 patients
+     Sample values: negative
+
+  ✅ brca2
+     Category: genetic_testing
+     Count: 6 facts across 6 patients
+     Sample values: negative
+
+  ✅ chek2
+     Category: genetic_testing
+     Count: 5 facts across 5 patients
+     Sample values: negative, positive
+
+  ✅ germline_testing
+     Category: genetic_testing
+     Count: 1 facts across 1 patients
+     Sample values: negative
+
+  ✅ germline_testing_note
+     Category: genetic_testing
+     Count: 3 facts across 3 patients
+     Sample values: No pathogenic mutations, variants of unknown significance, or gross deletions or duplications were d...
+
+  ✅ mammaprint_risk
+     Category: genetic_testing
+     Count: 1 facts across 1 patients
+     Sample values: ultra low
+
+  ✅ mammaprint_score
+     Category: genetic_testing
+     Count: 1 facts across 1 patients
+     Sample values: 0.454
+
+  ✅ mammaprint_subtype
+     Category: genetic_testing
+     Count: 1 facts across 1 patients
+     Sample values: luminal type A
+
+  ✅ msi_status
+     Category: genetic_testing
+     Count: 1 facts across 1 patients
+     Sample values: stable
+
+  ✅ oncotype_dx_risk
+     Category: genetic_testing
+     Count: 2 facts across 2 patients
+     Sample values: low
+
+  ✅ oncotype_dx_score
+     Category: genetic_testing
+     Count: 2 facts across 2 patients
+     Sample values: 11, 12
+
+  ✅ other_genes[0].gene
+     Category: genetic_testing
+     Count: 5 facts across 5 patients
+     Sample values: ATM, CHEK2
+
+  ✅ other_genes[0].result
+     Category: genetic_testing
+     Count: 5 facts across 5 patients
+     Sample values: negative, positive
+
+  ✅ other_genes[0].variant
+     Category: genetic_testing
+     Count: 2 facts across 2 patients
+     Sample values: p.Asp1413Asn, exon 29, p.Thr367Metfs*15, Exon 11
+
+  ✅ other_genes[10].gene
+     Category: genetic_testing
+     Count: 1 facts across 1 patients
+     Sample values: PTEN
+
+  ✅ other_genes[10].result
+     Category: genetic_testing
+     Count: 1 facts across 1 patients
+     Sample values: negative
+
+  ✅ other_genes[11].gene
+     Category: genetic_testing
+     Count: 1 facts across 1 patients
+     Sample values: RET
+
+  ✅ other_genes[11].result
+     Category: genetic_testing
+     Count: 1 facts across 1 patients
+     Sample values: negative
+
+  ✅ other_genes[1].gene
+     Category: genetic_testing
+     Count: 5 facts across 5 patients
+     Sample values: APC, CDH1
+
+  ✅ other_genes[1].result
+     Category: genetic_testing
+     Count: 5 facts across 5 patients
+     Sample values: negative, positive
+
+  ✅ other_genes[1].variant
+     Category: genetic_testing
+     Count: 1 facts across 1 patients
+     Sample values: p.Ile1307Lys, exon 16
+
+  ✅ other_genes[2].gene
+     Category: genetic_testing
+     Count: 5 facts across 5 patients
+     Sample values: ATM, CDH1, ERBB2, MLH1, PTEN
+
+  ✅ other_genes[2].result
+     Category: genetic_testing
+     Count: 5 facts across 5 patients
+     Sample values: negative
+
+  ✅ other_genes[3].gene
+     Category: genetic_testing
+     Count: 4 facts across 4 patients
+     Sample values: EGFR, MLH1, MSH2, PIK3CA
+
+  ✅ other_genes[3].result
+     Category: genetic_testing
+     Count: 4 facts across 4 patients
+     Sample values: negative
+
+  ✅ other_genes[4].gene
+     Category: genetic_testing
+     Count: 4 facts across 4 patients
+     Sample values: MET, MSH2, MSH6, PTEN
+
+  ✅ other_genes[4].result
+     Category: genetic_testing
+     Count: 4 facts across 4 patients
+     Sample values: negative
+
+  ✅ other_genes[5].gene
+     Category: genetic_testing
+     Count: 3 facts across 3 patients
+     Sample values: MLH1, MSH6, PMS2
+
+  ✅ other_genes[5].result
+     Category: genetic_testing
+     Count: 3 facts across 3 patients
+     Sample values: negative
+
+  ✅ other_genes[6].gene
+     Category: genetic_testing
+     Count: 3 facts across 3 patients
+     Sample values: MSH2, PMS2, PTEN
+
+  ✅ other_genes[6].result
+     Category: genetic_testing
+     Count: 3 facts across 3 patients
+     Sample values: negative
+
+  ✅ other_genes[7].gene
+     Category: genetic_testing
+     Count: 2 facts across 2 patients
+     Sample values: MSH3, POLE
+
+  ✅ other_genes[7].result
+     Category: genetic_testing
+     Count: 2 facts across 2 patients
+     Sample values: negative
+
+  ✅ other_genes[8].gene
+     Category: genetic_testing
+     Count: 2 facts across 2 patients
+     Sample values: MSH6, PTEN
+
+  ✅ other_genes[8].result
+     Category: genetic_testing
+     Count: 2 facts across 2 patients
+     Sample values: negative
+
+  ✅ other_genes[9].gene
+     Category: genetic_testing
+     Count: 2 facts across 2 patients
+     Sample values: POLE, STK11
+
+  ✅ other_genes[9].result
+     Category: genetic_testing
+     Count: 2 facts across 2 patients
+     Sample values: negative
+
+  ✅ palb2
+     Category: genetic_testing
+     Count: 5 facts across 5 patients
+     Sample values: negative
+
+  ✅ panel_name
+     Category: genetic_testing
+     Count: 5 facts across 5 patients
+     Sample values: 30 Gene Panel, 57 gene panel, 70 Gene Panel, 71 Gene Panel, 85 Gene Panel
+
+  ✅ tp53
+     Category: genetic_testing
+     Count: 5 facts across 5 patients
+     Sample values: negative
+
+### ICD10
+
+  ✅ code
+     Category: icd10
+     Count: 9 facts across 9 patients
+     Sample values: C50.111, C50.211, C50.212, C50.512, C50.912
+
+### IMAGING_FINDINGS
+
+  ✅ [0].birads
+     Category: imaging_findings
+     Count: 6 facts across 6 patients
+     Sample values: 4, 5, IV, IVC, VI
+
+  ✅ [0].description
+     Category: imaging_findings
+     Count: 6 facts across 6 patients
+     Sample values: Lt breast upper inner quadrant lesion. No e/o malignancy in Rt breast., No evidence of malignancy, h...
+
+  ✅ [0].dimensions_cm[0]
+     Category: imaging_findings
+     Count: 2 facts across 2 patients
+     Sample values: 0.5, 1.5
+
+  ✅ [0].dimensions_cm[1]
+     Category: imaging_findings
+     Count: 2 facts across 2 patients
+     Sample values: 0.4, 1.1
+
+  ✅ [0].dimensions_cm[2]
+     Category: imaging_findings
+     Count: 2 facts across 2 patients
+     Sample values: 0.2, 0.7
+
+  ✅ [0].finding_type
+     Category: imaging_findings
+     Count: 9 facts across 9 patients
+     Sample values: other, primary_tumor
+
+  ✅ [0].location
+     Category: imaging_findings
+     Count: 9 facts across 9 patients
+     Sample values: left breast upper inner quadrant, left chest wall anterior to left pectoralis muscle, right breast o...
+
+  ✅ [0].modality
+     Category: imaging_findings
+     Count: 9 facts across 9 patients
+     Sample values: bone_scan, mammogram, mri, ultrasound
+
+  ✅ [0].size_cm
+     Category: imaging_findings
+     Count: 4 facts across 4 patients
+     Sample values: 1.3, 1.5, 2.0, 2.6
+
+  ✅ [10].description
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: Significant treatment response. Prior masses no longer well delineated, with known mass enhancement 
+
+  ✅ [10].finding_type
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: other
+
+  ✅ [10].location
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: right breast
+
+  ✅ [10].modality
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: mri
+
+  ✅ [1].description
+     Category: imaging_findings
+     Count: 10 facts across 7 patients
+     Sample values: No e/o malignancy in Lt axillary LN., Partial breast radiation using Florence regimen 5 fractions ov...
+
+  ✅ [1].dimensions_cm[0]
+     Category: imaging_findings
+     Count: 4 facts across 4 patients
+     Sample values: 0.5, 0.6, 1.6, 2.2
+
+  ✅ [1].dimensions_cm[1]
+     Category: imaging_findings
+     Count: 4 facts across 4 patients
+     Sample values: 0.4, 0.5, 1.2, 1.6
+
+  ✅ [1].dimensions_cm[2]
+     Category: imaging_findings
+     Count: 3 facts across 3 patients
+     Sample values: 0.5, 0.9, 1.1
+
+  ✅ [1].distance_from_nipple_cm
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: 12
+
+  ✅ [1].finding_type
+     Category: imaging_findings
+     Count: 7 facts across 7 patients
+     Sample values: other, primary_tumor
+
+  ✅ [1].location
+     Category: imaging_findings
+     Count: 7 facts across 7 patients
+     Sample values: left breast posterior lower quadrant, left breast upper inner quadrant, left upper outer quadrant, p...
+
+  ✅ [1].modality
+     Category: imaging_findings
+     Count: 7 facts across 7 patients
+     Sample values: mammogram, mri, ultrasound
+
+  ✅ [1].size_cm
+     Category: imaging_findings
+     Count: 3 facts across 3 patients
+     Sample values: 1.0, 1.6, 6.2
+
+  ✅ [2].description
+     Category: imaging_findings
+     Count: 9 facts across 7 patients
+     Sample values: Aromatase inhibitor therapy with anastrozole 1 mg po daily for a total of 5 years, No e/o malignancy...
+
+  ✅ [2].dimensions_cm[0]
+     Category: imaging_findings
+     Count: 2 facts across 2 patients
+     Sample values: 1.2, 1.7
+
+  ✅ [2].dimensions_cm[1]
+     Category: imaging_findings
+     Count: 2 facts across 2 patients
+     Sample values: 1.0, 1.6
+
+  ✅ [2].dimensions_cm[2]
+     Category: imaging_findings
+     Count: 2 facts across 2 patients
+     Sample values: 1.0, 1.5
+
+  ✅ [2].finding_type
+     Category: imaging_findings
+     Count: 5 facts across 5 patients
+     Sample values: other, primary_tumor
+
+  ✅ [2].location
+     Category: imaging_findings
+     Count: 5 facts across 5 patients
+     Sample values: bilateral breast, left breast, left breast lower, left upper outer quadrant, right breast medial mid...
+
+  ✅ [2].modality
+     Category: imaging_findings
+     Count: 6 facts across 6 patients
+     Sample values: bone_scan, mammogram, mri, pet_ct
+
+  ✅ [3].description
+     Category: imaging_findings
+     Count: 3 facts across 3 patients
+     Sample values: Interval decrease in size of oval circumscribed mass, consistent with benign lesion, Osteopenia. Sig...
+
+  ✅ [3].finding_type
+     Category: imaging_findings
+     Count: 3 facts across 3 patients
+     Sample values: other
+
+  ✅ [3].location
+     Category: imaging_findings
+     Count: 2 facts across 2 patients
+     Sample values: right breast, right breast subareolar
+
+  ✅ [3].modality
+     Category: imaging_findings
+     Count: 3 facts across 3 patients
+     Sample values: bone_scan, mammogram, mri
+
+  ✅ [4].description
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: subcentimeter lymph nodes
+
+  ✅ [4].distance_from_nipple_cm
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: 9
+
+  ✅ [4].finding_type
+     Category: imaging_findings
+     Count: 2 facts across 2 patients
+     Sample values: lymph_node, primary_tumor
+
+  ✅ [4].location
+     Category: imaging_findings
+     Count: 2 facts across 2 patients
+     Sample values: bilateral cervical, right breast upper outer quadrant
+
+  ✅ [4].modality
+     Category: imaging_findings
+     Count: 2 facts across 2 patients
+     Sample values: ultrasound
+
+  ✅ [4].size_cm
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: 2.4
+
+  ✅ [5].description
+     Category: imaging_findings
+     Count: 2 facts across 2 patients
+     Sample values: Anterior asymmetry-architectural distortion, small nodules
+
+  ✅ [5].finding_type
+     Category: imaging_findings
+     Count: 2 facts across 2 patients
+     Sample values: other
+
+  ✅ [5].location
+     Category: imaging_findings
+     Count: 2 facts across 2 patients
+     Sample values: left lower thyroid, right breast upper outer quadrant
+
+  ✅ [5].modality
+     Category: imaging_findings
+     Count: 2 facts across 2 patients
+     Sample values: ultrasound
+
+  ✅ [6].description
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: No evidence of malignancy
+
+  ✅ [6].finding_type
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: lymph_node
+
+  ✅ [6].location
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: axillary
+
+  ✅ [6].modality
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: ultrasound
+
+  ✅ [7].dimensions_cm[0]
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: 0.6
+
+  ✅ [7].dimensions_cm[1]
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: 0.5
+
+  ✅ [7].finding_type
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: primary_tumor
+
+  ✅ [7].location
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: right breast
+
+  ✅ [7].modality
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: mri
+
+  ✅ [8].dimensions_cm[0]
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: 5.1
+
+  ✅ [8].dimensions_cm[1]
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: 5.0
+
+  ✅ [8].dimensions_cm[2]
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: 2.7
+
+  ✅ [8].finding_type
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: primary_tumor
+
+  ✅ [8].location
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: right breast
+
+  ✅ [8].modality
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: mri
+
+  ✅ [9].description
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: No evidence of malignancy
+
+  ✅ [9].finding_type
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: other
+
+  ✅ [9].location
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: left breast
+
+  ✅ [9].modality
+     Category: imaging_findings
+     Count: 1 facts across 1 patients
+     Sample values: mri
+
+### LABORATORY
+
+  ✅ cbc
+     Category: laboratory
+     Count: 6 facts across 6 patients
+     Sample values: abnormal, not available, not_available, wnl
+
+  ✅ chem_7
+     Category: laboratory
+     Count: 2 facts across 2 patients
+     Sample values: not_available, wnl
+
+  ✅ creatinine
+     Category: laboratory
+     Count: 1 facts across 1 patients
+     Sample values: 1.24
+
+  ✅ ef_percentage
+     Category: laboratory
+     Count: 4 facts across 4 patients
+     Sample values: 62.5, not_available
+
+  ✅ hemoglobin
+     Category: laboratory
+     Count: 1 facts across 1 patients
+     Sample values: 9.0
+
+  ✅ hemoglobin_status
+     Category: laboratory
+     Count: 1 facts across 1 patients
+     Sample values: low
+
+  ✅ lft
+     Category: laboratory
+     Count: 6 facts across 6 patients
+     Sample values: not available, not_available, wnl
+
+  ✅ rft
+     Category: laboratory
+     Count: 2 facts across 2 patients
+     Sample values: not available, not_available
+
+### MEDICAL_HISTORY
+
+  ✅ additional_notes
+     Category: medical_history
+     Count: 1 facts across 1 patients
+     Sample values: Endometrial biopsy done on April 3rd, 2024, showed no e/o malignancy.
+
+  ✅ past_medical[0]
+     Category: medical_history
+     Count: 7 facts across 7 patients
+     Sample values: Acid Reflux, Celiac Syndrome, Hyperlipidemia, anxiety, colon polyps
+
+  ✅ past_medical[1]
+     Category: medical_history
+     Count: 7 facts across 7 patients
+     Sample values: Arthritis - Both Hands, Colon Polyps, Hypertension, left breast fibroadenoma, menorrhagia
+
+  ✅ past_medical[2]
+     Category: medical_history
+     Count: 6 facts across 6 patients
+     Sample values: Depression, Hypertensive Retinopathy, Hypothyroidism, left elbow fracture, uterine fibroid
+
+  ✅ past_medical[3]
+     Category: medical_history
+     Count: 5 facts across 5 patients
+     Sample values: Hypertension, Hypothyroidism, Insomnia, Prediabetes, perioral herpes
+
+  ✅ past_medical[4]
+     Category: medical_history
+     Count: 5 facts across 5 patients
+     Sample values: Irritable Bowel Syndrome, Psoriasis, Retinal Vein Occlusion, right radial head fracture
+
+  ✅ past_medical[5]
+     Category: medical_history
+     Count: 3 facts across 3 patients
+     Sample values: Left Ovary Cyst, Mixed Incontinence, Psoriatic Arthritis
+
+  ✅ past_medical[6]
+     Category: medical_history
+     Count: 2 facts across 2 patients
+     Sample values: Myofascial Pain Syndrome, Renal Cyst
+
+  ✅ past_medical[7]
+     Category: medical_history
+     Count: 2 facts across 2 patients
+     Sample values: Right Foot Plantar Nerve Lesion, Vaginal Atrophy
+
+  ✅ past_medical[8]
+     Category: medical_history
+     Count: 1 facts across 1 patients
+     Sample values: Varicose Veins
+
+  ✅ past_surgical[0]
+     Category: medical_history
+     Count: 7 facts across 7 patients
+     Sample values: Cesarean Section, Laser Assisted In Situ Keratomileusis Eye Surgery, Left Knee Partial Medial Menisc...
+
+  ✅ past_surgical[1]
+     Category: medical_history
+     Count: 5 facts across 5 patients
+     Sample values: Laparoscopic Abdominal Surgery, Left Knee Arthroscopic Removal Of Loose Body, Radius And Femur Fract...
+
+  ✅ past_surgical[2]
+     Category: medical_history
+     Count: 3 facts across 3 patients
+     Sample values: Colonoscopy, Uterine Fibroid Surgery, wisdom tooth extraction
+
+  ✅ past_surgical[3]
+     Category: medical_history
+     Count: 1 facts across 1 patients
+     Sample values: Hysterectomy
+
+  ✅ prior_cancer_history.cancer_type
+     Category: medical_history
+     Count: 1 facts across 1 patients
+     Sample values: Endometrial Cancer
+
+  ✅ prior_cancer_history.diagnosis_date
+     Category: medical_history
+     Count: 1 facts across 1 patients
+     Sample values: 2023-06
+
+  ✅ prior_cancer_history.follow_up_start
+     Category: medical_history
+     Count: 1 facts across 1 patients
+     Sample values: 2023-07
+
+  ✅ prior_cancer_history.follow_up_status
+     Category: medical_history
+     Count: 1 facts across 1 patients
+     Sample values: observation
+
+  ✅ prior_cancer_history.germline_brca
+     Category: medical_history
+     Count: 1 facts across 1 patients
+     Sample values: negative
+
+  ✅ prior_cancer_history.histology
+     Category: medical_history
+     Count: 1 facts across 1 patients
+     Sample values: endometrial cancer
+
+  ✅ prior_cancer_history.msi_status
+     Category: medical_history
+     Count: 1 facts across 1 patients
+     Sample values: high
+
+  ✅ prior_cancer_history.stage
+     Category: medical_history
+     Count: 1 facts across 1 patients
+     Sample values: FIGO stage IA
+
+  ✅ prior_cancer_history.treatment
+     Category: medical_history
+     Count: 1 facts across 1 patients
+     Sample values: total laparoscopic hysterectomy/bilateral salpingo-oophorectomy/sentinel lymph node dissection
+
+  ✅ prior_cancer_history.treatment_date
+     Category: medical_history
+     Count: 1 facts across 1 patients
+     Sample values: 2023-06
+
+### MEDICATIONS
+
+  ✅ amitriptyline
+     Category: medications
+     Count: 1 facts across 1 patients
+     Sample values: True
+
+  ✅ chlorthalidone
+     Category: medications
+     Count: 1 facts across 1 patients
+     Sample values: True
+
+  ✅ cholecalciferol
+     Category: medications
+     Count: 1 facts across 1 patients
+     Sample values: True
+
+  ✅ dicyclomine
+     Category: medications
+     Count: 1 facts across 1 patients
+     Sample values: True
+
+  ✅ estradiol_topical
+     Category: medications
+     Count: 1 facts across 1 patients
+     Sample values: True
+
+  ✅ irbesartan
+     Category: medications
+     Count: 1 facts across 1 patients
+     Sample values: True
+
+  ✅ levomilnacipran
+     Category: medications
+     Count: 1 facts across 1 patients
+     Sample values: True
+
+  ✅ potassium_chloride
+     Category: medications
+     Count: 1 facts across 1 patients
+     Sample values: True
+
+  ✅ vilazodone
+     Category: medications
+     Count: 1 facts across 1 patients
+     Sample values: True
+
+### PATHOLOGY
+
+  ✅ birads
+     Category: pathology
+     Count: 1 facts across 1 patients
+     Sample values: VI
+
+  ✅ diagnosis_method
+     Category: pathology
+     Count: 3 facts across 3 patients
+     Sample values: MRI Guided - Core Biopsy - Right Breast Anterior Upper Outer Quadrant, US Guided - Core Biopsy - Lt ...
+
+  ✅ malignant_breast_disease
+     Category: pathology
+     Count: 1 facts across 1 patients
+     Sample values: Invasive Ductal Carcinoma
+
+  ✅ pathological_tumor_site
+     Category: pathology
+     Count: 1 facts across 1 patients
+     Sample values: Left Breast
+
+  ✅ pathological_tumor_size_cm
+     Category: pathology
+     Count: 1 facts across 1 patients
+     Sample values: 0.5
+
+### PATHOLOGY_DETAILS
+
+  ✅ dcis_extension
+     Category: pathology_details
+     Count: 1 facts across 1 patients
+     Sample values: extends into lobules
+
+  ✅ dcis_pattern
+     Category: pathology_details
+     Count: 1 facts across 1 patients
+     Sample values: solid, cribriform
+
+  ✅ dcis_size_cm
+     Category: pathology_details
+     Count: 1 facts across 1 patients
+     Sample values: 1.9
+
+  ✅ ihc_negative[0]
+     Category: pathology_details
+     Count: 1 facts across 1 patients
+     Sample values: cytokeratin AE1/AE3
+
+  ✅ ihc_negative[1]
+     Category: pathology_details
+     Count: 1 facts across 1 patients
+     Sample values: CAM5.2
+
+  ✅ ihc_positive[0]
+     Category: pathology_details
+     Count: 1 facts across 1 patients
+     Sample values: cytokeratin 5/6
+
+  ✅ ihc_positive[1]
+     Category: pathology_details
+     Count: 1 facts across 1 patients
+     Sample values: ER
+
+### REPRODUCTIVE_HISTORY
+
+  ✅ gravida
+     Category: reproductive_history
+     Count: 6 facts across 6 patients
+     Sample values: 1, 2, 3, 4
+
+  ✅ hrt_details
+     Category: reproductive_history
+     Count: 1 facts across 1 patients
+     Sample values: Estradiol patch and progesterone 100 mg daily for about 3 years, discontinued on April 4th, 2024
+
+  ✅ hrt_use
+     Category: reproductive_history
+     Count: 5 facts across 5 patients
+     Sample values: False, True
+
+  ✅ iud_use
+     Category: reproductive_history
+     Count: 1 facts across 1 patients
+     Sample values: hormone eluting IUD
+
+  ✅ menopausal_status
+     Category: reproductive_history
+     Count: 8 facts across 8 patients
+     Sample values: postmenopausal, premenopausal
+
+  ✅ oral_contraceptive_duration_years
+     Category: reproductive_history
+     Count: 1 facts across 1 patients
+     Sample values: 30
+
+  ✅ oral_contraceptive_use
+     Category: reproductive_history
+     Count: 5 facts across 5 patients
+     Sample values: True
+
+  ✅ para
+     Category: reproductive_history
+     Count: 6 facts across 6 patients
+     Sample values: 0, 1, 2
+
+### SOCIAL_HISTORY
+
+  ✅ alcohol
+     Category: social_history
+     Count: 8 facts across 8 patients
+     Sample values: current, former, never
+
+  ✅ alcohol_description
+     Category: social_history
+     Count: 3 facts across 3 patients
+     Sample values: Socially, Two glasses at dinner, Wine - 1-2 times/week
+
+  ✅ alcohol_frequency
+     Category: social_history
+     Count: 1 facts across 1 patients
+     Sample values: rare
+
+  ✅ alcohol_units_per_week
+     Category: social_history
+     Count: 2 facts across 2 patients
+     Sample values: 1, 7.0
+
+  ✅ drug_use
+     Category: social_history
+     Count: 7 facts across 7 patients
+     Sample values: never
+
+  ✅ marital_status
+     Category: social_history
+     Count: 1 facts across 1 patients
+     Sample values: married
+
+  ✅ smoking
+     Category: social_history
+     Count: 8 facts across 8 patients
+     Sample values: former, never
+
+  ✅ smoking_pack_years
+     Category: social_history
+     Count: 1 facts across 1 patients
+     Sample values: 0.5
+
+  ✅ smoking_packs_per_day
+     Category: social_history
+     Count: 1 facts across 1 patients
+     Sample values: 0.1
+
+  ✅ smoking_quit_years_ago
+     Category: social_history
+     Count: 1 facts across 1 patients
+     Sample values: 39
+
+### TNM_STAGING
+
+  ✅ clinical_anatomic_tnm.m
+     Category: tnm_staging
+     Count: 1 facts across 1 patients
+     Sample values: Mx
+
+  ✅ clinical_anatomic_tnm.n
+     Category: tnm_staging
+     Count: 1 facts across 1 patients
+     Sample values: N0
+
+  ✅ clinical_anatomic_tnm.stage
+     Category: tnm_staging
+     Count: 1 facts across 1 patients
+     Sample values: IIA
+
+  ✅ clinical_anatomic_tnm.t
+     Category: tnm_staging
+     Count: 1 facts across 1 patients
+     Sample values: T2
+
+  ✅ clinical_prognostic_tnm.m
+     Category: tnm_staging
+     Count: 1 facts across 1 patients
+     Sample values: Mx
+
+  ✅ clinical_prognostic_tnm.n
+     Category: tnm_staging
+     Count: 1 facts across 1 patients
+     Sample values: N0
+
+  ✅ clinical_prognostic_tnm.stage
+     Category: tnm_staging
+     Count: 1 facts across 1 patients
+     Sample values: IIB
+
+  ✅ clinical_prognostic_tnm.t
+     Category: tnm_staging
+     Count: 1 facts across 1 patients
+     Sample values: T2
+
+  ✅ clinical_tnm
+     Category: tnm_staging
+     Count: 1 facts across 1 patients
+     Sample values: T1c N0 Mx
+
+  ✅ m
+     Category: tnm_staging
+     Count: 8 facts across 8 patients
+     Sample values: M0, MX, Mx
+
+  ✅ n
+     Category: tnm_staging
+     Count: 8 facts across 8 patients
+     Sample values: N0, N0(sn), N1a
+
+  ✅ pathological_anatomic_stage
+     Category: tnm_staging
+     Count: 1 facts across 1 patients
+     Sample values: Stage IIB - T2 N1a(sn) M0
+
+  ✅ pathological_anatomic_tnm.m
+     Category: tnm_staging
+     Count: 1 facts across 1 patients
+     Sample values: M0
+
+  ✅ pathological_anatomic_tnm.n
+     Category: tnm_staging
+     Count: 1 facts across 1 patients
+     Sample values: pN0(sn)
+
+  ✅ pathological_anatomic_tnm.stage
+     Category: tnm_staging
+     Count: 1 facts across 1 patients
+     Sample values: IIA
+
+  ✅ pathological_anatomic_tnm.t
+     Category: tnm_staging
+     Count: 1 facts across 1 patients
+     Sample values: ypT2
+
+  ✅ pathological_prognostic_stage
+     Category: tnm_staging
+     Count: 1 facts across 1 patients
+     Sample values: Stage IB - T2 N1a(sn) M0, ER+, PR+, HER2 Neu-, Grade II
+
+  ✅ pathological_prognostic_tnm.m
+     Category: tnm_staging
+     Count: 1 facts across 1 patients
+     Sample values: M0
+
+  ✅ pathological_prognostic_tnm.n
+     Category: tnm_staging
+     Count: 1 facts across 1 patients
+     Sample values: pN0(sn)
+
+  ✅ pathological_prognostic_tnm.stage
+     Category: tnm_staging
+     Count: 1 facts across 1 patients
+     Sample values: IIA
+
+  ✅ pathological_prognostic_tnm.t
+     Category: tnm_staging
+     Count: 1 facts across 1 patients
+     Sample values: ypT2
+
+  ✅ pathological_tnm
+     Category: tnm_staging
+     Count: 8 facts across 8 patients
+     Sample values: Stage IA - T1a N0(sn) Mx, Stage IA - T1c N0 MX, T1a N0(sn) Mx, T1c N0 Mx, T2 N0(sn) Mx
+
+  ✅ t
+     Category: tnm_staging
+     Count: 8 facts across 8 patients
+     Sample values: T1a, T1b, T1c, T2
+
+### TREATMENT_HISTORY
+
+  ✅ [0].cycles_planned
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 4
+
+  ✅ [0].diagnosis_method
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: US Guided Needle Biopsy - Rt Breast (At 2:30)
+
+  ✅ [0].doses.paclitaxel
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 80
+
+  ✅ [0].doses.pembrolizumab
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 200
+
+  ✅ [0].drug_names[0]
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: Pembrolizumab
+
+  ✅ [0].drug_names[1]
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: Carboplatin
+
+  ✅ [0].drug_names[2]
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: Paclitaxel
+
+  ✅ [0].end_date
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 2024-07-12
+
+  ✅ [0].frequency
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: q21
+
+  ✅ [0].intent
+     Category: treatment_history
+     Count: 7 facts across 7 patients
+     Sample values: curative, curative - definitive - upfront
+
+  ✅ [0].lymph_nodes_positive
+     Category: treatment_history
+     Count: 3 facts across 3 patients
+     Sample values: 0
+
+  ✅ [0].lymph_nodes_resected
+     Category: treatment_history
+     Count: 3 facts across 3 patients
+     Sample values: 1, 2
+
+  ✅ [0].operative_note
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: Palpable left breast mass 2 cm in size with overlying skin dimpling without erythema. The removed se
+
+  ✅ [0].pathological_findings.axillary_lymph_nodes_positive
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 0
+
+  ✅ [0].pathological_findings.axillary_lymph_nodes_resected
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 10
+
+  ✅ [0].pathological_findings.sentinel_lymph_nodes_positive
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 2
+
+  ✅ [0].pathological_findings.sentinel_lymph_nodes_resected
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 3
+
+  ✅ [0].pathological_findings.tumor_size_cm
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 2.2
+
+  ✅ [0].pathological_tumor_size_cm
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 1.5
+
+  ✅ [0].regimen
+     Category: treatment_history
+     Count: 9 facts across 9 patients
+     Sample values: Left Breast Lumpectomy + Sentinel Lymph Node Dissection, Right Lumpectomy + Deep Sentinel Lymph Node...
+
+  ✅ [0].response
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: good clinical response
+
+  ✅ [0].sentinel_lymph_nodes_positive
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 0
+
+  ✅ [0].sentinel_lymph_nodes_resected
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 3
+
+  ✅ [0].side_effects[0]
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: febrile neutropenia
+
+  ✅ [0].start_date
+     Category: treatment_history
+     Count: 9 facts across 9 patients
+     Sample values: 2023-01-26, 2023-09-08, 2024-01-05, 2024-04-15, 2024-05-08
+
+  ✅ [0].status
+     Category: treatment_history
+     Count: 9 facts across 9 patients
+     Sample values: completed, discontinued
+
+  ✅ [0].timing
+     Category: treatment_history
+     Count: 5 facts across 5 patients
+     Sample values: definitive, definitive upfront, neoadjuvant
+
+  ✅ [0].type
+     Category: treatment_history
+     Count: 9 facts across 9 patients
+     Sample values: chemotherapy, surgery
+
+  ✅ [1].cycles_planned
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 4
+
+  ✅ [1].dose
+     Category: treatment_history
+     Count: 2 facts across 2 patients
+     Sample values: 30 Gy, 38.5 Gy in 10 fractions
+
+  ✅ [1].doses.cyclophosphamide
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 600
+
+  ✅ [1].doses.doxorubicin
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 60
+
+  ✅ [1].doses.pembrolizumab
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 200
+
+  ✅ [1].drug_names[0]
+     Category: treatment_history
+     Count: 2 facts across 2 patients
+     Sample values: Pembrolizumab, docetaxel
+
+  ✅ [1].drug_names[1]
+     Category: treatment_history
+     Count: 2 facts across 2 patients
+     Sample values: Doxorubicin, carboplatin
+
+  ✅ [1].drug_names[2]
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: Cyclophosphamide
+
+  ✅ [1].end_date
+     Category: treatment_history
+     Count: 2 facts across 2 patients
+     Sample values: 2024-06-07, 2024-07-12
+
+  ✅ [1].expected_completion
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: end of September 2024
+
+  ✅ [1].fractions
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 5
+
+  ✅ [1].frequency
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: q21
+
+  ✅ [1].intent
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: curative
+
+  ✅ [1].plan_note
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: Since she has 2 lymph nodes positive, I recommended MammaPrint to see if she has high risk of distan
+
+  ✅ [1].regimen
+     Category: treatment_history
+     Count: 5 facts across 5 patients
+     Sample values: Partial Left Breast RT (Florence regimen), Pembrolizumab/Doxorubicin/Cyclophosphamide, accelerated p...
+
+  ✅ [1].side_effects[0]
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: febrile neutropenia
+
+  ✅ [1].start_date
+     Category: treatment_history
+     Count: 6 facts across 6 patients
+     Sample values: 2023-10, 2024-05-29, 2024-06, 2024-07, 2024-11-13
+
+  ✅ [1].start_timing
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 6-8 weeks post-lumpectomy
+
+  ✅ [1].status
+     Category: treatment_history
+     Count: 8 facts across 8 patients
+     Sample values: completed, discontinued, planned
+
+  ✅ [1].timing
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: neoadjuvant
+
+  ✅ [1].type
+     Category: treatment_history
+     Count: 8 facts across 8 patients
+     Sample values: chemotherapy, hormone_therapy, radiation
+
+  ✅ [2].dose
+     Category: treatment_history
+     Count: 3 facts across 3 patients
+     Sample values: 1 mg, 40Gy/15fx with SIB 48Gy/15fx, 50 Gy + 10 Gy boost
+
+  ✅ [2].drug_names[0]
+     Category: treatment_history
+     Count: 2 facts across 2 patients
+     Sample values: anastrozole, tamoxifen
+
+  ✅ [2].duration
+     Category: treatment_history
+     Count: 3 facts across 3 patients
+     Sample values: 5 years, at least 5 years
+
+  ✅ [2].frequency
+     Category: treatment_history
+     Count: 2 facts across 2 patients
+     Sample values: 30 fractions over 6 weeks, daily
+
+  ✅ [2].intent
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: curative
+
+  ✅ [2].laterality
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: right
+
+  ✅ [2].lymph_nodes_mammary_right.positive
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 0
+
+  ✅ [2].lymph_nodes_mammary_right.resected
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 1
+
+  ✅ [2].lymph_nodes_sentinel_right.positive
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 0
+
+  ✅ [2].lymph_nodes_sentinel_right.resected
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 3
+
+  ✅ [2].plan_note
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: If chemo is required, it is usually sequenced prior to radiation. She is eligible for antiestrogenic
+
+  ✅ [2].procedure
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: lumpectomy with sentinel lymph node biopsy
+
+  ✅ [2].regimen
+     Category: treatment_history
+     Count: 2 facts across 2 patients
+     Sample values: aromatase inhibitor, whole left breast 40Gy/15fx with SIB 48Gy/15fx
+
+  ✅ [2].start_date
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 2023-10
+
+  ✅ [2].status
+     Category: treatment_history
+     Count: 7 facts across 7 patients
+     Sample values: planned
+
+  ✅ [2].surgery_date
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 2024-09-03
+
+  ✅ [2].surgery_name
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: Right Breast Bracketed Reflector Directed Lumpectomy + Right Sentinel Lymph Node(s) Biopsy
+
+  ✅ [2].target
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: left breast and regional nodes to lumpectomy cavity
+
+  ✅ [2].technique
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 3D conformal radiotherapy
+
+  ✅ [2].timing
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: delayed
+
+  ✅ [2].type
+     Category: treatment_history
+     Count: 8 facts across 8 patients
+     Sample values: hormone_therapy, radiation, surgery
+
+  ✅ [3].duration
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 5 to 10 years
+
+  ✅ [3].plan_note
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: 5 to 10 years of antiestrogen therapy can potentially decrease the relative risk of recurrence breas
+
+  ✅ [3].status
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: planned
+
+  ✅ [3].type
+     Category: treatment_history
+     Count: 1 facts across 1 patients
+     Sample values: hormone_therapy
+
+### TUMOR_CHARACTERISTICS
+
+  ✅ calcification
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: True
+
+  ✅ calcification_present
+     Category: tumor_characteristics
+     Count: 2 facts across 2 patients
+     Sample values: True
+
+  ✅ calcifications_present
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: True
+
+  ✅ dcis_grade
+     Category: tumor_characteristics
+     Count: 2 facts across 2 patients
+     Sample values: I, II
+
+  ✅ dcis_nuclear_grade
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: III
+
+  ✅ dcis_present
+     Category: tumor_characteristics
+     Count: 9 facts across 9 patients
+     Sample values: False, True
+
+  ✅ dimensions_cm[0]
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: 0.5
+
+  ✅ dimensions_cm[1]
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: 0.4
+
+  ✅ dimensions_cm[2]
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: 0.2
+
+  ✅ distance_from_nipple_cm
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: 5
+
+  ✅ extensive_intraductal_component
+     Category: tumor_characteristics
+     Count: 3 facts across 3 patients
+     Sample values: False
+
+  ✅ focality
+     Category: tumor_characteristics
+     Count: 3 facts across 3 patients
+     Sample values: multifocal, unifocal
+
+  ✅ ihc_positive_markers[0]
+     Category: tumor_characteristics
+     Count: 2 facts across 2 patients
+     Sample values: ADH-5, CD117
+
+  ✅ ihc_positive_markers[1]
+     Category: tumor_characteristics
+     Count: 2 facts across 2 patients
+     Sample values: CK5/6, Collagen IV
+
+  ✅ ihc_positive_markers[2]
+     Category: tumor_characteristics
+     Count: 2 facts across 2 patients
+     Sample values: CK7, Laminin
+
+  ✅ ihc_positive_markers[3]
+     Category: tumor_characteristics
+     Count: 2 facts across 2 patients
+     Sample values: GATA3, S-100
+
+  ✅ ihc_positive_markers[4]
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: MYB
+
+  ✅ ihc_positive_markers[5]
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: P63
+
+  ✅ ihc_positive_markers[6]
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: SMA
+
+  ✅ ihc_positive_markers[7]
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: SOX10
+
+  ✅ laterality
+     Category: tumor_characteristics
+     Count: 10 facts across 9 patients
+     Sample values: left, right
+
+  ✅ lcis_present
+     Category: tumor_characteristics
+     Count: 6 facts across 6 patients
+     Sample values: False
+
+  ✅ location
+     Category: tumor_characteristics
+     Count: 9 facts across 9 patients
+     Sample values: central, left breast, lower_outer_quadrant, upper_inner_quadrant, upper_outer_quadrant
+
+  ✅ lvi
+     Category: tumor_characteristics
+     Count: 9 facts across 9 patients
+     Sample values: False, True
+
+  ✅ lymph_nodes_positive
+     Category: tumor_characteristics
+     Count: 2 facts across 2 patients
+     Sample values: 0
+
+  ✅ lymph_nodes_resected
+     Category: tumor_characteristics
+     Count: 2 facts across 2 patients
+     Sample values: 2
+
+  ✅ margin_distance_mm
+     Category: tumor_characteristics
+     Count: 6 facts across 6 patients
+     Sample values: 1, 10, 2.0, 5, 5.5
+
+  ✅ margin_distance_range_mm
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: 1-10
+
+  ✅ margin_note
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: Inferior margin is focally involved by invasive carcinoma and DCIS. New medial inferior and lateral 
+
+  ✅ margins
+     Category: tumor_characteristics
+     Count: 9 facts across 9 patients
+     Sample values: clear, negative
+
+  ✅ mitotic_count
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: 8
+
+  ✅ mitotic_count_description
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: Less than or equal to 8/10hpf
+
+  ✅ mitotic_rate
+     Category: tumor_characteristics
+     Count: 3 facts across 3 patients
+     Sample values: 2, 3-5, less than or equal to 8 mitoses/10hpf
+
+  ✅ modified_bloom_richardson_score
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: 8
+
+  ✅ mrbs_score
+     Category: tumor_characteristics
+     Count: 5 facts across 5 patients
+     Sample values: 5, 6, 6-7, 8-9
+
+  ✅ necrosis_present
+     Category: tumor_characteristics
+     Count: 4 facts across 4 patients
+     Sample values: False, True
+
+  ✅ nipple_distance_cm
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: 7
+
+  ✅ nipple_involvement
+     Category: tumor_characteristics
+     Count: 5 facts across 5 patients
+     Sample values: False
+
+  ✅ nuclear_grade
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: 3
+
+  ✅ pathological_size_cm
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: 0.9
+
+  ✅ pathological_tumor_size_1_cm
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: 0.4
+
+  ✅ pathological_tumor_size_2_cm
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: 0.3
+
+  ✅ pni
+     Category: tumor_characteristics
+     Count: 2 facts across 2 patients
+     Sample values: False, True
+
+  ✅ primary_site
+     Category: tumor_characteristics
+     Count: 9 facts across 9 patients
+     Sample values: breast
+
+  ✅ size_cm
+     Category: tumor_characteristics
+     Count: 8 facts across 8 patients
+     Sample values: 0.3, 0.5, 0.9, 1.5, 4.0
+
+  ✅ skeletal_muscle_extension
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: False
+
+  ✅ skeletal_muscle_involvement
+     Category: tumor_characteristics
+     Count: 2 facts across 2 patients
+     Sample values: False
+
+  ✅ skin_involvement
+     Category: tumor_characteristics
+     Count: 6 facts across 6 patients
+     Sample values: False
+
+  ✅ tubular_score
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: 3
+
+  ✅ tumor_count
+     Category: tumor_characteristics
+     Count: 1 facts across 1 patients
+     Sample values: 4
+
+================================================================================
+## ❌ FIELDS MISSING FROM TREE (NEED TO BE ADDED)
+================================================================================
+
+🎉 No missing fields! All atomic facts are represented in the tree.
+
+================================================================================
+## 📝 EXCLUDED FIELDS (Notes/Descriptions)
+================================================================================
+
+These fields were excluded as they are not atomic facts:
+
+  • abnormal_ipsilateral_mammogram
+  • clinical_context
+  • clinical_note
+  • current_plan
+  • dcis_description
+  • description
+  • details
+  • general_condition
+  • note
+  • oncology_note
+  • oncotype_dx_description
+  • pathology_note
+  • smoking_note
+
+================================================================================
+## 💡 RECOMMENDATIONS
+================================================================================
+
+✅ Tree has 100% coverage of all atomic facts in NAV_15!
+
+================================================================================

@@ -1,0 +1,5644 @@
+{
+  "55693": [
+    {
+      "field_name": "age",
+      "category": "demographics",
+      "value": 50,
+      "data_type": null
+    },
+    {
+      "field_name": "gender",
+      "category": "demographics",
+      "value": "female",
+      "data_type": null
+    },
+    {
+      "field_name": "primary_diagnosis",
+      "category": "diagnosis",
+      "value": "Early Breast Cancer",
+      "data_type": null
+    },
+    {
+      "field_name": "laterality",
+      "category": "diagnosis",
+      "value": "right",
+      "data_type": null
+    },
+    {
+      "field_name": "histology",
+      "category": "diagnosis",
+      "value": "invasive_ductal_carcinoma",
+      "data_type": null
+    },
+    {
+      "field_name": "grade",
+      "category": "diagnosis",
+      "value": "II",
+      "data_type": null
+    },
+    {
+      "field_name": "stage",
+      "category": "diagnosis",
+      "value": "IA",
+      "data_type": null
+    },
+    {
+      "field_name": "substage",
+      "category": "diagnosis",
+      "value": "apocrine type",
+      "data_type": null
+    },
+    {
+      "field_name": "stage",
+      "category": "tnm_staging",
+      "value": "IA",
+      "data_type": null
+    },
+    {
+      "field_name": "t",
+      "category": "tnm_staging",
+      "value": "T1b",
+      "data_type": null
+    },
+    {
+      "field_name": "n",
+      "category": "tnm_staging",
+      "value": "N0",
+      "data_type": null
+    },
+    {
+      "field_name": "m",
+      "category": "tnm_staging",
+      "value": "Mx",
+      "data_type": null
+    },
+    {
+      "field_name": "pathological_tnm",
+      "category": "tnm_staging",
+      "value": "T1b N0 Mx",
+      "data_type": null
+    },
+    {
+      "field_name": "er.status",
+      "category": "biomarkers",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "er.ihc",
+      "category": "biomarkers",
+      "value": "0",
+      "data_type": null
+    },
+    {
+      "field_name": "er.percentage",
+      "category": "biomarkers",
+      "value": 0,
+      "data_type": null
+    },
+    {
+      "field_name": "pr.status",
+      "category": "biomarkers",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "pr.ihc",
+      "category": "biomarkers",
+      "value": "0",
+      "data_type": null
+    },
+    {
+      "field_name": "pr.percentage",
+      "category": "biomarkers",
+      "value": 0,
+      "data_type": null
+    },
+    {
+      "field_name": "her2.status",
+      "category": "biomarkers",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "her2.ihc",
+      "category": "biomarkers",
+      "value": "0",
+      "data_type": null
+    },
+    {
+      "field_name": "her2.fish",
+      "category": "biomarkers",
+      "value": "not overexpressed",
+      "data_type": null
+    },
+    {
+      "field_name": "ki67_percentage",
+      "category": "biomarkers",
+      "value": 73,
+      "data_type": null
+    },
+    {
+      "field_name": "primary_site",
+      "category": "tumor_characteristics",
+      "value": "breast",
+      "data_type": null
+    },
+    {
+      "field_name": "location",
+      "category": "tumor_characteristics",
+      "value": "lower_outer_quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "size_cm",
+      "category": "tumor_characteristics",
+      "value": 1,
+      "data_type": null
+    },
+    {
+      "field_name": "dcis_present",
+      "category": "tumor_characteristics",
+      "value": true,
+      "data_type": null
+    },
+    {
+      "field_name": "lvi",
+      "category": "tumor_characteristics",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "margins",
+      "category": "tumor_characteristics",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "nipple_involvement",
+      "category": "tumor_characteristics",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "focality",
+      "category": "tumor_characteristics",
+      "value": "unifocal",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].modality",
+      "category": "imaging_findings",
+      "value": "ultrasound",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].finding_type",
+      "category": "imaging_findings",
+      "value": "primary_tumor",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].location",
+      "category": "imaging_findings",
+      "value": "right breast lower outer quadrant posterior depth",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].size_cm",
+      "category": "imaging_findings",
+      "value": 0.9,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].description",
+      "category": "imaging_findings",
+      "value": "3 cm from nipple",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].modality",
+      "category": "imaging_findings",
+      "value": "mri",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].finding_type",
+      "category": "imaging_findings",
+      "value": "primary_tumor",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].location",
+      "category": "imaging_findings",
+      "value": "right breast lower outer quadrant anterior depth",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].dimensions_cm[0]",
+      "category": "imaging_findings",
+      "value": 0.8,
+      "data_type": null
+    },
+    {
+      "field_name": "[1].dimensions_cm[1]",
+      "category": "imaging_findings",
+      "value": 0.8,
+      "data_type": null
+    },
+    {
+      "field_name": "[1].dimensions_cm[2]",
+      "category": "imaging_findings",
+      "value": 0.7,
+      "data_type": null
+    },
+    {
+      "field_name": "[2].modality",
+      "category": "imaging_findings",
+      "value": "mri",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].finding_type",
+      "category": "imaging_findings",
+      "value": "other",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].location",
+      "category": "imaging_findings",
+      "value": "right breast",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].size_cm",
+      "category": "imaging_findings",
+      "value": 1.2,
+      "data_type": null
+    },
+    {
+      "field_name": "[2].description",
+      "category": "imaging_findings",
+      "value": "linear nodular enhancement at 1.6 cm posterior, 0.4 cm inferior to lesion, just anterior to implant capsule",
+      "data_type": null
+    },
+    {
+      "field_name": "[3].modality",
+      "category": "imaging_findings",
+      "value": "mammogram",
+      "data_type": null
+    },
+    {
+      "field_name": "[3].finding_type",
+      "category": "imaging_findings",
+      "value": "primary_tumor",
+      "data_type": null
+    },
+    {
+      "field_name": "[3].location",
+      "category": "imaging_findings",
+      "value": "right breast lower outer quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "[3].dimensions_cm[0]",
+      "category": "imaging_findings",
+      "value": 1.3,
+      "data_type": null
+    },
+    {
+      "field_name": "[3].dimensions_cm[1]",
+      "category": "imaging_findings",
+      "value": 0.7,
+      "data_type": null
+    },
+    {
+      "field_name": "[3].dimensions_cm[2]",
+      "category": "imaging_findings",
+      "value": 0.6,
+      "data_type": null
+    },
+    {
+      "field_name": "[3].description",
+      "category": "imaging_findings",
+      "value": "3 cm from nipple",
+      "data_type": null
+    },
+    {
+      "field_name": "[3].birads",
+      "category": "imaging_findings",
+      "value": "VI",
+      "data_type": null
+    },
+    {
+      "field_name": "complaints[0].symptom",
+      "category": "clinical_presentation",
+      "value": "breast lump",
+      "data_type": null
+    },
+    {
+      "field_name": "complaints[0].laterality",
+      "category": "clinical_presentation",
+      "value": "right",
+      "data_type": null
+    },
+    {
+      "field_name": "ecog",
+      "category": "clinical_presentation",
+      "value": 0,
+      "data_type": null
+    },
+    {
+      "field_name": "cbc",
+      "category": "laboratory",
+      "value": "abnormal",
+      "data_type": null
+    },
+    {
+      "field_name": "lft",
+      "category": "laboratory",
+      "value": "wnl",
+      "data_type": null
+    },
+    {
+      "field_name": "wbc",
+      "category": "laboratory",
+      "value": 14.6,
+      "data_type": null
+    },
+    {
+      "field_name": "hemoglobin",
+      "category": "laboratory",
+      "value": 6.8,
+      "data_type": null
+    },
+    {
+      "field_name": "brca1",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "brca2",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "palb2",
+      "category": "genetic_testing",
+      "value": "positive",
+      "data_type": null
+    },
+    {
+      "field_name": "chek2",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "tp53",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[0].gene",
+      "category": "genetic_testing",
+      "value": "PALB2",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[0].result",
+      "category": "genetic_testing",
+      "value": "positive",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[0].variant",
+      "category": "genetic_testing",
+      "value": "c.26422645dupGTTG",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[1].gene",
+      "category": "genetic_testing",
+      "value": "ATM",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[1].result",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[2].gene",
+      "category": "genetic_testing",
+      "value": "CDH1",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[2].result",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[3].gene",
+      "category": "genetic_testing",
+      "value": "PTEN",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[3].result",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "panel_name",
+      "category": "genetic_testing",
+      "value": "8 Gene Panel",
+      "data_type": null
+    },
+    {
+      "field_name": "gravida",
+      "category": "reproductive_history",
+      "value": 3,
+      "data_type": null
+    },
+    {
+      "field_name": "para",
+      "category": "reproductive_history",
+      "value": 3,
+      "data_type": null
+    },
+    {
+      "field_name": "age_at_menarche",
+      "category": "reproductive_history",
+      "value": 13,
+      "data_type": null
+    },
+    {
+      "field_name": "age_at_first_pregnancy",
+      "category": "reproductive_history",
+      "value": 26,
+      "data_type": null
+    },
+    {
+      "field_name": "breastfeeding_history",
+      "category": "reproductive_history",
+      "value": "Yes",
+      "data_type": null
+    },
+    {
+      "field_name": "oral_contraceptive_use",
+      "category": "reproductive_history",
+      "value": true,
+      "data_type": null
+    },
+    {
+      "field_name": "hrt_use",
+      "category": "reproductive_history",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].type",
+      "category": "treatment_history",
+      "value": "surgery",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].regimen",
+      "category": "treatment_history",
+      "value": "Right breast lumpectomy + right sentinel lymph node biopsy + bilateral nipple biopsy",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].start_date",
+      "category": "treatment_history",
+      "value": "2023-01-03",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].status",
+      "category": "treatment_history",
+      "value": "completed",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].type",
+      "category": "treatment_history",
+      "value": "surgery",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].regimen",
+      "category": "treatment_history",
+      "value": "Bilateral Nipple Sparing Mastectomy + Expander Reconstruction",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].start_date",
+      "category": "treatment_history",
+      "value": "2023-01-17",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].status",
+      "category": "treatment_history",
+      "value": "completed",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].type",
+      "category": "treatment_history",
+      "value": "chemotherapy",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].regimen",
+      "category": "treatment_history",
+      "value": "TC",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].status",
+      "category": "treatment_history",
+      "value": "planned",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].cycles_planned",
+      "category": "treatment_history",
+      "value": 4,
+      "data_type": null
+    },
+    {
+      "field_name": "[2].frequency",
+      "category": "treatment_history",
+      "value": "with gCSF support",
+      "data_type": null
+    },
+    {
+      "field_name": "past_medical[0]",
+      "category": "medical_history",
+      "value": "Attention Deficit Hyperactivity Disorder",
+      "data_type": null
+    },
+    {
+      "field_name": "past_medical[1]",
+      "category": "medical_history",
+      "value": "Anxiety",
+      "data_type": null
+    },
+    {
+      "field_name": "past_medical[2]",
+      "category": "medical_history",
+      "value": "Carpal Tunnel Syndrome",
+      "data_type": null
+    },
+    {
+      "field_name": "past_medical[3]",
+      "category": "medical_history",
+      "value": "Cervical Radiculopathy",
+      "data_type": null
+    },
+    {
+      "field_name": "past_medical[4]",
+      "category": "medical_history",
+      "value": "Depression",
+      "data_type": null
+    },
+    {
+      "field_name": "past_medical[5]",
+      "category": "medical_history",
+      "value": "Diet-Controlled Diabetes Mellitus",
+      "data_type": null
+    },
+    {
+      "field_name": "past_medical[6]",
+      "category": "medical_history",
+      "value": "Gestational Diabetes",
+      "data_type": null
+    },
+    {
+      "field_name": "past_medical[7]",
+      "category": "medical_history",
+      "value": "Hypertension",
+      "data_type": null
+    },
+    {
+      "field_name": "past_medical[8]",
+      "category": "medical_history",
+      "value": "Substance Use Disorder",
+      "data_type": null
+    },
+    {
+      "field_name": "past_surgical[0]",
+      "category": "medical_history",
+      "value": "Abdominoplasty",
+      "data_type": null
+    },
+    {
+      "field_name": "past_surgical[1]",
+      "category": "medical_history",
+      "value": "Appendectomy",
+      "data_type": null
+    },
+    {
+      "field_name": "past_surgical[2]",
+      "category": "medical_history",
+      "value": "Breast Augmentation - Bilateral",
+      "data_type": null
+    },
+    {
+      "field_name": "past_surgical[3]",
+      "category": "medical_history",
+      "value": "Cervical Steroid Epidural",
+      "data_type": null
+    },
+    {
+      "field_name": "past_surgical[4]",
+      "category": "medical_history",
+      "value": "Lumbar Steroid Epidural Block",
+      "data_type": null
+    },
+    {
+      "field_name": "past_surgical[5]",
+      "category": "medical_history",
+      "value": "Nasal Polyp Surgery",
+      "data_type": null
+    },
+    {
+      "field_name": "cancer_history",
+      "category": "family_history",
+      "value": true,
+      "data_type": null
+    },
+    {
+      "field_name": "details[0].relation",
+      "category": "family_history",
+      "value": "paternal grandmother",
+      "data_type": null
+    },
+    {
+      "field_name": "details[0].cancer_type",
+      "category": "family_history",
+      "value": "breast",
+      "data_type": null
+    },
+    {
+      "field_name": "details[1].relation",
+      "category": "family_history",
+      "value": "paternal cousin",
+      "data_type": null
+    },
+    {
+      "field_name": "details[1].cancer_type",
+      "category": "family_history",
+      "value": "breast",
+      "data_type": null
+    },
+    {
+      "field_name": "details[2].relation",
+      "category": "family_history",
+      "value": "paternal aunt",
+      "data_type": null
+    },
+    {
+      "field_name": "details[2].cancer_type",
+      "category": "family_history",
+      "value": "breast",
+      "data_type": null
+    },
+    {
+      "field_name": "details[3].relation",
+      "category": "family_history",
+      "value": "brother",
+      "data_type": null
+    },
+    {
+      "field_name": "details[3].cancer_type",
+      "category": "family_history",
+      "value": "prostate",
+      "data_type": null
+    },
+    {
+      "field_name": "details[4].relation",
+      "category": "family_history",
+      "value": "paternal uncle",
+      "data_type": null
+    },
+    {
+      "field_name": "details[4].cancer_type",
+      "category": "family_history",
+      "value": "prostate",
+      "data_type": null
+    },
+    {
+      "field_name": "details[5].relation",
+      "category": "family_history",
+      "value": "paternal aunt",
+      "data_type": null
+    },
+    {
+      "field_name": "details[5].cancer_type",
+      "category": "family_history",
+      "value": "colon",
+      "data_type": null
+    },
+    {
+      "field_name": "details[6].relation",
+      "category": "family_history",
+      "value": "paternal uncle",
+      "data_type": null
+    },
+    {
+      "field_name": "details[6].cancer_type",
+      "category": "family_history",
+      "value": "leukemia",
+      "data_type": null
+    },
+    {
+      "field_name": "details[7].relation",
+      "category": "family_history",
+      "value": "maternal grandmother",
+      "data_type": null
+    },
+    {
+      "field_name": "details[7].cancer_type",
+      "category": "family_history",
+      "value": "pancreatic",
+      "data_type": null
+    },
+    {
+      "field_name": "details[8].relation",
+      "category": "family_history",
+      "value": "maternal grandmother",
+      "data_type": null
+    },
+    {
+      "field_name": "details[8].cancer_type",
+      "category": "family_history",
+      "value": "lung",
+      "data_type": null
+    },
+    {
+      "field_name": "first_degree_breast_cancer",
+      "category": "family_history",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "smoking",
+      "category": "social_history",
+      "value": "former",
+      "data_type": null
+    },
+    {
+      "field_name": "smoking_pack_years",
+      "category": "social_history",
+      "value": 9,
+      "data_type": null
+    },
+    {
+      "field_name": "alcohol",
+      "category": "social_history",
+      "value": "former",
+      "data_type": null
+    },
+    {
+      "field_name": "drug_use",
+      "category": "social_history",
+      "value": "former",
+      "data_type": null
+    },
+    {
+      "field_name": "code",
+      "category": "icd10",
+      "value": "C50.511",
+      "data_type": null
+    },
+    {
+      "field_name": "age",
+      "category": "demographics",
+      "value": 50,
+      "data_type": null
+    },
+    {
+      "field_name": "gender",
+      "category": "demographics",
+      "value": "female",
+      "data_type": null
+    },
+    {
+      "field_name": "primary_diagnosis",
+      "category": "diagnosis",
+      "value": "Early Breast Cancer",
+      "data_type": null
+    },
+    {
+      "field_name": "laterality",
+      "category": "diagnosis",
+      "value": "right",
+      "data_type": null
+    },
+    {
+      "field_name": "histology",
+      "category": "diagnosis",
+      "value": "invasive_ductal_carcinoma",
+      "data_type": null
+    },
+    {
+      "field_name": "grade",
+      "category": "diagnosis",
+      "value": "II",
+      "data_type": null
+    },
+    {
+      "field_name": "stage",
+      "category": "diagnosis",
+      "value": "IA",
+      "data_type": null
+    },
+    {
+      "field_name": "stage",
+      "category": "tnm_staging",
+      "value": "IA",
+      "data_type": null
+    },
+    {
+      "field_name": "t",
+      "category": "tnm_staging",
+      "value": "T1b",
+      "data_type": null
+    },
+    {
+      "field_name": "n",
+      "category": "tnm_staging",
+      "value": "N0",
+      "data_type": null
+    },
+    {
+      "field_name": "m",
+      "category": "tnm_staging",
+      "value": "Mx",
+      "data_type": null
+    },
+    {
+      "field_name": "pathological_tnm",
+      "category": "tnm_staging",
+      "value": "Stage IA - T1b N0 Mx",
+      "data_type": null
+    },
+    {
+      "field_name": "er.status",
+      "category": "biomarkers",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "er.ihc",
+      "category": "biomarkers",
+      "value": "0",
+      "data_type": null
+    },
+    {
+      "field_name": "er.percentage",
+      "category": "biomarkers",
+      "value": 0,
+      "data_type": null
+    },
+    {
+      "field_name": "pr.status",
+      "category": "biomarkers",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "pr.ihc",
+      "category": "biomarkers",
+      "value": "0",
+      "data_type": null
+    },
+    {
+      "field_name": "pr.percentage",
+      "category": "biomarkers",
+      "value": 0,
+      "data_type": null
+    },
+    {
+      "field_name": "her2.status",
+      "category": "biomarkers",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "her2.ihc",
+      "category": "biomarkers",
+      "value": "0",
+      "data_type": null
+    },
+    {
+      "field_name": "her2.fish",
+      "category": "biomarkers",
+      "value": "not overexpressed",
+      "data_type": null
+    },
+    {
+      "field_name": "ki67_percentage",
+      "category": "biomarkers",
+      "value": 73,
+      "data_type": null
+    },
+    {
+      "field_name": "primary_site",
+      "category": "tumor_characteristics",
+      "value": "breast",
+      "data_type": null
+    },
+    {
+      "field_name": "location",
+      "category": "tumor_characteristics",
+      "value": "lower_outer_quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "size_cm",
+      "category": "tumor_characteristics",
+      "value": 1.0,
+      "data_type": null
+    },
+    {
+      "field_name": "dcis_present",
+      "category": "tumor_characteristics",
+      "value": true,
+      "data_type": null
+    },
+    {
+      "field_name": "lvi",
+      "category": "tumor_characteristics",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "margins",
+      "category": "tumor_characteristics",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "nipple_involvement",
+      "category": "tumor_characteristics",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].modality",
+      "category": "imaging_findings",
+      "value": "ultrasound",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].finding_type",
+      "category": "imaging_findings",
+      "value": "primary_tumor",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].location",
+      "category": "imaging_findings",
+      "value": "right breast lower outer quadrant posterior depth",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].size_cm",
+      "category": "imaging_findings",
+      "value": 0.9,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].description",
+      "category": "imaging_findings",
+      "value": "3 cm from nipple",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].modality",
+      "category": "imaging_findings",
+      "value": "mri",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].finding_type",
+      "category": "imaging_findings",
+      "value": "primary_tumor",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].location",
+      "category": "imaging_findings",
+      "value": "right breast lower outer quadrant anterior depth",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].dimensions_cm[0]",
+      "category": "imaging_findings",
+      "value": 0.8,
+      "data_type": null
+    },
+    {
+      "field_name": "[1].dimensions_cm[1]",
+      "category": "imaging_findings",
+      "value": 0.8,
+      "data_type": null
+    },
+    {
+      "field_name": "[1].dimensions_cm[2]",
+      "category": "imaging_findings",
+      "value": 0.7,
+      "data_type": null
+    },
+    {
+      "field_name": "[2].modality",
+      "category": "imaging_findings",
+      "value": "mri",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].finding_type",
+      "category": "imaging_findings",
+      "value": "other",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].location",
+      "category": "imaging_findings",
+      "value": "right breast",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].size_cm",
+      "category": "imaging_findings",
+      "value": 1.2,
+      "data_type": null
+    },
+    {
+      "field_name": "[2].description",
+      "category": "imaging_findings",
+      "value": "linear nodular enhancement at 1.6 cm posterior, 0.4 cm inferior to lesion, just anterior to implant capsule",
+      "data_type": null
+    },
+    {
+      "field_name": "[3].modality",
+      "category": "imaging_findings",
+      "value": "mammogram",
+      "data_type": null
+    },
+    {
+      "field_name": "[3].finding_type",
+      "category": "imaging_findings",
+      "value": "primary_tumor",
+      "data_type": null
+    },
+    {
+      "field_name": "[3].location",
+      "category": "imaging_findings",
+      "value": "right breast lower outer quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "[3].dimensions_cm[0]",
+      "category": "imaging_findings",
+      "value": 1.3,
+      "data_type": null
+    },
+    {
+      "field_name": "[3].dimensions_cm[1]",
+      "category": "imaging_findings",
+      "value": 0.7,
+      "data_type": null
+    },
+    {
+      "field_name": "[3].dimensions_cm[2]",
+      "category": "imaging_findings",
+      "value": 0.6,
+      "data_type": null
+    },
+    {
+      "field_name": "[3].birads",
+      "category": "imaging_findings",
+      "value": "VI",
+      "data_type": null
+    },
+    {
+      "field_name": "[3].description",
+      "category": "imaging_findings",
+      "value": "3 cm from nipple, biopsy-proven invasive ductal carcinoma",
+      "data_type": null
+    },
+    {
+      "field_name": "complaints[0].symptom",
+      "category": "clinical_presentation",
+      "value": "breast lump",
+      "data_type": null
+    },
+    {
+      "field_name": "complaints[0].laterality",
+      "category": "clinical_presentation",
+      "value": "right",
+      "data_type": null
+    },
+    {
+      "field_name": "ecog",
+      "category": "clinical_presentation",
+      "value": 0,
+      "data_type": null
+    },
+    {
+      "field_name": "cbc",
+      "category": "laboratory",
+      "value": "abnormal",
+      "data_type": null
+    },
+    {
+      "field_name": "lft",
+      "category": "laboratory",
+      "value": "wnl",
+      "data_type": null
+    },
+    {
+      "field_name": "wbc",
+      "category": "laboratory",
+      "value": 14.6,
+      "data_type": null
+    },
+    {
+      "field_name": "hemoglobin",
+      "category": "laboratory",
+      "value": 6.8,
+      "data_type": null
+    },
+    {
+      "field_name": "creatinine",
+      "category": "laboratory",
+      "value": 150,
+      "data_type": null
+    },
+    {
+      "field_name": "brca1",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "brca2",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "palb2",
+      "category": "genetic_testing",
+      "value": "positive",
+      "data_type": null
+    },
+    {
+      "field_name": "chek2",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "tp53",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[0].gene",
+      "category": "genetic_testing",
+      "value": "PALB2",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[0].result",
+      "category": "genetic_testing",
+      "value": "positive",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[0].variant",
+      "category": "genetic_testing",
+      "value": "c.26422645dupGTTG",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[1].gene",
+      "category": "genetic_testing",
+      "value": "ATM",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[1].result",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[2].gene",
+      "category": "genetic_testing",
+      "value": "CDH1",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[2].result",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[3].gene",
+      "category": "genetic_testing",
+      "value": "PTEN",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[3].result",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "panel_name",
+      "category": "genetic_testing",
+      "value": "8 Gene Panel",
+      "data_type": null
+    },
+    {
+      "field_name": "gravida",
+      "category": "reproductive_history",
+      "value": 3,
+      "data_type": null
+    },
+    {
+      "field_name": "para",
+      "category": "reproductive_history",
+      "value": 3,
+      "data_type": null
+    },
+    {
+      "field_name": "age_at_menarche",
+      "category": "reproductive_history",
+      "value": 13,
+      "data_type": null
+    },
+    {
+      "field_name": "age_at_first_pregnancy",
+      "category": "reproductive_history",
+      "value": 26,
+      "data_type": null
+    },
+    {
+      "field_name": "breastfeeding_history",
+      "category": "reproductive_history",
+      "value": "Yes",
+      "data_type": null
+    },
+    {
+      "field_name": "oral_contraceptive_use",
+      "category": "reproductive_history",
+      "value": true,
+      "data_type": null
+    },
+    {
+      "field_name": "hrt_use",
+      "category": "reproductive_history",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].type",
+      "category": "treatment_history",
+      "value": "surgery",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].regimen",
+      "category": "treatment_history",
+      "value": "Right breast lumpectomy + right sentinel lymph node biopsy + bilateral nipple biopsy",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].start_date",
+      "category": "treatment_history",
+      "value": "2023-01-03",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].status",
+      "category": "treatment_history",
+      "value": "completed",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].type",
+      "category": "treatment_history",
+      "value": "surgery",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].regimen",
+      "category": "treatment_history",
+      "value": "Bilateral Nipple Sparing Mastectomy + Expander Reconstruction",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].start_date",
+      "category": "treatment_history",
+      "value": "2023-01-17",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].status",
+      "category": "treatment_history",
+      "value": "completed",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].type",
+      "category": "treatment_history",
+      "value": "chemotherapy",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].regimen",
+      "category": "treatment_history",
+      "value": "TC",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].cycles_planned",
+      "category": "treatment_history",
+      "value": 4,
+      "data_type": null
+    },
+    {
+      "field_name": "[2].status",
+      "category": "treatment_history",
+      "value": "planned",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].description",
+      "category": "treatment_history",
+      "value": "Adjuvant TC x 4 with gCSF support",
+      "data_type": null
+    },
+    {
+      "field_name": "past_medical[0]",
+      "category": "medical_history",
+      "value": "Attention Deficit Hyperactivity Disorder",
+      "data_type": null
+    },
+    {
+      "field_name": "past_medical[1]",
+      "category": "medical_history",
+      "value": "Anxiety",
+      "data_type": null
+    },
+    {
+      "field_name": "past_medical[2]",
+      "category": "medical_history",
+      "value": "Carpal Tunnel Syndrome",
+      "data_type": null
+    },
+    {
+      "field_name": "past_medical[3]",
+      "category": "medical_history",
+      "value": "Cervical Radiculopathy",
+      "data_type": null
+    },
+    {
+      "field_name": "past_medical[4]",
+      "category": "medical_history",
+      "value": "Depression",
+      "data_type": null
+    },
+    {
+      "field_name": "past_medical[5]",
+      "category": "medical_history",
+      "value": "Diet-Controlled Diabetes Mellitus",
+      "data_type": null
+    },
+    {
+      "field_name": "past_medical[6]",
+      "category": "medical_history",
+      "value": "Gestational Diabetes",
+      "data_type": null
+    },
+    {
+      "field_name": "past_medical[7]",
+      "category": "medical_history",
+      "value": "Hypertension",
+      "data_type": null
+    },
+    {
+      "field_name": "past_medical[8]",
+      "category": "medical_history",
+      "value": "Substance Use Disorder",
+      "data_type": null
+    },
+    {
+      "field_name": "past_surgical[0]",
+      "category": "medical_history",
+      "value": "Abdominoplasty",
+      "data_type": null
+    },
+    {
+      "field_name": "past_surgical[1]",
+      "category": "medical_history",
+      "value": "Appendectomy",
+      "data_type": null
+    },
+    {
+      "field_name": "past_surgical[2]",
+      "category": "medical_history",
+      "value": "Breast Augmentation - Bilateral",
+      "data_type": null
+    },
+    {
+      "field_name": "past_surgical[3]",
+      "category": "medical_history",
+      "value": "Cervical Steroid Epidural",
+      "data_type": null
+    },
+    {
+      "field_name": "past_surgical[4]",
+      "category": "medical_history",
+      "value": "Lumbar Steroid Epidural Block",
+      "data_type": null
+    },
+    {
+      "field_name": "past_surgical[5]",
+      "category": "medical_history",
+      "value": "Nasal Polyp Surgery",
+      "data_type": null
+    },
+    {
+      "field_name": "cancer_history",
+      "category": "family_history",
+      "value": true,
+      "data_type": null
+    },
+    {
+      "field_name": "details[0].relation",
+      "category": "family_history",
+      "value": "paternal grandmother",
+      "data_type": null
+    },
+    {
+      "field_name": "details[0].cancer_type",
+      "category": "family_history",
+      "value": "breast",
+      "data_type": null
+    },
+    {
+      "field_name": "details[1].relation",
+      "category": "family_history",
+      "value": "paternal cousin",
+      "data_type": null
+    },
+    {
+      "field_name": "details[1].cancer_type",
+      "category": "family_history",
+      "value": "breast",
+      "data_type": null
+    },
+    {
+      "field_name": "details[2].relation",
+      "category": "family_history",
+      "value": "paternal aunt",
+      "data_type": null
+    },
+    {
+      "field_name": "details[2].cancer_type",
+      "category": "family_history",
+      "value": "breast",
+      "data_type": null
+    },
+    {
+      "field_name": "details[3].relation",
+      "category": "family_history",
+      "value": "brother",
+      "data_type": null
+    },
+    {
+      "field_name": "details[3].cancer_type",
+      "category": "family_history",
+      "value": "prostate",
+      "data_type": null
+    },
+    {
+      "field_name": "details[4].relation",
+      "category": "family_history",
+      "value": "paternal uncle",
+      "data_type": null
+    },
+    {
+      "field_name": "details[4].cancer_type",
+      "category": "family_history",
+      "value": "prostate",
+      "data_type": null
+    },
+    {
+      "field_name": "details[5].relation",
+      "category": "family_history",
+      "value": "paternal aunt",
+      "data_type": null
+    },
+    {
+      "field_name": "details[5].cancer_type",
+      "category": "family_history",
+      "value": "colon",
+      "data_type": null
+    },
+    {
+      "field_name": "details[6].relation",
+      "category": "family_history",
+      "value": "paternal uncle",
+      "data_type": null
+    },
+    {
+      "field_name": "details[6].cancer_type",
+      "category": "family_history",
+      "value": "leukemia",
+      "data_type": null
+    },
+    {
+      "field_name": "details[7].relation",
+      "category": "family_history",
+      "value": "maternal grandmother",
+      "data_type": null
+    },
+    {
+      "field_name": "details[7].cancer_type",
+      "category": "family_history",
+      "value": "pancreatic",
+      "data_type": null
+    },
+    {
+      "field_name": "details[8].relation",
+      "category": "family_history",
+      "value": "maternal grandmother",
+      "data_type": null
+    },
+    {
+      "field_name": "details[8].cancer_type",
+      "category": "family_history",
+      "value": "lung",
+      "data_type": null
+    },
+    {
+      "field_name": "first_degree_breast_cancer",
+      "category": "family_history",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "smoking",
+      "category": "social_history",
+      "value": "former",
+      "data_type": null
+    },
+    {
+      "field_name": "smoking_pack_years",
+      "category": "social_history",
+      "value": 9,
+      "data_type": null
+    },
+    {
+      "field_name": "alcohol",
+      "category": "social_history",
+      "value": "former",
+      "data_type": null
+    },
+    {
+      "field_name": "drug_use",
+      "category": "social_history",
+      "value": "former",
+      "data_type": null
+    },
+    {
+      "field_name": "code",
+      "category": "icd10",
+      "value": "C50.511",
+      "data_type": null
+    }
+  ],
+  "56830": [
+    {
+      "field_name": "age",
+      "category": "demographics",
+      "value": 54,
+      "data_type": null
+    },
+    {
+      "field_name": "gender",
+      "category": "demographics",
+      "value": "female",
+      "data_type": null
+    },
+    {
+      "field_name": "primary_diagnosis",
+      "category": "diagnosis",
+      "value": "early breast cancer",
+      "data_type": null
+    },
+    {
+      "field_name": "laterality",
+      "category": "diagnosis",
+      "value": "bilateral",
+      "data_type": null
+    },
+    {
+      "field_name": "histology",
+      "category": "diagnosis",
+      "value": "ductal_carcinoma_in_situ",
+      "data_type": null
+    },
+    {
+      "field_name": "grade",
+      "category": "diagnosis",
+      "value": "II",
+      "data_type": null
+    },
+    {
+      "field_name": "stage",
+      "category": "diagnosis",
+      "value": "0",
+      "data_type": null
+    },
+    {
+      "field_name": "stage",
+      "category": "tnm_staging",
+      "value": "0",
+      "data_type": null
+    },
+    {
+      "field_name": "t",
+      "category": "tnm_staging",
+      "value": "Tis",
+      "data_type": null
+    },
+    {
+      "field_name": "n",
+      "category": "tnm_staging",
+      "value": "Nx",
+      "data_type": null
+    },
+    {
+      "field_name": "m",
+      "category": "tnm_staging",
+      "value": "Mx",
+      "data_type": null
+    },
+    {
+      "field_name": "pathological_tnm",
+      "category": "tnm_staging",
+      "value": "Stage 0 - Tis Nx Mx (Bilateral Breasts)",
+      "data_type": null
+    },
+    {
+      "field_name": "er.status",
+      "category": "biomarkers",
+      "value": "positive",
+      "data_type": null
+    },
+    {
+      "field_name": "pr.status",
+      "category": "biomarkers",
+      "value": "positive",
+      "data_type": null
+    },
+    {
+      "field_name": "primary_site",
+      "category": "tumor_characteristics",
+      "value": "breast",
+      "data_type": null
+    },
+    {
+      "field_name": "lvi",
+      "category": "tumor_characteristics",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "margins",
+      "category": "tumor_characteristics",
+      "value": "clear",
+      "data_type": null
+    },
+    {
+      "field_name": "margin_distance_mm",
+      "category": "tumor_characteristics",
+      "value": 1,
+      "data_type": null
+    },
+    {
+      "field_name": "necrosis_present",
+      "category": "tumor_characteristics",
+      "value": true,
+      "data_type": null
+    },
+    {
+      "field_name": "additional_tumors[0].tumor_number",
+      "category": "tumor_characteristics",
+      "value": 1,
+      "data_type": null
+    },
+    {
+      "field_name": "additional_tumors[0].site",
+      "category": "tumor_characteristics",
+      "value": "left breast",
+      "data_type": null
+    },
+    {
+      "field_name": "additional_tumors[0].location",
+      "category": "tumor_characteristics",
+      "value": "upper_outer_quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "additional_tumors[0].size_cm",
+      "category": "tumor_characteristics",
+      "value": 1.6,
+      "data_type": null
+    },
+    {
+      "field_name": "additional_tumors[1].tumor_number",
+      "category": "tumor_characteristics",
+      "value": 2,
+      "data_type": null
+    },
+    {
+      "field_name": "additional_tumors[1].site",
+      "category": "tumor_characteristics",
+      "value": "right breast",
+      "data_type": null
+    },
+    {
+      "field_name": "additional_tumors[1].size_cm",
+      "category": "tumor_characteristics",
+      "value": 0.6,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].modality",
+      "category": "imaging_findings",
+      "value": "mammogram",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].finding_type",
+      "category": "imaging_findings",
+      "value": "primary_tumor",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].location",
+      "category": "imaging_findings",
+      "value": "left breast upper outer quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].size_cm",
+      "category": "imaging_findings",
+      "value": 1.1,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].birads",
+      "category": "imaging_findings",
+      "value": "6",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].description",
+      "category": "imaging_findings",
+      "value": "grouped pleomorphic microcalcifications, 7 cm from nipple",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].modality",
+      "category": "imaging_findings",
+      "value": "mammogram",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].finding_type",
+      "category": "imaging_findings",
+      "value": "primary_tumor",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].location",
+      "category": "imaging_findings",
+      "value": "right breast upper inner quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].size_cm",
+      "category": "imaging_findings",
+      "value": 1.1,
+      "data_type": null
+    },
+    {
+      "field_name": "[1].birads",
+      "category": "imaging_findings",
+      "value": "6",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].description",
+      "category": "imaging_findings",
+      "value": "grouped microcalcifications, 9 cm from nipple; pleomorphic morphology, possible ductal distribution",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].modality",
+      "category": "imaging_findings",
+      "value": "mri",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].finding_type",
+      "category": "imaging_findings",
+      "value": "primary_tumor",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].location",
+      "category": "imaging_findings",
+      "value": "left breast",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].dimensions_cm[0]",
+      "category": "imaging_findings",
+      "value": 2.4,
+      "data_type": null
+    },
+    {
+      "field_name": "[2].dimensions_cm[1]",
+      "category": "imaging_findings",
+      "value": 1.6,
+      "data_type": null
+    },
+    {
+      "field_name": "[2].description",
+      "category": "imaging_findings",
+      "value": "non mass nodular enhancement. Left breast non mass clumped nodular enhancement with persistent enhancement kinetics in the 3:00 position, mid to posterior third. No MRI signs of malignancy elsewhere in the left breast. No other suspicious signs of malignancy in the right breast.",
+      "data_type": null
+    },
+    {
+      "field_name": "complaints[0].symptom",
+      "category": "clinical_presentation",
+      "value": "screen detected",
+      "data_type": null
+    },
+    {
+      "field_name": "ecog",
+      "category": "clinical_presentation",
+      "value": 0,
+      "data_type": null
+    },
+    {
+      "field_name": "oncotype_dx_score",
+      "category": "genetic_testing",
+      "value": 4.9,
+      "data_type": null
+    },
+    {
+      "field_name": "oncotype_dx_risk",
+      "category": "genetic_testing",
+      "value": "high",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[0].gene",
+      "category": "genetic_testing",
+      "value": "DCISionRT_right_breast",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[0].result",
+      "category": "genetic_testing",
+      "value": "not_tested",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[0].variant",
+      "category": "genetic_testing",
+      "value": "4.9 (High)",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[1].gene",
+      "category": "genetic_testing",
+      "value": "DCISionRT_left_breast",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[1].result",
+      "category": "genetic_testing",
+      "value": "not_tested",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[1].variant",
+      "category": "genetic_testing",
+      "value": "1.9",
+      "data_type": null
+    },
+    {
+      "field_name": "menopausal_status",
+      "category": "reproductive_history",
+      "value": "premenopausal",
+      "data_type": null
+    },
+    {
+      "field_name": "gravida",
+      "category": "reproductive_history",
+      "value": 3,
+      "data_type": null
+    },
+    {
+      "field_name": "para",
+      "category": "reproductive_history",
+      "value": 2,
+      "data_type": null
+    },
+    {
+      "field_name": "age_at_menarche",
+      "category": "reproductive_history",
+      "value": 13,
+      "data_type": null
+    },
+    {
+      "field_name": "age_at_first_pregnancy",
+      "category": "reproductive_history",
+      "value": 32,
+      "data_type": null
+    },
+    {
+      "field_name": "oral_contraceptive_use",
+      "category": "reproductive_history",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "hrt_use",
+      "category": "reproductive_history",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].type",
+      "category": "treatment_history",
+      "value": "surgery",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].regimen",
+      "category": "treatment_history",
+      "value": "bilateral breast lumpectomy",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].start_date",
+      "category": "treatment_history",
+      "value": "2023-01-11",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].status",
+      "category": "treatment_history",
+      "value": "completed",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].response",
+      "category": "treatment_history",
+      "value": "curative-definitive - upfront",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].type",
+      "category": "treatment_history",
+      "value": "radiation",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].regimen",
+      "category": "treatment_history",
+      "value": "right breast radiation",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].cycles_planned",
+      "category": "treatment_history",
+      "value": 22,
+      "data_type": null
+    },
+    {
+      "field_name": "[1].status",
+      "category": "treatment_history",
+      "value": "planned",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].frequency",
+      "category": "treatment_history",
+      "value": "once a day, Monday through Friday",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].type",
+      "category": "treatment_history",
+      "value": "hormone_therapy",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].drug_names[0]",
+      "category": "treatment_history",
+      "value": "tamoxifen",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].status",
+      "category": "treatment_history",
+      "value": "planned",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].frequency",
+      "category": "treatment_history",
+      "value": "at least 5 years",
+      "data_type": null
+    },
+    {
+      "field_name": "past_medical[0]",
+      "category": "medical_history",
+      "value": "left kidney stone",
+      "data_type": null
+    },
+    {
+      "field_name": "past_surgical[0]",
+      "category": "medical_history",
+      "value": "elective cesarean section",
+      "data_type": null
+    },
+    {
+      "field_name": "past_surgical[1]",
+      "category": "medical_history",
+      "value": "left ureteroscopy lithotripsy with laser or electrohydraulic lithotripsy",
+      "data_type": null
+    },
+    {
+      "field_name": "past_surgical[2]",
+      "category": "medical_history",
+      "value": "laparoscopic ovarian cyst removal",
+      "data_type": null
+    },
+    {
+      "field_name": "cancer_history",
+      "category": "family_history",
+      "value": true,
+      "data_type": null
+    },
+    {
+      "field_name": "details[0].relation",
+      "category": "family_history",
+      "value": "paternal cousin",
+      "data_type": null
+    },
+    {
+      "field_name": "details[0].cancer_type",
+      "category": "family_history",
+      "value": "breast",
+      "data_type": null
+    },
+    {
+      "field_name": "details[1].relation",
+      "category": "family_history",
+      "value": "paternal aunts",
+      "data_type": null
+    },
+    {
+      "field_name": "details[1].cancer_type",
+      "category": "family_history",
+      "value": "breast",
+      "data_type": null
+    },
+    {
+      "field_name": "details[2].relation",
+      "category": "family_history",
+      "value": "paternal cousin",
+      "data_type": null
+    },
+    {
+      "field_name": "details[2].cancer_type",
+      "category": "family_history",
+      "value": "colon",
+      "data_type": null
+    },
+    {
+      "field_name": "details[3].relation",
+      "category": "family_history",
+      "value": "paternal great aunt",
+      "data_type": null
+    },
+    {
+      "field_name": "details[3].cancer_type",
+      "category": "family_history",
+      "value": "pancreatic",
+      "data_type": null
+    },
+    {
+      "field_name": "first_degree_breast_cancer",
+      "category": "family_history",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "smoking",
+      "category": "social_history",
+      "value": "never",
+      "data_type": null
+    },
+    {
+      "field_name": "alcohol",
+      "category": "social_history",
+      "value": "former",
+      "data_type": null
+    },
+    {
+      "field_name": "drug_use",
+      "category": "social_history",
+      "value": "never",
+      "data_type": null
+    },
+    {
+      "field_name": "code",
+      "category": "icd10",
+      "value": "D05.11",
+      "data_type": null
+    },
+    {
+      "field_name": "age",
+      "category": "demographics",
+      "value": 54,
+      "data_type": null
+    },
+    {
+      "field_name": "gender",
+      "category": "demographics",
+      "value": "female",
+      "data_type": null
+    },
+    {
+      "field_name": "primary_diagnosis",
+      "category": "diagnosis",
+      "value": "early breast cancer",
+      "data_type": null
+    },
+    {
+      "field_name": "laterality",
+      "category": "diagnosis",
+      "value": "bilateral",
+      "data_type": null
+    },
+    {
+      "field_name": "histology",
+      "category": "diagnosis",
+      "value": "ductal_carcinoma_in_situ",
+      "data_type": null
+    },
+    {
+      "field_name": "grade",
+      "category": "diagnosis",
+      "value": "II",
+      "data_type": null
+    },
+    {
+      "field_name": "stage",
+      "category": "diagnosis",
+      "value": "0",
+      "data_type": null
+    },
+    {
+      "field_name": "stage",
+      "category": "tnm_staging",
+      "value": "0",
+      "data_type": null
+    },
+    {
+      "field_name": "t",
+      "category": "tnm_staging",
+      "value": "Tis",
+      "data_type": null
+    },
+    {
+      "field_name": "n",
+      "category": "tnm_staging",
+      "value": "Nx",
+      "data_type": null
+    },
+    {
+      "field_name": "m",
+      "category": "tnm_staging",
+      "value": "Mx",
+      "data_type": null
+    },
+    {
+      "field_name": "pathological_tnm",
+      "category": "tnm_staging",
+      "value": "Tis Nx Mx",
+      "data_type": null
+    },
+    {
+      "field_name": "er.status",
+      "category": "biomarkers",
+      "value": "positive",
+      "data_type": null
+    },
+    {
+      "field_name": "pr.status",
+      "category": "biomarkers",
+      "value": "positive",
+      "data_type": null
+    },
+    {
+      "field_name": "primary_site",
+      "category": "tumor_characteristics",
+      "value": "breast",
+      "data_type": null
+    },
+    {
+      "field_name": "lvi",
+      "category": "tumor_characteristics",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "margins",
+      "category": "tumor_characteristics",
+      "value": "clear",
+      "data_type": null
+    },
+    {
+      "field_name": "margin_distance_mm",
+      "category": "tumor_characteristics",
+      "value": 1,
+      "data_type": null
+    },
+    {
+      "field_name": "dcis_present",
+      "category": "tumor_characteristics",
+      "value": true,
+      "data_type": null
+    },
+    {
+      "field_name": "necrosis_present",
+      "category": "tumor_characteristics",
+      "value": true,
+      "data_type": null
+    },
+    {
+      "field_name": "additional_tumors[0].tumor_number",
+      "category": "tumor_characteristics",
+      "value": 1,
+      "data_type": null
+    },
+    {
+      "field_name": "additional_tumors[0].site",
+      "category": "tumor_characteristics",
+      "value": "left breast",
+      "data_type": null
+    },
+    {
+      "field_name": "additional_tumors[0].location",
+      "category": "tumor_characteristics",
+      "value": "upper_outer_quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "additional_tumors[0].size_cm",
+      "category": "tumor_characteristics",
+      "value": 1.6,
+      "data_type": null
+    },
+    {
+      "field_name": "additional_tumors[1].tumor_number",
+      "category": "tumor_characteristics",
+      "value": 2,
+      "data_type": null
+    },
+    {
+      "field_name": "additional_tumors[1].site",
+      "category": "tumor_characteristics",
+      "value": "right breast",
+      "data_type": null
+    },
+    {
+      "field_name": "additional_tumors[1].location",
+      "category": "tumor_characteristics",
+      "value": "upper_inner_quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "additional_tumors[1].size_cm",
+      "category": "tumor_characteristics",
+      "value": 0.6,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].modality",
+      "category": "imaging_findings",
+      "value": "mammogram",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].finding_type",
+      "category": "imaging_findings",
+      "value": "primary_tumor",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].location",
+      "category": "imaging_findings",
+      "value": "left breast upper outer quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].size_cm",
+      "category": "imaging_findings",
+      "value": 1.1,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].birads",
+      "category": "imaging_findings",
+      "value": "6",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].description",
+      "category": "imaging_findings",
+      "value": "grouped pleomorphic microcalcifications, 7 cm from nipple",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].modality",
+      "category": "imaging_findings",
+      "value": "mammogram",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].finding_type",
+      "category": "imaging_findings",
+      "value": "primary_tumor",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].location",
+      "category": "imaging_findings",
+      "value": "right breast upper inner quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].size_cm",
+      "category": "imaging_findings",
+      "value": 1.1,
+      "data_type": null
+    },
+    {
+      "field_name": "[1].birads",
+      "category": "imaging_findings",
+      "value": "6",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].description",
+      "category": "imaging_findings",
+      "value": "grouped microcalcifications, 9 cm from nipple; pleomorphic morphology, possible ductal distribution",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].modality",
+      "category": "imaging_findings",
+      "value": "mri",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].finding_type",
+      "category": "imaging_findings",
+      "value": "primary_tumor",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].location",
+      "category": "imaging_findings",
+      "value": "left breast 3:00 position mid to posterior third",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].dimensions_cm[0]",
+      "category": "imaging_findings",
+      "value": 2.4,
+      "data_type": null
+    },
+    {
+      "field_name": "[2].dimensions_cm[1]",
+      "category": "imaging_findings",
+      "value": 1.6,
+      "data_type": null
+    },
+    {
+      "field_name": "[2].description",
+      "category": "imaging_findings",
+      "value": "non mass clumped nodular enhancement with persistent enhancement kinetics. No MRI signs of malignancy elsewhere in the left breast. No other suspicious signs of malignancy in the right breast",
+      "data_type": null
+    },
+    {
+      "field_name": "complaints[0].symptom",
+      "category": "clinical_presentation",
+      "value": "screen detected",
+      "data_type": null
+    },
+    {
+      "field_name": "ecog",
+      "category": "clinical_presentation",
+      "value": 0,
+      "data_type": null
+    },
+    {
+      "field_name": "oncotype_dx_risk",
+      "category": "genetic_testing",
+      "value": "high",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[0].gene",
+      "category": "genetic_testing",
+      "value": "dcisionrt_right_breast",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[0].result",
+      "category": "genetic_testing",
+      "value": "positive",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[0].variant",
+      "category": "genetic_testing",
+      "value": "4.9 (high)",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[1].gene",
+      "category": "genetic_testing",
+      "value": "dcisionrt_left_breast",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[1].result",
+      "category": "genetic_testing",
+      "value": "positive",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[1].variant",
+      "category": "genetic_testing",
+      "value": "1.9",
+      "data_type": null
+    },
+    {
+      "field_name": "menopausal_status",
+      "category": "reproductive_history",
+      "value": "premenopausal",
+      "data_type": null
+    },
+    {
+      "field_name": "gravida",
+      "category": "reproductive_history",
+      "value": 3,
+      "data_type": null
+    },
+    {
+      "field_name": "para",
+      "category": "reproductive_history",
+      "value": 2,
+      "data_type": null
+    },
+    {
+      "field_name": "age_at_menarche",
+      "category": "reproductive_history",
+      "value": 13,
+      "data_type": null
+    },
+    {
+      "field_name": "age_at_first_pregnancy",
+      "category": "reproductive_history",
+      "value": 32,
+      "data_type": null
+    },
+    {
+      "field_name": "oral_contraceptive_use",
+      "category": "reproductive_history",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "hrt_use",
+      "category": "reproductive_history",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].type",
+      "category": "treatment_history",
+      "value": "surgery",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].regimen",
+      "category": "treatment_history",
+      "value": "bilateral breast lumpectomy",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].start_date",
+      "category": "treatment_history",
+      "value": "2023-01-11",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].status",
+      "category": "treatment_history",
+      "value": "completed",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].response",
+      "category": "treatment_history",
+      "value": "curative-definitive - upfront",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].type",
+      "category": "treatment_history",
+      "value": "radiation",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].regimen",
+      "category": "treatment_history",
+      "value": "right breast radiation",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].cycles_planned",
+      "category": "treatment_history",
+      "value": 22,
+      "data_type": null
+    },
+    {
+      "field_name": "[1].status",
+      "category": "treatment_history",
+      "value": "planned",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].frequency",
+      "category": "treatment_history",
+      "value": "once daily, monday through friday",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].type",
+      "category": "treatment_history",
+      "value": "hormone_therapy",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].drug_names[0]",
+      "category": "treatment_history",
+      "value": "tamoxifen",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].status",
+      "category": "treatment_history",
+      "value": "planned",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].frequency",
+      "category": "treatment_history",
+      "value": "at least 5 years",
+      "data_type": null
+    },
+    {
+      "field_name": "past_medical[0]",
+      "category": "medical_history",
+      "value": "left kidney stone",
+      "data_type": null
+    },
+    {
+      "field_name": "past_surgical[0]",
+      "category": "medical_history",
+      "value": "elective cesarean section",
+      "data_type": null
+    },
+    {
+      "field_name": "past_surgical[1]",
+      "category": "medical_history",
+      "value": "left ureteroscopy lithotripsy with laser or electrohydraulic lithotripsy",
+      "data_type": null
+    },
+    {
+      "field_name": "past_surgical[2]",
+      "category": "medical_history",
+      "value": "laparoscopic ovarian cyst removal",
+      "data_type": null
+    },
+    {
+      "field_name": "cancer_history",
+      "category": "family_history",
+      "value": true,
+      "data_type": null
+    },
+    {
+      "field_name": "details[0].relation",
+      "category": "family_history",
+      "value": "paternal cousin",
+      "data_type": null
+    },
+    {
+      "field_name": "details[0].cancer_type",
+      "category": "family_history",
+      "value": "breast",
+      "data_type": null
+    },
+    {
+      "field_name": "details[1].relation",
+      "category": "family_history",
+      "value": "paternal aunts",
+      "data_type": null
+    },
+    {
+      "field_name": "details[1].cancer_type",
+      "category": "family_history",
+      "value": "breast",
+      "data_type": null
+    },
+    {
+      "field_name": "details[2].relation",
+      "category": "family_history",
+      "value": "paternal cousin",
+      "data_type": null
+    },
+    {
+      "field_name": "details[2].cancer_type",
+      "category": "family_history",
+      "value": "colon",
+      "data_type": null
+    },
+    {
+      "field_name": "details[3].relation",
+      "category": "family_history",
+      "value": "paternal great aunt",
+      "data_type": null
+    },
+    {
+      "field_name": "details[3].cancer_type",
+      "category": "family_history",
+      "value": "pancreatic",
+      "data_type": null
+    },
+    {
+      "field_name": "smoking",
+      "category": "social_history",
+      "value": "never",
+      "data_type": null
+    },
+    {
+      "field_name": "alcohol",
+      "category": "social_history",
+      "value": "former",
+      "data_type": null
+    },
+    {
+      "field_name": "drug_use",
+      "category": "social_history",
+      "value": "never",
+      "data_type": null
+    },
+    {
+      "field_name": "code",
+      "category": "icd10",
+      "value": "D05.11",
+      "data_type": null
+    }
+  ],
+  "58273": [
+    {
+      "field_name": "age",
+      "category": "demographics",
+      "value": 55,
+      "data_type": null
+    },
+    {
+      "field_name": "gender",
+      "category": "demographics",
+      "value": "female",
+      "data_type": null
+    },
+    {
+      "field_name": "primary_diagnosis",
+      "category": "diagnosis",
+      "value": "ductal_carcinoma_in_situ",
+      "data_type": null
+    },
+    {
+      "field_name": "laterality",
+      "category": "diagnosis",
+      "value": "left",
+      "data_type": null
+    },
+    {
+      "field_name": "histology",
+      "category": "diagnosis",
+      "value": "ductal_carcinoma_in_situ",
+      "data_type": null
+    },
+    {
+      "field_name": "grade",
+      "category": "diagnosis",
+      "value": "III",
+      "data_type": null
+    },
+    {
+      "field_name": "stage",
+      "category": "diagnosis",
+      "value": "0",
+      "data_type": null
+    },
+    {
+      "field_name": "stage",
+      "category": "tnm_staging",
+      "value": "0",
+      "data_type": null
+    },
+    {
+      "field_name": "t",
+      "category": "tnm_staging",
+      "value": "Tis",
+      "data_type": null
+    },
+    {
+      "field_name": "n",
+      "category": "tnm_staging",
+      "value": "N0",
+      "data_type": null
+    },
+    {
+      "field_name": "m",
+      "category": "tnm_staging",
+      "value": "M0",
+      "data_type": null
+    },
+    {
+      "field_name": "clinical_tnm",
+      "category": "tnm_staging",
+      "value": "Stage 0 - Tis N0 M0",
+      "data_type": null
+    },
+    {
+      "field_name": "pathological_tnm",
+      "category": "tnm_staging",
+      "value": "Stage 0 - Tis N0 M0",
+      "data_type": null
+    },
+    {
+      "field_name": "er.status",
+      "category": "biomarkers",
+      "value": "positive",
+      "data_type": null
+    },
+    {
+      "field_name": "er.percentage",
+      "category": "biomarkers",
+      "value": 5.5,
+      "data_type": null
+    },
+    {
+      "field_name": "pr.status",
+      "category": "biomarkers",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "her2.status",
+      "category": "biomarkers",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "primary_site",
+      "category": "tumor_characteristics",
+      "value": "breast",
+      "data_type": null
+    },
+    {
+      "field_name": "location",
+      "category": "tumor_characteristics",
+      "value": "upper_outer_quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "size_cm",
+      "category": "tumor_characteristics",
+      "value": 7.0,
+      "data_type": null
+    },
+    {
+      "field_name": "dcis_present",
+      "category": "tumor_characteristics",
+      "value": true,
+      "data_type": null
+    },
+    {
+      "field_name": "lcis_present",
+      "category": "tumor_characteristics",
+      "value": true,
+      "data_type": null
+    },
+    {
+      "field_name": "lvi",
+      "category": "tumor_characteristics",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "margins",
+      "category": "tumor_characteristics",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "margin_distance_mm",
+      "category": "tumor_characteristics",
+      "value": 1,
+      "data_type": null
+    },
+    {
+      "field_name": "necrosis_present",
+      "category": "tumor_characteristics",
+      "value": true,
+      "data_type": null
+    },
+    {
+      "field_name": "nipple_involvement",
+      "category": "tumor_characteristics",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "skin_involvement",
+      "category": "tumor_characteristics",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].modality",
+      "category": "imaging_findings",
+      "value": "mammogram",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].finding_type",
+      "category": "imaging_findings",
+      "value": "primary_tumor",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].location",
+      "category": "imaging_findings",
+      "value": "left breast upper outer quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].size_cm",
+      "category": "imaging_findings",
+      "value": 7.0,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].birads",
+      "category": "imaging_findings",
+      "value": "4",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].description",
+      "category": "imaging_findings",
+      "value": "7.0 cm Lt breast upper outer quadrant calcification. Normal Rt breast.",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].modality",
+      "category": "imaging_findings",
+      "value": "mammogram",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].finding_type",
+      "category": "imaging_findings",
+      "value": "primary_tumor",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].location",
+      "category": "imaging_findings",
+      "value": "left breast upper, lower outer quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].dimensions_cm[0]",
+      "category": "imaging_findings",
+      "value": 6.0,
+      "data_type": null
+    },
+    {
+      "field_name": "[1].dimensions_cm[1]",
+      "category": "imaging_findings",
+      "value": 2.5,
+      "data_type": null
+    },
+    {
+      "field_name": "[1].description",
+      "category": "imaging_findings",
+      "value": "6.0*2.5 cm Lt breast upper, lower outer quadrant calcification. Lt breast upper outer quadrant calcification, 5.7 cm from nipple.",
+      "data_type": null
+    },
+    {
+      "field_name": "complaints[0].symptom",
+      "category": "clinical_presentation",
+      "value": "screen detected",
+      "data_type": null
+    },
+    {
+      "field_name": "brca1",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "brca2",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "palb2",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "chek2",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "tp53",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[0].gene",
+      "category": "genetic_testing",
+      "value": "ATM",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[0].result",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[1].gene",
+      "category": "genetic_testing",
+      "value": "CDH1",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[1].result",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[2].gene",
+      "category": "genetic_testing",
+      "value": "PTEN",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[2].result",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[3].gene",
+      "category": "genetic_testing",
+      "value": "RET",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[3].result",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[4].gene",
+      "category": "genetic_testing",
+      "value": "SMARCB1",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[4].result",
+      "category": "genetic_testing",
+      "value": "vus",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[4].variant",
+      "category": "genetic_testing",
+      "value": "c.528+5A>G",
+      "data_type": null
+    },
+    {
+      "field_name": "panel_name",
+      "category": "genetic_testing",
+      "value": "84 Gene Panel",
+      "data_type": null
+    },
+    {
+      "field_name": "menopausal_status",
+      "category": "reproductive_history",
+      "value": "postmenopausal",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].type",
+      "category": "treatment_history",
+      "value": "surgery",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].regimen",
+      "category": "treatment_history",
+      "value": "Bilateral Skin Sparing Mastectomy + Left Sentinel Lymph Node Biopsy + Bilateral Reconstruction",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].start_date",
+      "category": "treatment_history",
+      "value": "2023-02-07",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].status",
+      "category": "treatment_history",
+      "value": "completed",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].type",
+      "category": "treatment_history",
+      "value": "hormone_therapy",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].drug_names[0]",
+      "category": "treatment_history",
+      "value": "anastrozole",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].status",
+      "category": "treatment_history",
+      "value": "planned",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].description",
+      "category": "treatment_history",
+      "value": "Plan to treat with anastrozole for a total of five years",
+      "data_type": null
+    },
+    {
+      "field_name": "past_medical[0]",
+      "category": "medical_history",
+      "value": "hypothyroidism",
+      "data_type": null
+    },
+    {
+      "field_name": "cancer_history",
+      "category": "family_history",
+      "value": true,
+      "data_type": null
+    },
+    {
+      "field_name": "details[0].relation",
+      "category": "family_history",
+      "value": "mother",
+      "data_type": null
+    },
+    {
+      "field_name": "details[0].cancer_type",
+      "category": "family_history",
+      "value": "unknown",
+      "data_type": null
+    },
+    {
+      "field_name": "smoking",
+      "category": "social_history",
+      "value": "never",
+      "data_type": null
+    },
+    {
+      "field_name": "alcohol",
+      "category": "social_history",
+      "value": "current",
+      "data_type": null
+    },
+    {
+      "field_name": "code",
+      "category": "icd10",
+      "value": "C50.412",
+      "data_type": null
+    },
+    {
+      "field_name": "age",
+      "category": "demographics",
+      "value": 55,
+      "data_type": null
+    },
+    {
+      "field_name": "gender",
+      "category": "demographics",
+      "value": "female",
+      "data_type": null
+    },
+    {
+      "field_name": "primary_diagnosis",
+      "category": "diagnosis",
+      "value": "ductal_carcinoma_in_situ",
+      "data_type": null
+    },
+    {
+      "field_name": "laterality",
+      "category": "diagnosis",
+      "value": "left",
+      "data_type": null
+    },
+    {
+      "field_name": "histology",
+      "category": "diagnosis",
+      "value": "ductal_carcinoma_in_situ",
+      "data_type": null
+    },
+    {
+      "field_name": "grade",
+      "category": "diagnosis",
+      "value": "III",
+      "data_type": null
+    },
+    {
+      "field_name": "stage",
+      "category": "diagnosis",
+      "value": "0",
+      "data_type": null
+    },
+    {
+      "field_name": "stage",
+      "category": "tnm_staging",
+      "value": "0",
+      "data_type": null
+    },
+    {
+      "field_name": "t",
+      "category": "tnm_staging",
+      "value": "Tis",
+      "data_type": null
+    },
+    {
+      "field_name": "n",
+      "category": "tnm_staging",
+      "value": "N0",
+      "data_type": null
+    },
+    {
+      "field_name": "m",
+      "category": "tnm_staging",
+      "value": "M0",
+      "data_type": null
+    },
+    {
+      "field_name": "clinical_tnm",
+      "category": "tnm_staging",
+      "value": "Tis N0 M0",
+      "data_type": null
+    },
+    {
+      "field_name": "pathological_tnm",
+      "category": "tnm_staging",
+      "value": "Tis N0 M0",
+      "data_type": null
+    },
+    {
+      "field_name": "er.status",
+      "category": "biomarkers",
+      "value": "positive",
+      "data_type": null
+    },
+    {
+      "field_name": "er.percentage",
+      "category": "biomarkers",
+      "value": 5,
+      "data_type": null
+    },
+    {
+      "field_name": "pr.status",
+      "category": "biomarkers",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "pr.percentage",
+      "category": "biomarkers",
+      "value": 0,
+      "data_type": null
+    },
+    {
+      "field_name": "her2.status",
+      "category": "biomarkers",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "primary_site",
+      "category": "tumor_characteristics",
+      "value": "breast",
+      "data_type": null
+    },
+    {
+      "field_name": "location",
+      "category": "tumor_characteristics",
+      "value": "upper_outer_quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "size_cm",
+      "category": "tumor_characteristics",
+      "value": 7.0,
+      "data_type": null
+    },
+    {
+      "field_name": "dcis_present",
+      "category": "tumor_characteristics",
+      "value": true,
+      "data_type": null
+    },
+    {
+      "field_name": "lcis_present",
+      "category": "tumor_characteristics",
+      "value": true,
+      "data_type": null
+    },
+    {
+      "field_name": "lvi",
+      "category": "tumor_characteristics",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "margins",
+      "category": "tumor_characteristics",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "margin_distance_mm",
+      "category": "tumor_characteristics",
+      "value": 1,
+      "data_type": null
+    },
+    {
+      "field_name": "necrosis_present",
+      "category": "tumor_characteristics",
+      "value": true,
+      "data_type": null
+    },
+    {
+      "field_name": "nipple_involvement",
+      "category": "tumor_characteristics",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "skin_involvement",
+      "category": "tumor_characteristics",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].modality",
+      "category": "imaging_findings",
+      "value": "mammogram",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].finding_type",
+      "category": "imaging_findings",
+      "value": "primary_tumor",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].location",
+      "category": "imaging_findings",
+      "value": "left breast upper outer quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].size_cm",
+      "category": "imaging_findings",
+      "value": 7.0,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].birads",
+      "category": "imaging_findings",
+      "value": "IV",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].description",
+      "category": "imaging_findings",
+      "value": "7.0 cm Lt breast upper outer quadrant calcification. Normal Rt breast.",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].modality",
+      "category": "imaging_findings",
+      "value": "mammogram",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].finding_type",
+      "category": "imaging_findings",
+      "value": "primary_tumor",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].location",
+      "category": "imaging_findings",
+      "value": "left breast upper, lower outer quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].dimensions_cm[0]",
+      "category": "imaging_findings",
+      "value": 6.0,
+      "data_type": null
+    },
+    {
+      "field_name": "[1].dimensions_cm[1]",
+      "category": "imaging_findings",
+      "value": 2.5,
+      "data_type": null
+    },
+    {
+      "field_name": "[1].description",
+      "category": "imaging_findings",
+      "value": "6.0*2.5 cm Lt breast upper, lower outer quadrant calcification. Lt breast upper outer quadrant calcification, 5.7 cm from nipple.",
+      "data_type": null
+    },
+    {
+      "field_name": "complaints[0].symptom",
+      "category": "clinical_presentation",
+      "value": "screen detected",
+      "data_type": null
+    },
+    {
+      "field_name": "ecog",
+      "category": "clinical_presentation",
+      "value": 0,
+      "data_type": null
+    },
+    {
+      "field_name": "brca1",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "brca2",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "palb2",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "chek2",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "tp53",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[0].gene",
+      "category": "genetic_testing",
+      "value": "ATM",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[0].result",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[1].gene",
+      "category": "genetic_testing",
+      "value": "CDH1",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[1].result",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[2].gene",
+      "category": "genetic_testing",
+      "value": "PTEN",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[2].result",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[3].gene",
+      "category": "genetic_testing",
+      "value": "RET",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[3].result",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[4].gene",
+      "category": "genetic_testing",
+      "value": "SMARCB1",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[4].result",
+      "category": "genetic_testing",
+      "value": "vus",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[4].variant",
+      "category": "genetic_testing",
+      "value": "c.528+5A>G",
+      "data_type": null
+    },
+    {
+      "field_name": "panel_name",
+      "category": "genetic_testing",
+      "value": "84 Gene Panel",
+      "data_type": null
+    },
+    {
+      "field_name": "menopausal_status",
+      "category": "reproductive_history",
+      "value": "postmenopausal",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].type",
+      "category": "treatment_history",
+      "value": "surgery",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].regimen",
+      "category": "treatment_history",
+      "value": "Bilateral Skin Sparing Mastectomy + Left Sentinel Lymph Node Biopsy + Bilateral Reconstruction",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].start_date",
+      "category": "treatment_history",
+      "value": "2023-02-07",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].status",
+      "category": "treatment_history",
+      "value": "completed",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].type",
+      "category": "treatment_history",
+      "value": "hormone_therapy",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].drug_names[0]",
+      "category": "treatment_history",
+      "value": "anastrozole",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].status",
+      "category": "treatment_history",
+      "value": "planned",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].description",
+      "category": "treatment_history",
+      "value": "Five years of anastrozole planned",
+      "data_type": null
+    },
+    {
+      "field_name": "past_medical[0]",
+      "category": "medical_history",
+      "value": "hypothyroidism",
+      "data_type": null
+    },
+    {
+      "field_name": "cancer_history",
+      "category": "family_history",
+      "value": true,
+      "data_type": null
+    },
+    {
+      "field_name": "details[0].relation",
+      "category": "family_history",
+      "value": "mother",
+      "data_type": null
+    },
+    {
+      "field_name": "details[0].cancer_type",
+      "category": "family_history",
+      "value": "unknown",
+      "data_type": null
+    },
+    {
+      "field_name": "smoking",
+      "category": "social_history",
+      "value": "never",
+      "data_type": null
+    },
+    {
+      "field_name": "alcohol",
+      "category": "social_history",
+      "value": "current",
+      "data_type": null
+    },
+    {
+      "field_name": "code",
+      "category": "icd10",
+      "value": "C50.412",
+      "data_type": null
+    }
+  ],
+  "65697": [
+    {
+      "field_name": "age",
+      "category": "demographics",
+      "value": 51,
+      "data_type": null
+    },
+    {
+      "field_name": "gender",
+      "category": "demographics",
+      "value": "female",
+      "data_type": null
+    },
+    {
+      "field_name": "primary_diagnosis",
+      "category": "diagnosis",
+      "value": "Early Breast Cancer",
+      "data_type": null
+    },
+    {
+      "field_name": "laterality",
+      "category": "diagnosis",
+      "value": "left",
+      "data_type": null
+    },
+    {
+      "field_name": "histology",
+      "category": "diagnosis",
+      "value": "ductal_carcinoma_in_situ",
+      "data_type": null
+    },
+    {
+      "field_name": "grade",
+      "category": "diagnosis",
+      "value": "II-III",
+      "data_type": null
+    },
+    {
+      "field_name": "stage",
+      "category": "diagnosis",
+      "value": "I",
+      "data_type": null
+    },
+    {
+      "field_name": "stage",
+      "category": "tnm_staging",
+      "value": "I",
+      "data_type": null
+    },
+    {
+      "field_name": "t",
+      "category": "tnm_staging",
+      "value": "T1",
+      "data_type": null
+    },
+    {
+      "field_name": "n",
+      "category": "tnm_staging",
+      "value": "N0",
+      "data_type": null
+    },
+    {
+      "field_name": "m",
+      "category": "tnm_staging",
+      "value": "M0",
+      "data_type": null
+    },
+    {
+      "field_name": "pathological_tnm",
+      "category": "tnm_staging",
+      "value": "T1 N0 M0",
+      "data_type": null
+    },
+    {
+      "field_name": "er.status",
+      "category": "biomarkers",
+      "value": "positive",
+      "data_type": null
+    },
+    {
+      "field_name": "er.percentage",
+      "category": "biomarkers",
+      "value": 85.5,
+      "data_type": null
+    },
+    {
+      "field_name": "pr.status",
+      "category": "biomarkers",
+      "value": "positive",
+      "data_type": null
+    },
+    {
+      "field_name": "pr.percentage",
+      "category": "biomarkers",
+      "value": 0.5,
+      "data_type": null
+    },
+    {
+      "field_name": "brca_tumor",
+      "category": "biomarkers",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "primary_site",
+      "category": "tumor_characteristics",
+      "value": "breast",
+      "data_type": null
+    },
+    {
+      "field_name": "location",
+      "category": "tumor_characteristics",
+      "value": "left breast",
+      "data_type": null
+    },
+    {
+      "field_name": "dimensions_cm[0]",
+      "category": "tumor_characteristics",
+      "value": 9.0,
+      "data_type": null
+    },
+    {
+      "field_name": "dimensions_cm[1]",
+      "category": "tumor_characteristics",
+      "value": 8.3,
+      "data_type": null
+    },
+    {
+      "field_name": "dimensions_cm[2]",
+      "category": "tumor_characteristics",
+      "value": 6.9,
+      "data_type": null
+    },
+    {
+      "field_name": "necrosis_present",
+      "category": "tumor_characteristics",
+      "value": true,
+      "data_type": null
+    },
+    {
+      "field_name": "focality",
+      "category": "tumor_characteristics",
+      "value": "unifocal",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].modality",
+      "category": "imaging_findings",
+      "value": "mammogram",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].finding_type",
+      "category": "imaging_findings",
+      "value": "primary_tumor",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].location",
+      "category": "imaging_findings",
+      "value": "left breast",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].dimensions_cm[0]",
+      "category": "imaging_findings",
+      "value": 9.0,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].dimensions_cm[1]",
+      "category": "imaging_findings",
+      "value": 8.3,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].dimensions_cm[2]",
+      "category": "imaging_findings",
+      "value": 6.9,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].birads",
+      "category": "imaging_findings",
+      "value": "4",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].description",
+      "category": "imaging_findings",
+      "value": "anterior, posterior depth calcification with microcalcification",
+      "data_type": null
+    },
+    {
+      "field_name": "complaints[0].symptom",
+      "category": "clinical_presentation",
+      "value": "screen detected",
+      "data_type": null
+    },
+    {
+      "field_name": "ecog",
+      "category": "clinical_presentation",
+      "value": 0,
+      "data_type": null
+    },
+    {
+      "field_name": "brca1",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "brca2",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "menopausal_status",
+      "category": "reproductive_history",
+      "value": "postmenopausal",
+      "data_type": null
+    },
+    {
+      "field_name": "gravida",
+      "category": "reproductive_history",
+      "value": 2,
+      "data_type": null
+    },
+    {
+      "field_name": "para",
+      "category": "reproductive_history",
+      "value": 2,
+      "data_type": null
+    },
+    {
+      "field_name": "hrt_use",
+      "category": "reproductive_history",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].type",
+      "category": "treatment_history",
+      "value": "surgery",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].regimen",
+      "category": "treatment_history",
+      "value": "Bilateral Mastectomy/Sentinel Lymph Node(s) Biopsy",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].start_date",
+      "category": "treatment_history",
+      "value": "2024-03",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].status",
+      "category": "treatment_history",
+      "value": "completed",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].type",
+      "category": "treatment_history",
+      "value": "surgery",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].regimen",
+      "category": "treatment_history",
+      "value": "Bilateral Breast Debridement + Bilateral Implant Removal",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].start_date",
+      "category": "treatment_history",
+      "value": "2024-04-19",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].status",
+      "category": "treatment_history",
+      "value": "completed",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].type",
+      "category": "treatment_history",
+      "value": "hormone_therapy",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].regimen",
+      "category": "treatment_history",
+      "value": "Tamoxifen",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].drug_names[0]",
+      "category": "treatment_history",
+      "value": "Tamoxifen",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].dose",
+      "category": "treatment_history",
+      "value": "20",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].start_date",
+      "category": "treatment_history",
+      "value": "2024-04-16",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].status",
+      "category": "treatment_history",
+      "value": "ongoing",
+      "data_type": null
+    },
+    {
+      "field_name": "cancer_history",
+      "category": "family_history",
+      "value": true,
+      "data_type": null
+    },
+    {
+      "field_name": "details[0].relation",
+      "category": "family_history",
+      "value": "unknown relative",
+      "data_type": null
+    },
+    {
+      "field_name": "details[0].cancer_type",
+      "category": "family_history",
+      "value": "prostate",
+      "data_type": null
+    },
+    {
+      "field_name": "smoking",
+      "category": "social_history",
+      "value": "never",
+      "data_type": null
+    },
+    {
+      "field_name": "alcohol",
+      "category": "social_history",
+      "value": "never",
+      "data_type": null
+    },
+    {
+      "field_name": "code",
+      "category": "icd10",
+      "value": "D05.12",
+      "data_type": null
+    }
+  ],
+  "69083": [
+    {
+      "field_name": "age",
+      "category": "demographics",
+      "value": 37,
+      "data_type": null
+    },
+    {
+      "field_name": "gender",
+      "category": "demographics",
+      "value": "female",
+      "data_type": null
+    },
+    {
+      "field_name": "primary_diagnosis",
+      "category": "diagnosis",
+      "value": "Early Breast Cancer",
+      "data_type": null
+    },
+    {
+      "field_name": "laterality",
+      "category": "diagnosis",
+      "value": "left",
+      "data_type": null
+    },
+    {
+      "field_name": "histology",
+      "category": "diagnosis",
+      "value": "ductal_carcinoma_in_situ",
+      "data_type": null
+    },
+    {
+      "field_name": "grade",
+      "category": "diagnosis",
+      "value": "II",
+      "data_type": null
+    },
+    {
+      "field_name": "stage",
+      "category": "diagnosis",
+      "value": "0",
+      "data_type": null
+    },
+    {
+      "field_name": "stage",
+      "category": "tnm_staging",
+      "value": "0",
+      "data_type": null
+    },
+    {
+      "field_name": "t",
+      "category": "tnm_staging",
+      "value": "Tis",
+      "data_type": null
+    },
+    {
+      "field_name": "n",
+      "category": "tnm_staging",
+      "value": "N0",
+      "data_type": null
+    },
+    {
+      "field_name": "m",
+      "category": "tnm_staging",
+      "value": "Mx",
+      "data_type": null
+    },
+    {
+      "field_name": "pathological_tnm",
+      "category": "tnm_staging",
+      "value": "Tis N0 Mx",
+      "data_type": null
+    },
+    {
+      "field_name": "er.status",
+      "category": "biomarkers",
+      "value": "positive",
+      "data_type": null
+    },
+    {
+      "field_name": "er.percentage",
+      "category": "biomarkers",
+      "value": 99,
+      "data_type": null
+    },
+    {
+      "field_name": "pr.status",
+      "category": "biomarkers",
+      "value": "positive",
+      "data_type": null
+    },
+    {
+      "field_name": "pr.percentage",
+      "category": "biomarkers",
+      "value": 56,
+      "data_type": null
+    },
+    {
+      "field_name": "her2.status",
+      "category": "biomarkers",
+      "value": "not_assessed",
+      "data_type": null
+    },
+    {
+      "field_name": "primary_site",
+      "category": "tumor_characteristics",
+      "value": "breast",
+      "data_type": null
+    },
+    {
+      "field_name": "location",
+      "category": "tumor_characteristics",
+      "value": "lower_inner_quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "size_cm",
+      "category": "tumor_characteristics",
+      "value": 4.3,
+      "data_type": null
+    },
+    {
+      "field_name": "dcis_present",
+      "category": "tumor_characteristics",
+      "value": true,
+      "data_type": null
+    },
+    {
+      "field_name": "lvi",
+      "category": "tumor_characteristics",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "margins",
+      "category": "tumor_characteristics",
+      "value": "close",
+      "data_type": null
+    },
+    {
+      "field_name": "margin_distance_mm",
+      "category": "tumor_characteristics",
+      "value": 1,
+      "data_type": null
+    },
+    {
+      "field_name": "necrosis_present",
+      "category": "tumor_characteristics",
+      "value": true,
+      "data_type": null
+    },
+    {
+      "field_name": "nipple_involvement",
+      "category": "tumor_characteristics",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "skin_involvement",
+      "category": "tumor_characteristics",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "calcifications_present",
+      "category": "tumor_characteristics",
+      "value": true,
+      "data_type": null
+    },
+    {
+      "field_name": "additional_tumors[0].tumor_number",
+      "category": "tumor_characteristics",
+      "value": 2,
+      "data_type": null
+    },
+    {
+      "field_name": "additional_tumors[0].site",
+      "category": "tumor_characteristics",
+      "value": "left breast",
+      "data_type": null
+    },
+    {
+      "field_name": "additional_tumors[0].location",
+      "category": "tumor_characteristics",
+      "value": "upper_inner_quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "additional_tumors[0].size_cm",
+      "category": "tumor_characteristics",
+      "value": 0.7,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].modality",
+      "category": "imaging_findings",
+      "value": "mri",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].finding_type",
+      "category": "imaging_findings",
+      "value": "primary_tumor",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].location",
+      "category": "imaging_findings",
+      "value": "left breast lower inner quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].size_cm",
+      "category": "imaging_findings",
+      "value": 5.6,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].description",
+      "category": "imaging_findings",
+      "value": "middle to posterior depth enhancement; extension of proteinaceous/hemorrhagic duct ectasia to nipple",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].modality",
+      "category": "imaging_findings",
+      "value": "mri",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].finding_type",
+      "category": "imaging_findings",
+      "value": "other",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].location",
+      "category": "imaging_findings",
+      "value": "left breast upper inner quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].size_cm",
+      "category": "imaging_findings",
+      "value": 0.7,
+      "data_type": null
+    },
+    {
+      "field_name": "[1].description",
+      "category": "imaging_findings",
+      "value": "posterior depth lesion",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].modality",
+      "category": "imaging_findings",
+      "value": "mammogram",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].finding_type",
+      "category": "imaging_findings",
+      "value": "other",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].location",
+      "category": "imaging_findings",
+      "value": "left breast posterior lower inner quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].description",
+      "category": "imaging_findings",
+      "value": "calcifications",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].birads",
+      "category": "imaging_findings",
+      "value": "IV",
+      "data_type": null
+    },
+    {
+      "field_name": "complaints[0].symptom",
+      "category": "clinical_presentation",
+      "value": "breast pain",
+      "data_type": null
+    },
+    {
+      "field_name": "complaints[0].laterality",
+      "category": "clinical_presentation",
+      "value": "left",
+      "data_type": null
+    },
+    {
+      "field_name": "complaints[1].symptom",
+      "category": "clinical_presentation",
+      "value": "bloody nipple discharge",
+      "data_type": null
+    },
+    {
+      "field_name": "ecog",
+      "category": "clinical_presentation",
+      "value": 0,
+      "data_type": null
+    },
+    {
+      "field_name": "cbc",
+      "category": "laboratory",
+      "value": "wnl",
+      "data_type": null
+    },
+    {
+      "field_name": "brca1",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "brca2",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "palb2",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "chek2",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "atr",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "tp53",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[0].gene",
+      "category": "genetic_testing",
+      "value": "ATM",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[0].result",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[1].gene",
+      "category": "genetic_testing",
+      "value": "CDH1",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[1].result",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[2].gene",
+      "category": "genetic_testing",
+      "value": "PTEN",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[2].result",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "panel_name",
+      "category": "genetic_testing",
+      "value": "70 Gene Panel",
+      "data_type": null
+    },
+    {
+      "field_name": "msi",
+      "category": "genetic_testing",
+      "value": "stable",
+      "data_type": null
+    },
+    {
+      "field_name": "menopausal_status",
+      "category": "reproductive_history",
+      "value": "premenopausal",
+      "data_type": null
+    },
+    {
+      "field_name": "gravida",
+      "category": "reproductive_history",
+      "value": 0,
+      "data_type": null
+    },
+    {
+      "field_name": "para",
+      "category": "reproductive_history",
+      "value": 0,
+      "data_type": null
+    },
+    {
+      "field_name": "hrt_use",
+      "category": "reproductive_history",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].type",
+      "category": "treatment_history",
+      "value": "hormone_therapy",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].regimen",
+      "category": "treatment_history",
+      "value": "Letrozole/Leuprolide",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].drug_names[0]",
+      "category": "treatment_history",
+      "value": "Letrozole",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].drug_names[1]",
+      "category": "treatment_history",
+      "value": "Leuprolide",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].start_date",
+      "category": "treatment_history",
+      "value": "2024-05",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].end_date",
+      "category": "treatment_history",
+      "value": "2024-06",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].status",
+      "category": "treatment_history",
+      "value": "completed",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].dose",
+      "category": "treatment_history",
+      "value": "2.5 mg (Letrozole)",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].type",
+      "category": "treatment_history",
+      "value": "surgery",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].regimen",
+      "category": "treatment_history",
+      "value": "Skin Sparing Left Breast Mastectomy + Left Axillary Lymph Node Dissection + Prophylactic Skin Sparing Right Breast Mastectomy + Bilateral Breast Reconstruction",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].start_date",
+      "category": "treatment_history",
+      "value": "2024-06-26",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].status",
+      "category": "treatment_history",
+      "value": "completed",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].lymph_nodes_positive",
+      "category": "treatment_history",
+      "value": 0,
+      "data_type": null
+    },
+    {
+      "field_name": "[1].lymph_nodes_resected",
+      "category": "treatment_history",
+      "value": 2,
+      "data_type": null
+    },
+    {
+      "field_name": "[2].type",
+      "category": "treatment_history",
+      "value": "hormone_therapy",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].regimen",
+      "category": "treatment_history",
+      "value": "Tamoxifen",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].drug_names[0]",
+      "category": "treatment_history",
+      "value": "Tamoxifen",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].start_date",
+      "category": "treatment_history",
+      "value": "2024-07",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].status",
+      "category": "treatment_history",
+      "value": "planned",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].duration",
+      "category": "treatment_history",
+      "value": "5 years",
+      "data_type": null
+    },
+    {
+      "field_name": "cancer_history",
+      "category": "family_history",
+      "value": true,
+      "data_type": null
+    },
+    {
+      "field_name": "details[0].relation",
+      "category": "family_history",
+      "value": "father",
+      "data_type": null
+    },
+    {
+      "field_name": "details[0].cancer_type",
+      "category": "family_history",
+      "value": "laryngeal",
+      "data_type": null
+    },
+    {
+      "field_name": "details[1].relation",
+      "category": "family_history",
+      "value": "maternal grandfather",
+      "data_type": null
+    },
+    {
+      "field_name": "details[1].cancer_type",
+      "category": "family_history",
+      "value": "non-hodgkin lymphoma",
+      "data_type": null
+    },
+    {
+      "field_name": "details[2].relation",
+      "category": "family_history",
+      "value": "paternal great aunt",
+      "data_type": null
+    },
+    {
+      "field_name": "details[2].cancer_type",
+      "category": "family_history",
+      "value": "breast",
+      "data_type": null
+    },
+    {
+      "field_name": "first_degree_breast_cancer",
+      "category": "family_history",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "smoking",
+      "category": "social_history",
+      "value": "never",
+      "data_type": null
+    },
+    {
+      "field_name": "alcohol",
+      "category": "social_history",
+      "value": "current",
+      "data_type": null
+    },
+    {
+      "field_name": "alcohol_units_per_week",
+      "category": "social_history",
+      "value": 1.5,
+      "data_type": null
+    },
+    {
+      "field_name": "drug_use",
+      "category": "social_history",
+      "value": "never",
+      "data_type": null
+    },
+    {
+      "field_name": "code",
+      "category": "icd10",
+      "value": "C50.312",
+      "data_type": null
+    },
+    {
+      "field_name": "diagnosis_made_by",
+      "category": "clinical_notes",
+      "value": "Germline Testing - Blood",
+      "data_type": null
+    },
+    {
+      "field_name": "surgical_oncology_note",
+      "category": "clinical_notes",
+      "value": "She saw a surgical oncologist at Piedmont who recommended a bilateral mastectomy, however, she would like a second opinion . . . Discussed left partial mastectomy followed by whole breast radiation therapy versus left mastectomy sentinel node biopsy. We also mentioned the possibility of a contralateral prophylactic mastectomy.",
+      "data_type": null
+    },
+    {
+      "field_name": "mskcc_second_opinion_surgical_oncology",
+      "category": "clinical_notes",
+      "value": "Surgical options include mastectomy (with or without reconstruction) and breast-conserving treatment (consisting of lumpectomy and radiation) . . . axillary staging may be warranted. Further axillary surgery may be indicated and depends on pathology results. Radiation may be recommended after surgery depending on the extent of disease in her breast and lymph nodes.",
+      "data_type": null
+    },
+    {
+      "field_name": "patient_note",
+      "category": "clinical_notes",
+      "value": "Dr. Rizzo said no radiation or chemotherapy is required based on these results, which is great to hear, but I want to be extra sure. The lymph node that was removed was negative which is great. The one thing that is giving me minor cause for concern is around the margins. The report says \"all margins negative for DCIS\" but then on \"distance from DCIS to closest margin\" it says less than 1 mm for posterior and inferior. I guess the question is, the margin is negative, but some cells were found right on the other side of the margin? I guess the line has to be drawn somewhere so as long as all margins are negative even though its close its ok? Given the microcalcifications I just want to be sure that there isn't a higher risk due to how close it is where radiation would have a benefit. Obviously do not want her to go through radiation of not necessary, but would love that second opinion here from the MSK team.",
+      "data_type": null
+    }
+  ],
+  "69571": [
+    {
+      "field_name": "age",
+      "category": "demographics",
+      "value": 52,
+      "data_type": null
+    },
+    {
+      "field_name": "gender",
+      "category": "demographics",
+      "value": "female",
+      "data_type": null
+    },
+    {
+      "field_name": "primary_diagnosis",
+      "category": "diagnosis",
+      "value": "ductal_carcinoma_in_situ",
+      "data_type": null
+    },
+    {
+      "field_name": "laterality",
+      "category": "diagnosis",
+      "value": "left",
+      "data_type": null
+    },
+    {
+      "field_name": "histology",
+      "category": "diagnosis",
+      "value": "ductal_carcinoma_in_situ",
+      "data_type": null
+    },
+    {
+      "field_name": "grade",
+      "category": "diagnosis",
+      "value": "I-II",
+      "data_type": null
+    },
+    {
+      "field_name": "stage",
+      "category": "diagnosis",
+      "value": "0",
+      "data_type": null
+    },
+    {
+      "field_name": "stage",
+      "category": "tnm_staging",
+      "value": "0",
+      "data_type": null
+    },
+    {
+      "field_name": "t",
+      "category": "tnm_staging",
+      "value": "Tis",
+      "data_type": null
+    },
+    {
+      "field_name": "n",
+      "category": "tnm_staging",
+      "value": "Nx",
+      "data_type": null
+    },
+    {
+      "field_name": "m",
+      "category": "tnm_staging",
+      "value": "Mx",
+      "data_type": null
+    },
+    {
+      "field_name": "pathological_tnm",
+      "category": "tnm_staging",
+      "value": "Tis Nx Mx",
+      "data_type": null
+    },
+    {
+      "field_name": "er.status",
+      "category": "biomarkers",
+      "value": "positive",
+      "data_type": null
+    },
+    {
+      "field_name": "er.percentage",
+      "category": "biomarkers",
+      "value": 99,
+      "data_type": null
+    },
+    {
+      "field_name": "pr.status",
+      "category": "biomarkers",
+      "value": "positive",
+      "data_type": null
+    },
+    {
+      "field_name": "pr.percentage",
+      "category": "biomarkers",
+      "value": 15,
+      "data_type": null
+    },
+    {
+      "field_name": "primary_site",
+      "category": "tumor_characteristics",
+      "value": "breast",
+      "data_type": null
+    },
+    {
+      "field_name": "location",
+      "category": "tumor_characteristics",
+      "value": "upper_inner_quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "size_cm",
+      "category": "tumor_characteristics",
+      "value": 1.2,
+      "data_type": null
+    },
+    {
+      "field_name": "margins",
+      "category": "tumor_characteristics",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "necrosis_present",
+      "category": "tumor_characteristics",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].modality",
+      "category": "imaging_findings",
+      "value": "mammogram",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].finding_type",
+      "category": "imaging_findings",
+      "value": "primary_tumor",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].location",
+      "category": "imaging_findings",
+      "value": "left upper inner quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].birads",
+      "category": "imaging_findings",
+      "value": "III",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].modality",
+      "category": "imaging_findings",
+      "value": "ultrasound",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].finding_type",
+      "category": "imaging_findings",
+      "value": "primary_tumor",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].location",
+      "category": "imaging_findings",
+      "value": "left upper inner quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].dimensions_cm[0]",
+      "category": "imaging_findings",
+      "value": 3.7,
+      "data_type": null
+    },
+    {
+      "field_name": "[1].dimensions_cm[1]",
+      "category": "imaging_findings",
+      "value": 3.6,
+      "data_type": null
+    },
+    {
+      "field_name": "[1].dimensions_cm[2]",
+      "category": "imaging_findings",
+      "value": 2.5,
+      "data_type": null
+    },
+    {
+      "field_name": "[1].description",
+      "category": "imaging_findings",
+      "value": "8.0 cm from nipple",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].modality",
+      "category": "imaging_findings",
+      "value": "mri",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].finding_type",
+      "category": "imaging_findings",
+      "value": "primary_tumor",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].location",
+      "category": "imaging_findings",
+      "value": "left upper inner quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].size_cm",
+      "category": "imaging_findings",
+      "value": 1.0,
+      "data_type": null
+    },
+    {
+      "field_name": "[2].extension[0]",
+      "category": "imaging_findings",
+      "value": "pectoralis muscle",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].description",
+      "category": "imaging_findings",
+      "value": "Subthreshold lesion; postsurgical change; enhancement most likely reflects evolving fat necrosis and postsurgical change in the setting of negative margins",
+      "data_type": null
+    },
+    {
+      "field_name": "complaints[0].symptom",
+      "category": "clinical_presentation",
+      "value": "breast lump",
+      "data_type": null
+    },
+    {
+      "field_name": "complaints[0].laterality",
+      "category": "clinical_presentation",
+      "value": "left",
+      "data_type": null
+    },
+    {
+      "field_name": "brca1",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "brca2",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "palb2",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "chek2",
+      "category": "genetic_testing",
+      "value": "positive",
+      "data_type": null
+    },
+    {
+      "field_name": "tp53",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[0].gene",
+      "category": "genetic_testing",
+      "value": "chek2",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[0].result",
+      "category": "genetic_testing",
+      "value": "positive",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[0].variant",
+      "category": "genetic_testing",
+      "value": "p.Ile221Met, Exon 5",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[1].gene",
+      "category": "genetic_testing",
+      "value": "atm",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[1].result",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[2].gene",
+      "category": "genetic_testing",
+      "value": "cdh1",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[2].result",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[3].gene",
+      "category": "genetic_testing",
+      "value": "cdkn2a",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[3].result",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[4].gene",
+      "category": "genetic_testing",
+      "value": "mlh1",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[4].result",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[5].gene",
+      "category": "genetic_testing",
+      "value": "msh2",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[5].result",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[6].gene",
+      "category": "genetic_testing",
+      "value": "msh6",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[6].result",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[7].gene",
+      "category": "genetic_testing",
+      "value": "pms2",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[7].result",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[8].gene",
+      "category": "genetic_testing",
+      "value": "pten",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[8].result",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "panel_name",
+      "category": "genetic_testing",
+      "value": "70 Gene Panel",
+      "data_type": null
+    },
+    {
+      "field_name": "menopausal_status",
+      "category": "reproductive_history",
+      "value": "premenopausal",
+      "data_type": null
+    },
+    {
+      "field_name": "gravida",
+      "category": "reproductive_history",
+      "value": 2,
+      "data_type": null
+    },
+    {
+      "field_name": "para",
+      "category": "reproductive_history",
+      "value": 2,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].type",
+      "category": "treatment_history",
+      "value": "surgery",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].regimen",
+      "category": "treatment_history",
+      "value": "left breast excisional biopsy",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].start_date",
+      "category": "treatment_history",
+      "value": "2024-05-15",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].status",
+      "category": "treatment_history",
+      "value": "completed",
+      "data_type": null
+    },
+    {
+      "field_name": "past_surgical[0]",
+      "category": "medical_history",
+      "value": "ankle ligament reconstruction",
+      "data_type": null
+    },
+    {
+      "field_name": "cancer_history",
+      "category": "family_history",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "details[0].relation",
+      "category": "family_history",
+      "value": "father",
+      "data_type": null
+    },
+    {
+      "field_name": "details[0].cancer_type",
+      "category": "family_history",
+      "value": "hypertension, stroke",
+      "data_type": null
+    },
+    {
+      "field_name": "details[1].relation",
+      "category": "family_history",
+      "value": "brother",
+      "data_type": null
+    },
+    {
+      "field_name": "details[1].cancer_type",
+      "category": "family_history",
+      "value": "stroke",
+      "data_type": null
+    },
+    {
+      "field_name": "first_degree_breast_cancer",
+      "category": "family_history",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "first_degree_ovarian_cancer",
+      "category": "family_history",
+      "value": false,
+      "data_type": null
+    },
+    {
+      "field_name": "smoking",
+      "category": "social_history",
+      "value": "never",
+      "data_type": null
+    },
+    {
+      "field_name": "alcohol",
+      "category": "social_history",
+      "value": "current",
+      "data_type": null
+    },
+    {
+      "field_name": "code",
+      "category": "icd10",
+      "value": "D05.12",
+      "data_type": null
+    }
+  ],
+  "76223": [
+    {
+      "field_name": "age",
+      "category": "demographics",
+      "value": 41,
+      "data_type": null
+    },
+    {
+      "field_name": "gender",
+      "category": "demographics",
+      "value": "female",
+      "data_type": null
+    },
+    {
+      "field_name": "primary_diagnosis",
+      "category": "diagnosis",
+      "value": "ductal_carcinoma_in_situ",
+      "data_type": null
+    },
+    {
+      "field_name": "laterality",
+      "category": "diagnosis",
+      "value": "left",
+      "data_type": null
+    },
+    {
+      "field_name": "histology",
+      "category": "diagnosis",
+      "value": "ductal_carcinoma_in_situ",
+      "data_type": null
+    },
+    {
+      "field_name": "grade",
+      "category": "diagnosis",
+      "value": "II",
+      "data_type": null
+    },
+    {
+      "field_name": "stage",
+      "category": "diagnosis",
+      "value": "0",
+      "data_type": null
+    },
+    {
+      "field_name": "stage",
+      "category": "tnm_staging",
+      "value": "0",
+      "data_type": null
+    },
+    {
+      "field_name": "t",
+      "category": "tnm_staging",
+      "value": "Tis",
+      "data_type": null
+    },
+    {
+      "field_name": "n",
+      "category": "tnm_staging",
+      "value": "N0",
+      "data_type": null
+    },
+    {
+      "field_name": "m",
+      "category": "tnm_staging",
+      "value": "Mx",
+      "data_type": null
+    },
+    {
+      "field_name": "pathological_tnm",
+      "category": "tnm_staging",
+      "value": "Stage 0 - Tis N0 Mx",
+      "data_type": null
+    },
+    {
+      "field_name": "er.status",
+      "category": "biomarkers",
+      "value": "positive",
+      "data_type": null
+    },
+    {
+      "field_name": "er.percentage",
+      "category": "biomarkers",
+      "value": 95,
+      "data_type": null
+    },
+    {
+      "field_name": "pr.status",
+      "category": "biomarkers",
+      "value": "positive",
+      "data_type": null
+    },
+    {
+      "field_name": "pr.percentage",
+      "category": "biomarkers",
+      "value": 50,
+      "data_type": null
+    },
+    {
+      "field_name": "primary_site",
+      "category": "tumor_characteristics",
+      "value": "breast",
+      "data_type": null
+    },
+    {
+      "field_name": "location",
+      "category": "tumor_characteristics",
+      "value": "upper_outer_quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "size_cm",
+      "category": "tumor_characteristics",
+      "value": 8.8,
+      "data_type": null
+    },
+    {
+      "field_name": "margins",
+      "category": "tumor_characteristics",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "pathological_tumor_site",
+      "category": "tumor_characteristics",
+      "value": "left breast upper and lower outer quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "biopsy_site",
+      "category": "tumor_characteristics",
+      "value": "anterior upper outer quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "lymph_nodes_positive",
+      "category": "tumor_characteristics",
+      "value": 0,
+      "data_type": null
+    },
+    {
+      "field_name": "lymph_nodes_resected",
+      "category": "tumor_characteristics",
+      "value": 5,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].modality",
+      "category": "imaging_findings",
+      "value": "mammogram",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].finding_type",
+      "category": "imaging_findings",
+      "value": "primary_tumor",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].location",
+      "category": "imaging_findings",
+      "value": "left breast outer quadrant",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].size_cm",
+      "category": "imaging_findings",
+      "value": 9.4,
+      "data_type": null
+    },
+    {
+      "field_name": "[0].description",
+      "category": "imaging_findings",
+      "value": "pleomorphic calcification",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].birads",
+      "category": "imaging_findings",
+      "value": "II",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].modality",
+      "category": "imaging_findings",
+      "value": "mri",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].finding_type",
+      "category": "imaging_findings",
+      "value": "primary_tumor",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].location",
+      "category": "imaging_findings",
+      "value": "central lateral left breast",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].dimensions_cm[0]",
+      "category": "imaging_findings",
+      "value": 11.5,
+      "data_type": null
+    },
+    {
+      "field_name": "[1].dimensions_cm[1]",
+      "category": "imaging_findings",
+      "value": 6.9,
+      "data_type": null
+    },
+    {
+      "field_name": "[1].dimensions_cm[2]",
+      "category": "imaging_findings",
+      "value": 3.8,
+      "data_type": null
+    },
+    {
+      "field_name": "[1].description",
+      "category": "imaging_findings",
+      "value": "non mass enhancement",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].modality",
+      "category": "imaging_findings",
+      "value": "mri",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].finding_type",
+      "category": "imaging_findings",
+      "value": "other",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].location",
+      "category": "imaging_findings",
+      "value": "right breast",
+      "data_type": null
+    },
+    {
+      "field_name": "[2].description",
+      "category": "imaging_findings",
+      "value": "No evidence of malignancy",
+      "data_type": null
+    },
+    {
+      "field_name": "[3].modality",
+      "category": "imaging_findings",
+      "value": "lymphoscintigraphy",
+      "data_type": null
+    },
+    {
+      "field_name": "[3].finding_type",
+      "category": "imaging_findings",
+      "value": "lymph_node",
+      "data_type": null
+    },
+    {
+      "field_name": "[3].location",
+      "category": "imaging_findings",
+      "value": "left axilla",
+      "data_type": null
+    },
+    {
+      "field_name": "[3].description",
+      "category": "imaging_findings",
+      "value": "sentinel lymph node, one sentinel node identified",
+      "data_type": null
+    },
+    {
+      "field_name": "[4].modality",
+      "category": "imaging_findings",
+      "value": "ultrasound",
+      "data_type": null
+    },
+    {
+      "field_name": "[4].finding_type",
+      "category": "imaging_findings",
+      "value": "other",
+      "data_type": null
+    },
+    {
+      "field_name": "[4].location",
+      "category": "imaging_findings",
+      "value": "left breast",
+      "data_type": null
+    },
+    {
+      "field_name": "[4].description",
+      "category": "imaging_findings",
+      "value": "Mild skin dimpling in the area of pain, no suspicious/abnormal findings in other areas of pain",
+      "data_type": null
+    },
+    {
+      "field_name": "[5].modality",
+      "category": "imaging_findings",
+      "value": "ultrasound",
+      "data_type": null
+    },
+    {
+      "field_name": "[5].finding_type",
+      "category": "imaging_findings",
+      "value": "other",
+      "data_type": null
+    },
+    {
+      "field_name": "[5].location",
+      "category": "imaging_findings",
+      "value": "right breast",
+      "data_type": null
+    },
+    {
+      "field_name": "[5].description",
+      "category": "imaging_findings",
+      "value": "No suspicious solid mass",
+      "data_type": null
+    },
+    {
+      "field_name": "complaints[0].symptom",
+      "category": "clinical_presentation",
+      "value": "breast pain",
+      "data_type": null
+    },
+    {
+      "field_name": "complaints[0].laterality",
+      "category": "clinical_presentation",
+      "value": "bilateral",
+      "data_type": null
+    },
+    {
+      "field_name": "cbc",
+      "category": "laboratory",
+      "value": "wnl",
+      "data_type": null
+    },
+    {
+      "field_name": "lft",
+      "category": "laboratory",
+      "value": "wnl",
+      "data_type": null
+    },
+    {
+      "field_name": "chem_7",
+      "category": "laboratory",
+      "value": "wnl",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[0].gene",
+      "category": "genetic_testing",
+      "value": "CDKN1B",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[0].result",
+      "category": "genetic_testing",
+      "value": "vus",
+      "data_type": null
+    },
+    {
+      "field_name": "other_genes[0].variant",
+      "category": "genetic_testing",
+      "value": "Variant Of Uncertain Significance",
+      "data_type": null
+    },
+    {
+      "field_name": "germline_mutations",
+      "category": "genetic_testing",
+      "value": "negative",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].type",
+      "category": "treatment_history",
+      "value": "surgery",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].regimen",
+      "category": "treatment_history",
+      "value": "bilateral total mastectomy with left sentinel lymph node biopsy",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].start_date",
+      "category": "treatment_history",
+      "value": "2021-08",
+      "data_type": null
+    },
+    {
+      "field_name": "[0].status",
+      "category": "treatment_history",
+      "value": "completed",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].type",
+      "category": "treatment_history",
+      "value": "other",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].regimen",
+      "category": "treatment_history",
+      "value": "observation",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].start_date",
+      "category": "treatment_history",
+      "value": "2021-09",
+      "data_type": null
+    },
+    {
+      "field_name": "[1].status",
+      "category": "treatment_history",
+      "value": "ongoing",
+      "data_type": null
+    },
+    {
+      "field_name": "smoking",
+      "category": "social_history",
+      "value": "never",
+      "data_type": null
+    },
+    {
+      "field_name": "drug_use",
+      "category": "social_history",
+      "value": "never",
+      "data_type": null
+    },
+    {
+      "field_name": "code",
+      "category": "icd10",
+      "value": "D05.12",
+      "data_type": null
+    },
+    {
+      "field_name": "diagnosis_made_by",
+      "category": "outside_pathology",
+      "value": "Stereotactic Core Biopsy - Lt Breast",
+      "data_type": null
+    },
+    {
+      "field_name": "right_breast_mastectomy_findings",
+      "category": "outside_pathology",
+      "value": "benign skin and subcutaneous tissue, breast parenchyma with fibrocystic changes, unremarkable nipple and skin",
+      "data_type": null
+    },
+    {
+      "field_name": "appointment_provider",
+      "category": "clinical_notes",
+      "value": "Heather Roulstone, APRN",
+      "data_type": null
+    },
+    {
+      "field_name": "appointment_date",
+      "category": "clinical_notes",
+      "value": "April 7th, 2025",
+      "data_type": null
+    },
+    {
+      "field_name": "physical_exam",
+      "category": "clinical_notes",
+      "value": "Pending in-person evaluation",
+      "data_type": null
+    },
+    {
+      "field_name": "assessment",
+      "category": "clinical_notes",
+      "value": "41 year old woman with stage 0 (Tis N0 Mx) breast cancer, ductal carcinoma in situ, Estrogen Receptor (ER) status positive, Progesterone Receptor (PR) status positive, germline mutation(s) negative; underwent bilateral total mastectomy/left sentinel lymph node biopsy [August 2021]; on observation [September 2021 - ]",
+      "data_type": null
+    }
+  ]
+}

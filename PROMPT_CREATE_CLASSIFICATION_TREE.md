@@ -1,7 +1,5 @@
-# Prompt: Create Production Classification Tree for NAV Class
 
-## Objective
-Create a production-ready branching decision tree for a specific NAV classification class that will serve as an automated patient routing schema. The tree must represent ALL atomic facts from MongoDB (excluding notes/descriptions) and identify the defining pattern for that class.
+Create a production-ready branching decision tree for a specific NAV{Navya} classification  class that will serve as an automated patient routing schema. The tree must represent ALL atomic facts from MongoDB (excluding notes/descriptions) and identify the defining pattern for that class.
 
 **⚠️ CRITICAL REQUIREMENTS:**
 1. **ALWAYS use `<ultrathink>` mode when analyzing patterns** (Step 3, Steps 5-6)
@@ -10,8 +8,7 @@ Create a production-ready branching decision tree for a specific NAV classificat
 
 ---
 
-**IMPORTANT: File Organization**
-All files for each NAV class MUST be organized in a dedicated folder:
+File Organization : All files for each NAV class MUST be organized in a dedicated folder:
 ```
 class_content/
   └── nav_XX/          # Replace XX with class number (e.g., nav_1, nav_9, nav_15, nav_23)
@@ -28,8 +25,9 @@ class_content/
 ```
 
 ---
+##### Follow these steps :
 
-## Step 0: Create Class Folder Structure
+##### Step 0: Create Class Folder Structure
 
 **Before starting analysis, create the folder structure:**
 

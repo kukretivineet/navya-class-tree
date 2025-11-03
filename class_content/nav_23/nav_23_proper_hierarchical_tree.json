@@ -1,0 +1,879 @@
+{
+  "name": "Breast Cancer Patient",
+  "type": "root",
+  "level": 0,
+  "is_decision_point": false,
+  "children": [
+    {
+      "name": "Demographics",
+      "type": "group",
+      "level": 1,
+      "is_decision_point": false,
+      "children": [
+        {
+          "name": "age",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "gender",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        }
+      ]
+    },
+    {
+      "name": "Clinical Presentation",
+      "type": "group",
+      "level": 1,
+      "is_decision_point": false,
+      "children": [
+        {
+          "name": "complaints",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "ecog",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "birads",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "primary_diagnosis",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        }
+      ]
+    },
+    {
+      "name": "Diagnosis",
+      "type": "group",
+      "level": 1,
+      "is_decision_point": false,
+      "children": [
+        {
+          "name": "code",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "laterality",
+          "type": "decision",
+          "level": 2,
+          "is_decision_point": true,
+          "branch_values": [
+            "left",
+            "right",
+            "bilateral"
+          ]
+        },
+        {
+          "name": "histology",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "grade",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": true,
+          "branch_values": [
+            "I",
+            "II",
+            "III"
+          ]
+        },
+        {
+          "name": "stage",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": true,
+          "branch_values": [
+            "IA",
+            "IB",
+            "IIA",
+            "IIB",
+            "IIIA",
+            "IIIB",
+            "IIIC",
+            "IV"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tumor Characteristics",
+      "type": "group",
+      "level": 1,
+      "is_decision_point": false,
+      "children": [
+        {
+          "name": "primary_site",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "location",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "tumor_site",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "size_cm",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "dimensions_cm",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "pathological_tumor_site",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "pathological_tumor_site_2",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "pathological_tumor_size_cm",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "focality",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "dcis_present",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": true,
+          "branch_values": [
+            true,
+            false
+          ]
+        },
+        {
+          "name": "lcis_present",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": true,
+          "branch_values": [
+            true,
+            false
+          ]
+        },
+        {
+          "name": "necrosis_present",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "microcalcification_present",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "additional_tumors",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        }
+      ]
+    },
+    {
+      "name": "Biomarkers",
+      "type": "group",
+      "level": 1,
+      "is_decision_point": false,
+      "children": [
+        {
+          "name": "er",
+          "type": "decision",
+          "level": 2,
+          "is_decision_point": true,
+          "branch_values": [
+            "positive",
+            "negative"
+          ],
+          "metadata": {
+            "note": "Contains status, percentage, ihc sub-fields in a dict"
+          }
+        },
+        {
+          "name": "pr",
+          "type": "decision",
+          "level": 2,
+          "is_decision_point": true,
+          "branch_values": [
+            "positive",
+            "negative"
+          ],
+          "metadata": {
+            "note": "Contains status, percentage, ihc sub-fields in a dict"
+          }
+        },
+        {
+          "name": "her2",
+          "type": "decision",
+          "level": 2,
+          "is_decision_point": true,
+          "branch_values": [
+            "positive",
+            "negative",
+            "equivocal"
+          ],
+          "metadata": {
+            "note": "Contains status, fish, ihc sub-fields in a dict"
+          }
+        },
+        {
+          "name": "ki67_percentage",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "modified_bloom_richardson_score",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "mrbs",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "cancer_grade",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "ihc_negative",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        }
+      ]
+    },
+    {
+      "name": "TNM Staging",
+      "type": "group",
+      "level": 1,
+      "is_decision_point": false,
+      "children": [
+        {
+          "name": "clinical_tnm",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "pathological_tnm",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "t",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "n",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "m",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "pathological_prognostic_stage",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "pathological_prognostic_tnm_stage",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        }
+      ]
+    },
+    {
+      "name": "Pathology Details",
+      "type": "group",
+      "level": 1,
+      "is_decision_point": false,
+      "children": [
+        {
+          "name": "diagnosis_method",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "diagnosis_made_by",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "malignant_disease",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "margins",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": true,
+          "branch_values": [
+            "negative",
+            "positive",
+            "close"
+          ]
+        },
+        {
+          "name": "margin_distance_mm",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "final_margins_surgery",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "lvi",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": true,
+          "branch_values": [
+            true,
+            false
+          ]
+        },
+        {
+          "name": "extranodal_extension",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "skin_involvement",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "nipple_involvement",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "muscle_involvement",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "skeletal_muscle_involvement",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "microcalcification",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "her2_neu_average_copy_number",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "Lymph Nodes",
+          "type": "group",
+          "level": 2,
+          "is_decision_point": false,
+          "children": [
+            {
+              "name": "lymph_nodes_positive",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            },
+            {
+              "name": "lymph_nodes_resected",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            },
+            {
+              "name": "lymph_node_location",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            },
+            {
+              "name": "number_of_pathological_regional_lymph_nodes_positive",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            },
+            {
+              "name": "number_of_pathological_regional_lymph_nodes_resected",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            },
+            {
+              "name": "number_of_pathological_left_sentinel_lymph_nodes_positive_resected",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            },
+            {
+              "name": "pathological_regional_lymph_nodes_size_cm",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            },
+            {
+              "name": "pathological_right_axillary_lymph_node_size_cm",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            },
+            {
+              "name": "pathological_right_axillary_lymph_nodes_positive",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            },
+            {
+              "name": "pathological_right_axillary_lymph_nodes_resected",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            },
+            {
+              "name": "pathological_right_axillary_sentinel_lymph_nodes_positive",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            },
+            {
+              "name": "pathological_right_axillary_sentinel_lymph_nodes_resected",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Genetic Testing",
+      "type": "group",
+      "level": 1,
+      "is_decision_point": false,
+      "children": [
+        {
+          "name": "panel_name",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "brca1",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": true,
+          "branch_values": [
+            "negative",
+            "positive"
+          ]
+        },
+        {
+          "name": "brca2",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": true,
+          "branch_values": [
+            "negative",
+            "positive"
+          ]
+        },
+        {
+          "name": "tp53",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "chek2",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "palb2",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "other_genes",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "oncotype_dx_score",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "oncotype_dx_risk",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": true,
+          "branch_values": [
+            "low",
+            "intermediate",
+            "high"
+          ]
+        },
+        {
+          "name": "oncotype_dx_chemotherapy_benefit_percentage",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "oncotype_dx_recurrence_risk_9yr_with_hormone_therapy_alone",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        }
+      ]
+    },
+    {
+      "name": "Patient History",
+      "type": "group",
+      "level": 1,
+      "is_decision_point": false,
+      "children": [
+        {
+          "name": "Family History",
+          "type": "group",
+          "level": 2,
+          "is_decision_point": false,
+          "children": [
+            {
+              "name": "cancer_history",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            },
+            {
+              "name": "first_degree_breast_cancer",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            }
+          ]
+        },
+        {
+          "name": "Reproductive History",
+          "type": "group",
+          "level": 2,
+          "is_decision_point": false,
+          "children": [
+            {
+              "name": "menopausal_status",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            },
+            {
+              "name": "gravida",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            },
+            {
+              "name": "para",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            },
+            {
+              "name": "age_at_menarche",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            },
+            {
+              "name": "age_at_first_pregnancy",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            },
+            {
+              "name": "oral_contraceptive_use",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            },
+            {
+              "name": "hrt_use",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            }
+          ]
+        },
+        {
+          "name": "Social History",
+          "type": "group",
+          "level": 2,
+          "is_decision_point": false,
+          "children": [
+            {
+              "name": "smoking",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            },
+            {
+              "name": "alcohol",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            },
+            {
+              "name": "alcohol_units_per_week",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            },
+            {
+              "name": "drug_use",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            }
+          ]
+        },
+        {
+          "name": "Medical History",
+          "type": "group",
+          "level": 2,
+          "is_decision_point": false,
+          "children": [
+            {
+              "name": "past_medical",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            },
+            {
+              "name": "past_surgical",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            },
+            {
+              "name": "prior_history_of_cancer",
+              "type": "field",
+              "level": 3,
+              "is_decision_point": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Laboratory",
+      "type": "group",
+      "level": 1,
+      "is_decision_point": false,
+      "children": [
+        {
+          "name": "cbc",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "chem_7",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "lft",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "rft",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "ef_percentage",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "hemoglobin",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        }
+      ]
+    },
+    {
+      "name": "Treatment",
+      "type": "group",
+      "level": 1,
+      "is_decision_point": false,
+      "children": [
+        {
+          "name": "surgery_intent_timing",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "intent_timing",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "surgery_name",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "surgery_date",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "therapy_regimen",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "treatment_start_date",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        },
+        {
+          "name": "treatment_end_date",
+          "type": "field",
+          "level": 2,
+          "is_decision_point": false
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "description": "Proper hierarchical tree for NAV_23 breast cancer patients",
+    "total_patients": 7,
+    "total_fields": 106,
+    "excluded_fields": [
+      "note",
+      "description",
+      "oncotype_dx_description",
+      "details",
+      "clinical_context",
+      "general_condition",
+      "current_plan",
+      "dcis_description",
+      "abnormal_ipsilateral_mammogram",
+      "clinical_note",
+      "pathology_note",
+      "smoking_note",
+      "oncology_note"
+    ],
+    "decision_fields": [
+      "laterality",
+      "grade",
+      "stage",
+      "er",
+      "pr",
+      "her2",
+      "dcis_present",
+      "lcis_present",
+      "lvi",
+      "margins",
+      "oncotype_dx_risk",
+      "brca1",
+      "brca2"
+    ]
+  }
+}

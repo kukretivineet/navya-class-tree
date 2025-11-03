@@ -1,0 +1,1985 @@
+{
+  "total_patients": 7,
+  "total_fields": 223,
+  "entry_criteria": {
+    "gender": {
+      "coverage": 100.0,
+      "unique_values": 1,
+      "value": "female",
+      "type": "ENTRY_CRITERION"
+    },
+    "primary_site": {
+      "coverage": 100.0,
+      "unique_values": 1,
+      "value": "breast",
+      "type": "ENTRY_CRITERION"
+    },
+    "[0].finding_type": {
+      "coverage": 100.0,
+      "unique_values": 1,
+      "value": "primary_tumor",
+      "type": "ENTRY_CRITERION"
+    },
+    "[0].status": {
+      "coverage": 100.0,
+      "unique_values": 1,
+      "value": "completed",
+      "type": "ENTRY_CRITERION"
+    }
+  },
+  "branching_fields": {
+    "age": {
+      "coverage": 100.0,
+      "unique_values": 7,
+      "values": {
+        "50": 2,
+        "54": 2,
+        "55": 2,
+        "51": 1,
+        "37": 1,
+        "52": 1,
+        "41": 1
+      },
+      "patient_count": 7
+    },
+    "primary_diagnosis": {
+      "coverage": 100.0,
+      "unique_values": 3,
+      "values": {
+        "Early Breast Cancer": 4,
+        "early breast cancer": 2,
+        "ductal_carcinoma_in_situ": 4
+      },
+      "patient_count": 7
+    },
+    "laterality": {
+      "coverage": 100.0,
+      "unique_values": 3,
+      "values": {
+        "right": 2,
+        "bilateral": 2,
+        "left": 6
+      },
+      "patient_count": 7
+    },
+    "histology": {
+      "coverage": 100.0,
+      "unique_values": 2,
+      "values": {
+        "invasive_ductal_carcinoma": 2,
+        "ductal_carcinoma_in_situ": 8
+      },
+      "patient_count": 7
+    },
+    "grade": {
+      "coverage": 100.0,
+      "unique_values": 4,
+      "values": {
+        "II": 6,
+        "III": 2,
+        "II-III": 1,
+        "I-II": 1
+      },
+      "patient_count": 7
+    },
+    "stage": {
+      "coverage": 100.0,
+      "unique_values": 3,
+      "values": {
+        "IA": 4,
+        "0": 14,
+        "I": 2
+      },
+      "patient_count": 7
+    },
+    "t": {
+      "coverage": 100.0,
+      "unique_values": 3,
+      "values": {
+        "T1b": 2,
+        "Tis": 7,
+        "T1": 1
+      },
+      "patient_count": 7
+    },
+    "n": {
+      "coverage": 100.0,
+      "unique_values": 2,
+      "values": {
+        "N0": 7,
+        "Nx": 3
+      },
+      "patient_count": 7
+    },
+    "m": {
+      "coverage": 100.0,
+      "unique_values": 2,
+      "values": {
+        "Mx": 7,
+        "M0": 3
+      },
+      "patient_count": 7
+    },
+    "pathological_tnm": {
+      "coverage": 100.0,
+      "unique_values": 9,
+      "values": {
+        "T1b N0 Mx": 1,
+        "Stage IA - T1b N0 Mx": 1,
+        "Stage 0 - Tis Nx Mx (Bilateral Breasts)": 1,
+        "Tis Nx Mx": 2,
+        "Stage 0 - Tis N0 M0": 1,
+        "Tis N0 M0": 1,
+        "T1 N0 M0": 1,
+        "Tis N0 Mx": 1,
+        "Stage 0 - Tis N0 Mx": 1
+      },
+      "patient_count": 7
+    },
+    "er.status": {
+      "coverage": 100.0,
+      "unique_values": 2,
+      "values": {
+        "negative": 2,
+        "positive": 8
+      },
+      "patient_count": 7
+    },
+    "er.percentage": {
+      "coverage": 85.71428571428571,
+      "unique_values": 6,
+      "values": {
+        "0": 2,
+        "5.5": 1,
+        "5": 1,
+        "85.5": 1,
+        "99": 2,
+        "95": 1
+      },
+      "patient_count": 6
+    },
+    "pr.status": {
+      "coverage": 100.0,
+      "unique_values": 2,
+      "values": {
+        "negative": 4,
+        "positive": 6
+      },
+      "patient_count": 7
+    },
+    "pr.percentage": {
+      "coverage": 85.71428571428571,
+      "unique_values": 5,
+      "values": {
+        "0": 3,
+        "0.5": 1,
+        "56": 1,
+        "15": 1,
+        "50": 1
+      },
+      "patient_count": 6
+    },
+    "her2.status": {
+      "coverage": 42.857142857142854,
+      "unique_values": 2,
+      "values": {
+        "negative": 4,
+        "not_assessed": 1
+      },
+      "patient_count": 3
+    },
+    "location": {
+      "coverage": 85.71428571428571,
+      "unique_values": 5,
+      "values": {
+        "lower_outer_quadrant": 2,
+        "upper_outer_quadrant": 3,
+        "left breast": 1,
+        "lower_inner_quadrant": 1,
+        "upper_inner_quadrant": 1
+      },
+      "patient_count": 6
+    },
+    "size_cm": {
+      "coverage": 71.42857142857143,
+      "unique_values": 6,
+      "values": {
+        "1": 1,
+        "1.0": 1,
+        "7.0": 2,
+        "4.3": 1,
+        "1.2": 1,
+        "8.8": 1
+      },
+      "patient_count": 5
+    },
+    "margins": {
+      "coverage": 85.71428571428571,
+      "unique_values": 3,
+      "values": {
+        "negative": 6,
+        "clear": 2,
+        "close": 1
+      },
+      "patient_count": 6
+    },
+    "[0].modality": {
+      "coverage": 100.0,
+      "unique_values": 3,
+      "values": {
+        "ultrasound": 2,
+        "mammogram": 7,
+        "mri": 1
+      },
+      "patient_count": 7
+    },
+    "[0].location": {
+      "coverage": 100.0,
+      "unique_values": 6,
+      "values": {
+        "right breast lower outer quadrant posterior depth": 2,
+        "left breast upper outer quadrant": 4,
+        "left breast": 1,
+        "left breast lower inner quadrant": 1,
+        "left upper inner quadrant": 1,
+        "left breast outer quadrant": 1
+      },
+      "patient_count": 7
+    },
+    "[0].size_cm": {
+      "coverage": 71.42857142857143,
+      "unique_values": 5,
+      "values": {
+        "0.9": 2,
+        "1.1": 2,
+        "7.0": 2,
+        "5.6": 1,
+        "9.4": 1
+      },
+      "patient_count": 5
+    },
+    "[0].description": {
+      "coverage": 85.71428571428571,
+      "unique_values": 6,
+      "values": {
+        "3 cm from nipple": 2,
+        "grouped pleomorphic microcalcifications, 7 cm from nipple": 2,
+        "7.0 cm Lt breast upper outer quadrant calcification. Normal Rt breast.": 2,
+        "anterior, posterior depth calcification with microcalcification": 1,
+        "middle to posterior depth enhancement; extension of proteinaceous/hemorrhagic duct ectasia to nipple": 1,
+        "pleomorphic calcification": 1
+      },
+      "patient_count": 6
+    },
+    "[1].modality": {
+      "coverage": 85.71428571428571,
+      "unique_values": 3,
+      "values": {
+        "mri": 4,
+        "mammogram": 4,
+        "ultrasound": 1
+      },
+      "patient_count": 6
+    },
+    "[1].finding_type": {
+      "coverage": 85.71428571428571,
+      "unique_values": 2,
+      "values": {
+        "primary_tumor": 8,
+        "other": 1
+      },
+      "patient_count": 6
+    },
+    "[1].location": {
+      "coverage": 85.71428571428571,
+      "unique_values": 6,
+      "values": {
+        "right breast lower outer quadrant anterior depth": 2,
+        "right breast upper inner quadrant": 2,
+        "left breast upper, lower outer quadrant": 2,
+        "left breast upper inner quadrant": 1,
+        "left upper inner quadrant": 1,
+        "central lateral left breast": 1
+      },
+      "patient_count": 6
+    },
+    "[1].dimensions_cm[0]": {
+      "coverage": 57.14285714285714,
+      "unique_values": 4,
+      "values": {
+        "0.8": 2,
+        "6.0": 2,
+        "3.7": 1,
+        "11.5": 1
+      },
+      "patient_count": 4
+    },
+    "[1].dimensions_cm[1]": {
+      "coverage": 57.14285714285714,
+      "unique_values": 4,
+      "values": {
+        "0.8": 2,
+        "2.5": 2,
+        "3.6": 1,
+        "6.9": 1
+      },
+      "patient_count": 4
+    },
+    "[1].dimensions_cm[2]": {
+      "coverage": 42.857142857142854,
+      "unique_values": 3,
+      "values": {
+        "0.7": 2,
+        "2.5": 1,
+        "3.8": 1
+      },
+      "patient_count": 3
+    },
+    "[2].modality": {
+      "coverage": 71.42857142857143,
+      "unique_values": 2,
+      "values": {
+        "mri": 6,
+        "mammogram": 1
+      },
+      "patient_count": 5
+    },
+    "[2].finding_type": {
+      "coverage": 71.42857142857143,
+      "unique_values": 2,
+      "values": {
+        "other": 4,
+        "primary_tumor": 3
+      },
+      "patient_count": 5
+    },
+    "[2].location": {
+      "coverage": 71.42857142857143,
+      "unique_values": 5,
+      "values": {
+        "right breast": 3,
+        "left breast": 1,
+        "left breast 3:00 position mid to posterior third": 1,
+        "left breast posterior lower inner quadrant": 1,
+        "left upper inner quadrant": 1
+      },
+      "patient_count": 5
+    },
+    "[2].description": {
+      "coverage": 71.42857142857143,
+      "unique_values": 7,
+      "values": {
+        "linear nodular enhancement at 1.6 cm posterior, 0.4 cm inferior to lesion, just anterior to implant capsule": 2,
+        "Adjuvant TC x 4 with gCSF support": 1,
+        "non mass nodular enhancement. Left breast non mass clumped nodular enhancement with persistent enhancement kinetics in the 3:00 position, mid to posterior third. No MRI signs of malignancy elsewhere in the left breast. No other suspicious signs of malignancy in the right breast.": 1,
+        "non mass clumped nodular enhancement with persistent enhancement kinetics. No MRI signs of malignancy elsewhere in the left breast. No other suspicious signs of malignancy in the right breast": 1,
+        "calcifications": 1,
+        "Subthreshold lesion; postsurgical change; enhancement most likely reflects evolving fat necrosis and postsurgical change in the setting of negative margins": 1,
+        "No evidence of malignancy": 1
+      },
+      "patient_count": 5
+    },
+    "complaints[0].symptom": {
+      "coverage": 100.0,
+      "unique_values": 3,
+      "values": {
+        "breast lump": 3,
+        "screen detected": 5,
+        "breast pain": 2
+      },
+      "patient_count": 7
+    },
+    "complaints[0].laterality": {
+      "coverage": 57.14285714285714,
+      "unique_values": 3,
+      "values": {
+        "right": 2,
+        "left": 2,
+        "bilateral": 1
+      },
+      "patient_count": 4
+    },
+    "cbc": {
+      "coverage": 42.857142857142854,
+      "unique_values": 2,
+      "values": {
+        "abnormal": 2,
+        "wnl": 2
+      },
+      "patient_count": 3
+    },
+    "palb2": {
+      "coverage": 57.14285714285714,
+      "unique_values": 2,
+      "values": {
+        "positive": 2,
+        "negative": 4
+      },
+      "patient_count": 4
+    },
+    "chek2": {
+      "coverage": 57.14285714285714,
+      "unique_values": 2,
+      "values": {
+        "negative": 5,
+        "positive": 1
+      },
+      "patient_count": 4
+    },
+    "other_genes[0].gene": {
+      "coverage": 85.71428571428571,
+      "unique_values": 6,
+      "values": {
+        "PALB2": 2,
+        "DCISionRT_right_breast": 1,
+        "dcisionrt_right_breast": 1,
+        "ATM": 3,
+        "chek2": 1,
+        "CDKN1B": 1
+      },
+      "patient_count": 6
+    },
+    "other_genes[0].result": {
+      "coverage": 85.71428571428571,
+      "unique_values": 4,
+      "values": {
+        "positive": 4,
+        "not_tested": 1,
+        "negative": 3,
+        "vus": 1
+      },
+      "patient_count": 6
+    },
+    "other_genes[0].variant": {
+      "coverage": 57.14285714285714,
+      "unique_values": 5,
+      "values": {
+        "c.26422645dupGTTG": 2,
+        "4.9 (High)": 1,
+        "4.9 (high)": 1,
+        "p.Ile221Met, Exon 5": 1,
+        "Variant Of Uncertain Significance": 1
+      },
+      "patient_count": 4
+    },
+    "other_genes[1].gene": {
+      "coverage": 71.42857142857143,
+      "unique_values": 5,
+      "values": {
+        "ATM": 2,
+        "DCISionRT_left_breast": 1,
+        "dcisionrt_left_breast": 1,
+        "CDH1": 3,
+        "atm": 1
+      },
+      "patient_count": 5
+    },
+    "other_genes[1].result": {
+      "coverage": 71.42857142857143,
+      "unique_values": 3,
+      "values": {
+        "negative": 6,
+        "not_tested": 1,
+        "positive": 1
+      },
+      "patient_count": 5
+    },
+    "other_genes[2].gene": {
+      "coverage": 57.14285714285714,
+      "unique_values": 3,
+      "values": {
+        "CDH1": 2,
+        "PTEN": 3,
+        "cdh1": 1
+      },
+      "patient_count": 4
+    },
+    "other_genes[3].gene": {
+      "coverage": 42.857142857142854,
+      "unique_values": 3,
+      "values": {
+        "PTEN": 2,
+        "RET": 2,
+        "cdkn2a": 1
+      },
+      "patient_count": 3
+    },
+    "panel_name": {
+      "coverage": 57.14285714285714,
+      "unique_values": 3,
+      "values": {
+        "8 Gene Panel": 2,
+        "84 Gene Panel": 2,
+        "70 Gene Panel": 2
+      },
+      "patient_count": 4
+    },
+    "gravida": {
+      "coverage": 71.42857142857143,
+      "unique_values": 3,
+      "values": {
+        "3": 4,
+        "2": 2,
+        "0": 1
+      },
+      "patient_count": 5
+    },
+    "para": {
+      "coverage": 71.42857142857143,
+      "unique_values": 3,
+      "values": {
+        "3": 2,
+        "2": 4,
+        "0": 1
+      },
+      "patient_count": 5
+    },
+    "[0].type": {
+      "coverage": 100.0,
+      "unique_values": 2,
+      "values": {
+        "surgery": 9,
+        "hormone_therapy": 1
+      },
+      "patient_count": 7
+    },
+    "[0].regimen": {
+      "coverage": 100.0,
+      "unique_values": 7,
+      "values": {
+        "Right breast lumpectomy + right sentinel lymph node biopsy + bilateral nipple biopsy": 2,
+        "bilateral breast lumpectomy": 2,
+        "Bilateral Skin Sparing Mastectomy + Left Sentinel Lymph Node Biopsy + Bilateral Reconstruction": 2,
+        "Bilateral Mastectomy/Sentinel Lymph Node(s) Biopsy": 1,
+        "Letrozole/Leuprolide": 1,
+        "left breast excisional biopsy": 1,
+        "bilateral total mastectomy with left sentinel lymph node biopsy": 1
+      },
+      "patient_count": 7
+    },
+    "[0].start_date": {
+      "coverage": 100.0,
+      "unique_values": 7,
+      "values": {
+        "2023-01-03": 2,
+        "2023-01-11": 2,
+        "2023-02-07": 2,
+        "2024-03": 1,
+        "2024-05": 1,
+        "2024-05-15": 1,
+        "2021-08": 1
+      },
+      "patient_count": 7
+    },
+    "[1].type": {
+      "coverage": 85.71428571428571,
+      "unique_values": 4,
+      "values": {
+        "surgery": 4,
+        "radiation": 2,
+        "hormone_therapy": 2,
+        "other": 1
+      },
+      "patient_count": 6
+    },
+    "[1].regimen": {
+      "coverage": 71.42857142857143,
+      "unique_values": 5,
+      "values": {
+        "Bilateral Nipple Sparing Mastectomy + Expander Reconstruction": 2,
+        "right breast radiation": 2,
+        "Bilateral Breast Debridement + Bilateral Implant Removal": 1,
+        "Skin Sparing Left Breast Mastectomy + Left Axillary Lymph Node Dissection + Prophylactic Skin Sparing Right Breast Mastectomy + Bilateral Breast Reconstruction": 1,
+        "observation": 1
+      },
+      "patient_count": 5
+    },
+    "[1].start_date": {
+      "coverage": 57.14285714285714,
+      "unique_values": 4,
+      "values": {
+        "2023-01-17": 2,
+        "2024-04-19": 1,
+        "2024-06-26": 1,
+        "2021-09": 1
+      },
+      "patient_count": 4
+    },
+    "[1].status": {
+      "coverage": 85.71428571428571,
+      "unique_values": 3,
+      "values": {
+        "completed": 4,
+        "planned": 4,
+        "ongoing": 1
+      },
+      "patient_count": 6
+    },
+    "[2].type": {
+      "coverage": 57.14285714285714,
+      "unique_values": 2,
+      "values": {
+        "chemotherapy": 2,
+        "hormone_therapy": 4
+      },
+      "patient_count": 4
+    },
+    "[2].regimen": {
+      "coverage": 42.857142857142854,
+      "unique_values": 2,
+      "values": {
+        "TC": 2,
+        "Tamoxifen": 2
+      },
+      "patient_count": 3
+    },
+    "[2].status": {
+      "coverage": 57.14285714285714,
+      "unique_values": 2,
+      "values": {
+        "planned": 5,
+        "ongoing": 1
+      },
+      "patient_count": 4
+    },
+    "past_medical[0]": {
+      "coverage": 42.857142857142854,
+      "unique_values": 3,
+      "values": {
+        "Attention Deficit Hyperactivity Disorder": 2,
+        "left kidney stone": 2,
+        "hypothyroidism": 2
+      },
+      "patient_count": 3
+    },
+    "past_surgical[0]": {
+      "coverage": 42.857142857142854,
+      "unique_values": 3,
+      "values": {
+        "Abdominoplasty": 2,
+        "elective cesarean section": 2,
+        "ankle ligament reconstruction": 1
+      },
+      "patient_count": 3
+    },
+    "cancer_history": {
+      "coverage": 85.71428571428571,
+      "unique_values": 2,
+      "values": {
+        "True": 8,
+        "False": 1
+      },
+      "patient_count": 6
+    },
+    "details[0].relation": {
+      "coverage": 85.71428571428571,
+      "unique_values": 5,
+      "values": {
+        "paternal grandmother": 2,
+        "paternal cousin": 2,
+        "mother": 2,
+        "unknown relative": 1,
+        "father": 2
+      },
+      "patient_count": 6
+    },
+    "details[0].cancer_type": {
+      "coverage": 85.71428571428571,
+      "unique_values": 5,
+      "values": {
+        "breast": 4,
+        "unknown": 2,
+        "prostate": 1,
+        "laryngeal": 1,
+        "hypertension, stroke": 1
+      },
+      "patient_count": 6
+    },
+    "details[1].relation": {
+      "coverage": 57.14285714285714,
+      "unique_values": 4,
+      "values": {
+        "paternal cousin": 2,
+        "paternal aunts": 2,
+        "maternal grandfather": 1,
+        "brother": 1
+      },
+      "patient_count": 4
+    },
+    "details[1].cancer_type": {
+      "coverage": 57.14285714285714,
+      "unique_values": 3,
+      "values": {
+        "breast": 4,
+        "non-hodgkin lymphoma": 1,
+        "stroke": 1
+      },
+      "patient_count": 4
+    },
+    "details[2].relation": {
+      "coverage": 42.857142857142854,
+      "unique_values": 3,
+      "values": {
+        "paternal aunt": 2,
+        "paternal cousin": 2,
+        "paternal great aunt": 1
+      },
+      "patient_count": 3
+    },
+    "details[2].cancer_type": {
+      "coverage": 42.857142857142854,
+      "unique_values": 2,
+      "values": {
+        "breast": 3,
+        "colon": 2
+      },
+      "patient_count": 3
+    },
+    "smoking": {
+      "coverage": 100.0,
+      "unique_values": 2,
+      "values": {
+        "former": 2,
+        "never": 8
+      },
+      "patient_count": 7
+    },
+    "alcohol": {
+      "coverage": 85.71428571428571,
+      "unique_values": 3,
+      "values": {
+        "former": 4,
+        "current": 4,
+        "never": 1
+      },
+      "patient_count": 6
+    },
+    "drug_use": {
+      "coverage": 57.14285714285714,
+      "unique_values": 2,
+      "values": {
+        "former": 2,
+        "never": 4
+      },
+      "patient_count": 4
+    },
+    "code": {
+      "coverage": 100.0,
+      "unique_values": 5,
+      "values": {
+        "C50.511": 2,
+        "D05.11": 2,
+        "C50.412": 2,
+        "D05.12": 3,
+        "C50.312": 1
+      },
+      "patient_count": 7
+    },
+    "necrosis_present": {
+      "coverage": 71.42857142857143,
+      "unique_values": 2,
+      "values": {
+        "True": 6,
+        "False": 1
+      },
+      "patient_count": 5
+    },
+    "[0].birads": {
+      "coverage": 71.42857142857143,
+      "unique_values": 5,
+      "values": {
+        "6": 2,
+        "4": 2,
+        "IV": 1,
+        "III": 1,
+        "II": 1
+      },
+      "patient_count": 5
+    },
+    "[1].description": {
+      "coverage": 71.42857142857143,
+      "unique_values": 7,
+      "values": {
+        "grouped microcalcifications, 9 cm from nipple; pleomorphic morphology, possible ductal distribution": 2,
+        "6.0*2.5 cm Lt breast upper, lower outer quadrant calcification. Lt breast upper outer quadrant calcification, 5.7 cm from nipple.": 2,
+        "Plan to treat with anastrozole for a total of five years": 1,
+        "Five years of anastrozole planned": 1,
+        "posterior depth lesion": 1,
+        "8.0 cm from nipple": 1,
+        "non mass enhancement": 1
+      },
+      "patient_count": 5
+    },
+    "menopausal_status": {
+      "coverage": 71.42857142857143,
+      "unique_values": 2,
+      "values": {
+        "premenopausal": 4,
+        "postmenopausal": 3
+      },
+      "patient_count": 5
+    },
+    "[2].drug_names[0]": {
+      "coverage": 42.857142857142854,
+      "unique_values": 2,
+      "values": {
+        "tamoxifen": 2,
+        "Tamoxifen": 2
+      },
+      "patient_count": 3
+    }
+  },
+  "categories": {
+    "demographics": [
+      "age",
+      "gender"
+    ],
+    "diagnosis": [
+      "primary_diagnosis",
+      "laterality",
+      "histology",
+      "grade",
+      "substage"
+    ],
+    "tnm_staging": [
+      "stage",
+      "t",
+      "n",
+      "m",
+      "pathological_tnm",
+      "clinical_tnm"
+    ],
+    "biomarkers": [
+      "er.status",
+      "er.ihc",
+      "er.percentage",
+      "pr.status",
+      "pr.ihc",
+      "pr.percentage",
+      "her2.status",
+      "her2.ihc",
+      "her2.fish",
+      "ki67_percentage",
+      "brca_tumor"
+    ],
+    "tumor_characteristics": [
+      "primary_site",
+      "location",
+      "size_cm",
+      "dcis_present",
+      "lvi",
+      "margins",
+      "nipple_involvement",
+      "focality",
+      "margin_distance_mm",
+      "necrosis_present",
+      "additional_tumors[0].tumor_number",
+      "additional_tumors[0].site",
+      "additional_tumors[0].location",
+      "additional_tumors[0].size_cm",
+      "additional_tumors[1].tumor_number",
+      "additional_tumors[1].site",
+      "additional_tumors[1].size_cm",
+      "additional_tumors[1].location",
+      "lcis_present",
+      "skin_involvement",
+      "dimensions_cm[0]",
+      "dimensions_cm[1]",
+      "dimensions_cm[2]",
+      "calcifications_present",
+      "pathological_tumor_site",
+      "biopsy_site",
+      "lymph_nodes_positive",
+      "lymph_nodes_resected"
+    ],
+    "imaging_findings": [
+      "[0].modality",
+      "[0].finding_type",
+      "[0].location",
+      "[0].size_cm",
+      "[0].description",
+      "[1].modality",
+      "[1].finding_type",
+      "[1].location",
+      "[1].dimensions_cm[0]",
+      "[1].dimensions_cm[1]",
+      "[1].dimensions_cm[2]",
+      "[2].modality",
+      "[2].finding_type",
+      "[2].location",
+      "[2].size_cm",
+      "[2].description",
+      "[3].modality",
+      "[3].finding_type",
+      "[3].location",
+      "[3].dimensions_cm[0]",
+      "[3].dimensions_cm[1]",
+      "[3].dimensions_cm[2]",
+      "[3].description",
+      "[3].birads",
+      "[0].birads",
+      "[1].size_cm",
+      "[1].birads",
+      "[1].description",
+      "[2].dimensions_cm[0]",
+      "[2].dimensions_cm[1]",
+      "[0].dimensions_cm[0]",
+      "[0].dimensions_cm[1]",
+      "[0].dimensions_cm[2]",
+      "[2].birads",
+      "[2].extension[0]",
+      "[4].modality",
+      "[4].finding_type",
+      "[4].location",
+      "[4].description",
+      "[5].modality",
+      "[5].finding_type",
+      "[5].location",
+      "[5].description"
+    ],
+    "clinical_presentation": [
+      "complaints[0].symptom",
+      "complaints[0].laterality",
+      "ecog",
+      "complaints[1].symptom"
+    ],
+    "laboratory": [
+      "cbc",
+      "lft",
+      "wbc",
+      "hemoglobin",
+      "creatinine",
+      "chem_7"
+    ],
+    "genetic_testing": [
+      "brca1",
+      "brca2",
+      "palb2",
+      "chek2",
+      "tp53",
+      "other_genes[0].gene",
+      "other_genes[0].result",
+      "other_genes[0].variant",
+      "other_genes[1].gene",
+      "other_genes[1].result",
+      "other_genes[2].gene",
+      "other_genes[2].result",
+      "other_genes[3].gene",
+      "other_genes[3].result",
+      "panel_name",
+      "oncotype_dx_score",
+      "oncotype_dx_risk",
+      "other_genes[1].variant",
+      "other_genes[4].gene",
+      "other_genes[4].result",
+      "other_genes[4].variant",
+      "atr",
+      "msi",
+      "other_genes[5].gene",
+      "other_genes[5].result",
+      "other_genes[6].gene",
+      "other_genes[6].result",
+      "other_genes[7].gene",
+      "other_genes[7].result",
+      "other_genes[8].gene",
+      "other_genes[8].result",
+      "germline_mutations"
+    ],
+    "reproductive_history": [
+      "gravida",
+      "para",
+      "age_at_menarche",
+      "age_at_first_pregnancy",
+      "breastfeeding_history",
+      "oral_contraceptive_use",
+      "hrt_use",
+      "menopausal_status"
+    ],
+    "treatment_history": [
+      "[0].type",
+      "[0].regimen",
+      "[0].start_date",
+      "[0].status",
+      "[1].type",
+      "[1].regimen",
+      "[1].start_date",
+      "[1].status",
+      "[2].type",
+      "[2].regimen",
+      "[2].status",
+      "[2].cycles_planned",
+      "[2].frequency",
+      "[0].response",
+      "[1].cycles_planned",
+      "[1].frequency",
+      "[2].drug_names[0]",
+      "[1].drug_names[0]",
+      "[2].dose",
+      "[2].start_date",
+      "[0].drug_names[0]",
+      "[0].drug_names[1]",
+      "[0].end_date",
+      "[0].dose",
+      "[1].lymph_nodes_positive",
+      "[1].lymph_nodes_resected",
+      "[2].duration"
+    ],
+    "medical_history": [
+      "past_medical[0]",
+      "past_medical[1]",
+      "past_medical[2]",
+      "past_medical[3]",
+      "past_medical[4]",
+      "past_medical[5]",
+      "past_medical[6]",
+      "past_medical[7]",
+      "past_medical[8]",
+      "past_surgical[0]",
+      "past_surgical[1]",
+      "past_surgical[2]",
+      "past_surgical[3]",
+      "past_surgical[4]",
+      "past_surgical[5]"
+    ],
+    "family_history": [
+      "cancer_history",
+      "details[0].relation",
+      "details[0].cancer_type",
+      "details[1].relation",
+      "details[1].cancer_type",
+      "details[2].relation",
+      "details[2].cancer_type",
+      "details[3].relation",
+      "details[3].cancer_type",
+      "details[4].relation",
+      "details[4].cancer_type",
+      "details[5].relation",
+      "details[5].cancer_type",
+      "details[6].relation",
+      "details[6].cancer_type",
+      "details[7].relation",
+      "details[7].cancer_type",
+      "details[8].relation",
+      "details[8].cancer_type",
+      "first_degree_breast_cancer",
+      "first_degree_ovarian_cancer"
+    ],
+    "social_history": [
+      "smoking",
+      "smoking_pack_years",
+      "alcohol",
+      "drug_use",
+      "alcohol_units_per_week"
+    ],
+    "icd10": [
+      "code"
+    ],
+    "outside_pathology": [
+      "diagnosis_made_by",
+      "right_breast_mastectomy_findings"
+    ],
+    "clinical_notes": [
+      "surgical_oncology_note",
+      "mskcc_second_opinion_surgical_oncology",
+      "patient_note",
+      "appointment_provider",
+      "appointment_date",
+      "physical_exam",
+      "assessment"
+    ]
+  },
+  "field_coverage": {
+    "age": {
+      "coverage": 100.0,
+      "patient_count": 7
+    },
+    "gender": {
+      "coverage": 100.0,
+      "patient_count": 7
+    },
+    "primary_diagnosis": {
+      "coverage": 100.0,
+      "patient_count": 7
+    },
+    "laterality": {
+      "coverage": 100.0,
+      "patient_count": 7
+    },
+    "histology": {
+      "coverage": 100.0,
+      "patient_count": 7
+    },
+    "grade": {
+      "coverage": 100.0,
+      "patient_count": 7
+    },
+    "stage": {
+      "coverage": 100.0,
+      "patient_count": 7
+    },
+    "substage": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "t": {
+      "coverage": 100.0,
+      "patient_count": 7
+    },
+    "n": {
+      "coverage": 100.0,
+      "patient_count": 7
+    },
+    "m": {
+      "coverage": 100.0,
+      "patient_count": 7
+    },
+    "pathological_tnm": {
+      "coverage": 100.0,
+      "patient_count": 7
+    },
+    "er.status": {
+      "coverage": 100.0,
+      "patient_count": 7
+    },
+    "er.ihc": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "er.percentage": {
+      "coverage": 85.71428571428571,
+      "patient_count": 6
+    },
+    "pr.status": {
+      "coverage": 100.0,
+      "patient_count": 7
+    },
+    "pr.ihc": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "pr.percentage": {
+      "coverage": 85.71428571428571,
+      "patient_count": 6
+    },
+    "her2.status": {
+      "coverage": 42.857142857142854,
+      "patient_count": 3
+    },
+    "her2.ihc": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "her2.fish": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "ki67_percentage": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "primary_site": {
+      "coverage": 100.0,
+      "patient_count": 7
+    },
+    "location": {
+      "coverage": 85.71428571428571,
+      "patient_count": 6
+    },
+    "size_cm": {
+      "coverage": 71.42857142857143,
+      "patient_count": 5
+    },
+    "dcis_present": {
+      "coverage": 57.14285714285714,
+      "patient_count": 4
+    },
+    "lvi": {
+      "coverage": 57.14285714285714,
+      "patient_count": 4
+    },
+    "margins": {
+      "coverage": 85.71428571428571,
+      "patient_count": 6
+    },
+    "nipple_involvement": {
+      "coverage": 42.857142857142854,
+      "patient_count": 3
+    },
+    "focality": {
+      "coverage": 28.57142857142857,
+      "patient_count": 2
+    },
+    "[0].modality": {
+      "coverage": 100.0,
+      "patient_count": 7
+    },
+    "[0].finding_type": {
+      "coverage": 100.0,
+      "patient_count": 7
+    },
+    "[0].location": {
+      "coverage": 100.0,
+      "patient_count": 7
+    },
+    "[0].size_cm": {
+      "coverage": 71.42857142857143,
+      "patient_count": 5
+    },
+    "[0].description": {
+      "coverage": 85.71428571428571,
+      "patient_count": 6
+    },
+    "[1].modality": {
+      "coverage": 85.71428571428571,
+      "patient_count": 6
+    },
+    "[1].finding_type": {
+      "coverage": 85.71428571428571,
+      "patient_count": 6
+    },
+    "[1].location": {
+      "coverage": 85.71428571428571,
+      "patient_count": 6
+    },
+    "[1].dimensions_cm[0]": {
+      "coverage": 57.14285714285714,
+      "patient_count": 4
+    },
+    "[1].dimensions_cm[1]": {
+      "coverage": 57.14285714285714,
+      "patient_count": 4
+    },
+    "[1].dimensions_cm[2]": {
+      "coverage": 42.857142857142854,
+      "patient_count": 3
+    },
+    "[2].modality": {
+      "coverage": 71.42857142857143,
+      "patient_count": 5
+    },
+    "[2].finding_type": {
+      "coverage": 71.42857142857143,
+      "patient_count": 5
+    },
+    "[2].location": {
+      "coverage": 71.42857142857143,
+      "patient_count": 5
+    },
+    "[2].size_cm": {
+      "coverage": 28.57142857142857,
+      "patient_count": 2
+    },
+    "[2].description": {
+      "coverage": 71.42857142857143,
+      "patient_count": 5
+    },
+    "[3].modality": {
+      "coverage": 28.57142857142857,
+      "patient_count": 2
+    },
+    "[3].finding_type": {
+      "coverage": 28.57142857142857,
+      "patient_count": 2
+    },
+    "[3].location": {
+      "coverage": 28.57142857142857,
+      "patient_count": 2
+    },
+    "[3].dimensions_cm[0]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[3].dimensions_cm[1]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[3].dimensions_cm[2]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[3].description": {
+      "coverage": 28.57142857142857,
+      "patient_count": 2
+    },
+    "[3].birads": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "complaints[0].symptom": {
+      "coverage": 100.0,
+      "patient_count": 7
+    },
+    "complaints[0].laterality": {
+      "coverage": 57.14285714285714,
+      "patient_count": 4
+    },
+    "ecog": {
+      "coverage": 71.42857142857143,
+      "patient_count": 5
+    },
+    "cbc": {
+      "coverage": 42.857142857142854,
+      "patient_count": 3
+    },
+    "lft": {
+      "coverage": 28.57142857142857,
+      "patient_count": 2
+    },
+    "wbc": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "hemoglobin": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "brca1": {
+      "coverage": 71.42857142857143,
+      "patient_count": 5
+    },
+    "brca2": {
+      "coverage": 71.42857142857143,
+      "patient_count": 5
+    },
+    "palb2": {
+      "coverage": 57.14285714285714,
+      "patient_count": 4
+    },
+    "chek2": {
+      "coverage": 57.14285714285714,
+      "patient_count": 4
+    },
+    "tp53": {
+      "coverage": 57.14285714285714,
+      "patient_count": 4
+    },
+    "other_genes[0].gene": {
+      "coverage": 85.71428571428571,
+      "patient_count": 6
+    },
+    "other_genes[0].result": {
+      "coverage": 85.71428571428571,
+      "patient_count": 6
+    },
+    "other_genes[0].variant": {
+      "coverage": 57.14285714285714,
+      "patient_count": 4
+    },
+    "other_genes[1].gene": {
+      "coverage": 71.42857142857143,
+      "patient_count": 5
+    },
+    "other_genes[1].result": {
+      "coverage": 71.42857142857143,
+      "patient_count": 5
+    },
+    "other_genes[2].gene": {
+      "coverage": 57.14285714285714,
+      "patient_count": 4
+    },
+    "other_genes[2].result": {
+      "coverage": 57.14285714285714,
+      "patient_count": 4
+    },
+    "other_genes[3].gene": {
+      "coverage": 42.857142857142854,
+      "patient_count": 3
+    },
+    "other_genes[3].result": {
+      "coverage": 42.857142857142854,
+      "patient_count": 3
+    },
+    "panel_name": {
+      "coverage": 57.14285714285714,
+      "patient_count": 4
+    },
+    "gravida": {
+      "coverage": 71.42857142857143,
+      "patient_count": 5
+    },
+    "para": {
+      "coverage": 71.42857142857143,
+      "patient_count": 5
+    },
+    "age_at_menarche": {
+      "coverage": 28.57142857142857,
+      "patient_count": 2
+    },
+    "age_at_first_pregnancy": {
+      "coverage": 28.57142857142857,
+      "patient_count": 2
+    },
+    "breastfeeding_history": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "oral_contraceptive_use": {
+      "coverage": 28.57142857142857,
+      "patient_count": 2
+    },
+    "hrt_use": {
+      "coverage": 57.14285714285714,
+      "patient_count": 4
+    },
+    "[0].type": {
+      "coverage": 100.0,
+      "patient_count": 7
+    },
+    "[0].regimen": {
+      "coverage": 100.0,
+      "patient_count": 7
+    },
+    "[0].start_date": {
+      "coverage": 100.0,
+      "patient_count": 7
+    },
+    "[0].status": {
+      "coverage": 100.0,
+      "patient_count": 7
+    },
+    "[1].type": {
+      "coverage": 85.71428571428571,
+      "patient_count": 6
+    },
+    "[1].regimen": {
+      "coverage": 71.42857142857143,
+      "patient_count": 5
+    },
+    "[1].start_date": {
+      "coverage": 57.14285714285714,
+      "patient_count": 4
+    },
+    "[1].status": {
+      "coverage": 85.71428571428571,
+      "patient_count": 6
+    },
+    "[2].type": {
+      "coverage": 57.14285714285714,
+      "patient_count": 4
+    },
+    "[2].regimen": {
+      "coverage": 42.857142857142854,
+      "patient_count": 3
+    },
+    "[2].status": {
+      "coverage": 57.14285714285714,
+      "patient_count": 4
+    },
+    "[2].cycles_planned": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[2].frequency": {
+      "coverage": 28.57142857142857,
+      "patient_count": 2
+    },
+    "past_medical[0]": {
+      "coverage": 42.857142857142854,
+      "patient_count": 3
+    },
+    "past_medical[1]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "past_medical[2]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "past_medical[3]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "past_medical[4]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "past_medical[5]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "past_medical[6]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "past_medical[7]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "past_medical[8]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "past_surgical[0]": {
+      "coverage": 42.857142857142854,
+      "patient_count": 3
+    },
+    "past_surgical[1]": {
+      "coverage": 28.57142857142857,
+      "patient_count": 2
+    },
+    "past_surgical[2]": {
+      "coverage": 28.57142857142857,
+      "patient_count": 2
+    },
+    "past_surgical[3]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "past_surgical[4]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "past_surgical[5]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "cancer_history": {
+      "coverage": 85.71428571428571,
+      "patient_count": 6
+    },
+    "details[0].relation": {
+      "coverage": 85.71428571428571,
+      "patient_count": 6
+    },
+    "details[0].cancer_type": {
+      "coverage": 85.71428571428571,
+      "patient_count": 6
+    },
+    "details[1].relation": {
+      "coverage": 57.14285714285714,
+      "patient_count": 4
+    },
+    "details[1].cancer_type": {
+      "coverage": 57.14285714285714,
+      "patient_count": 4
+    },
+    "details[2].relation": {
+      "coverage": 42.857142857142854,
+      "patient_count": 3
+    },
+    "details[2].cancer_type": {
+      "coverage": 42.857142857142854,
+      "patient_count": 3
+    },
+    "details[3].relation": {
+      "coverage": 28.57142857142857,
+      "patient_count": 2
+    },
+    "details[3].cancer_type": {
+      "coverage": 28.57142857142857,
+      "patient_count": 2
+    },
+    "details[4].relation": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "details[4].cancer_type": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "details[5].relation": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "details[5].cancer_type": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "details[6].relation": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "details[6].cancer_type": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "details[7].relation": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "details[7].cancer_type": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "details[8].relation": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "details[8].cancer_type": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "first_degree_breast_cancer": {
+      "coverage": 57.14285714285714,
+      "patient_count": 4
+    },
+    "smoking": {
+      "coverage": 100.0,
+      "patient_count": 7
+    },
+    "smoking_pack_years": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "alcohol": {
+      "coverage": 85.71428571428571,
+      "patient_count": 6
+    },
+    "drug_use": {
+      "coverage": 57.14285714285714,
+      "patient_count": 4
+    },
+    "code": {
+      "coverage": 100.0,
+      "patient_count": 7
+    },
+    "creatinine": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "margin_distance_mm": {
+      "coverage": 42.857142857142854,
+      "patient_count": 3
+    },
+    "necrosis_present": {
+      "coverage": 71.42857142857143,
+      "patient_count": 5
+    },
+    "additional_tumors[0].tumor_number": {
+      "coverage": 28.57142857142857,
+      "patient_count": 2
+    },
+    "additional_tumors[0].site": {
+      "coverage": 28.57142857142857,
+      "patient_count": 2
+    },
+    "additional_tumors[0].location": {
+      "coverage": 28.57142857142857,
+      "patient_count": 2
+    },
+    "additional_tumors[0].size_cm": {
+      "coverage": 28.57142857142857,
+      "patient_count": 2
+    },
+    "additional_tumors[1].tumor_number": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "additional_tumors[1].site": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "additional_tumors[1].size_cm": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[0].birads": {
+      "coverage": 71.42857142857143,
+      "patient_count": 5
+    },
+    "[1].size_cm": {
+      "coverage": 28.57142857142857,
+      "patient_count": 2
+    },
+    "[1].birads": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[1].description": {
+      "coverage": 71.42857142857143,
+      "patient_count": 5
+    },
+    "[2].dimensions_cm[0]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[2].dimensions_cm[1]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "oncotype_dx_score": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "oncotype_dx_risk": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "other_genes[1].variant": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "menopausal_status": {
+      "coverage": 71.42857142857143,
+      "patient_count": 5
+    },
+    "[0].response": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[1].cycles_planned": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[1].frequency": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[2].drug_names[0]": {
+      "coverage": 42.857142857142854,
+      "patient_count": 3
+    },
+    "additional_tumors[1].location": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "clinical_tnm": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "lcis_present": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "skin_involvement": {
+      "coverage": 28.57142857142857,
+      "patient_count": 2
+    },
+    "other_genes[4].gene": {
+      "coverage": 28.57142857142857,
+      "patient_count": 2
+    },
+    "other_genes[4].result": {
+      "coverage": 28.57142857142857,
+      "patient_count": 2
+    },
+    "other_genes[4].variant": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[1].drug_names[0]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "brca_tumor": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "dimensions_cm[0]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "dimensions_cm[1]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "dimensions_cm[2]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[0].dimensions_cm[0]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[0].dimensions_cm[1]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[0].dimensions_cm[2]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[2].dose": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[2].start_date": {
+      "coverage": 28.57142857142857,
+      "patient_count": 2
+    },
+    "calcifications_present": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[2].birads": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "complaints[1].symptom": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "atr": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "msi": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[0].drug_names[0]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[0].drug_names[1]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[0].end_date": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[0].dose": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[1].lymph_nodes_positive": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[1].lymph_nodes_resected": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[2].duration": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "alcohol_units_per_week": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "diagnosis_made_by": {
+      "coverage": 28.57142857142857,
+      "patient_count": 2
+    },
+    "surgical_oncology_note": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "mskcc_second_opinion_surgical_oncology": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "patient_note": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[2].extension[0]": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "other_genes[5].gene": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "other_genes[5].result": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "other_genes[6].gene": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "other_genes[6].result": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "other_genes[7].gene": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "other_genes[7].result": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "other_genes[8].gene": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "other_genes[8].result": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "first_degree_ovarian_cancer": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "pathological_tumor_site": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "biopsy_site": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "lymph_nodes_positive": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "lymph_nodes_resected": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[4].modality": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[4].finding_type": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[4].location": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[4].description": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[5].modality": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[5].finding_type": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[5].location": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "[5].description": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "chem_7": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "germline_mutations": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "right_breast_mastectomy_findings": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "appointment_provider": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "appointment_date": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "physical_exam": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    },
+    "assessment": {
+      "coverage": 14.285714285714285,
+      "patient_count": 1
+    }
+  }
+}
