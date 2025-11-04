@@ -21,3 +21,5 @@ wheels/
 # archive/
 
 # navya_docs/
+
+.env
